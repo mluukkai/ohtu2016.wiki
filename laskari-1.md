@@ -1,6 +1,6 @@
-## Huom: ohjausta tehtävien tekoon ma klo 18-20, to 12-14 ja pe klo 12-14 sekä 16-18 salissa B221
+## Huom: ohjausta tehtävien tekoon xxx
 
-### Tehtävien palautuksen deadline su 15.3. klo 23.59
+### Tehtävien palautuksen deadline su 22.3. klo 23.59
 
 ## Miten viikon 1 tehtävät palautetaan?
 
@@ -22,10 +22,7 @@ Luo repositorio nimellä ohtu-viikko1
 
 ![kuva](https://github.com/mluukkai/ohtu2015/raw/master/images/viikko1-1.png)
 
-Hae akateemista tunnusta, näin saat käyttöösi (ilmaiseksi) yksityisiä repositorioita
-
-* https://github.com/edu
-* HUOM: tämän viikon tehtävissä et vielä tarvitse akateemista tunnusta, ja tämän viikon repositorion *tulee* olla julkinen!
+Jos haluat käyttöösi yksityisiä repositorioita, voit hakea akateemista tunnusta osoitteesta [https://github.com/edu](https://github.com/edu) kurssin tehtävät voit tehdä myös julkiseen repositorioon.
 
 Luo paikalliselle koneellesi ssh-avain (tapahtuu komentoriviltä käsin)
 
