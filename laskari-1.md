@@ -112,7 +112,7 @@ Luodaan nyt paikalliselle koneelle repositoriosta toinen klooni:
 
 Repositoriosi tulee näyttää tehtävän jälkeen suunilleen seuraavalta:
 
-![kuva](https://github.com/mluukkai/ohtu2015/raw/master/images/kuva1-3.png)
+![kuva](https://raw.githubusercontent.com/mluukkai/ohtu2016/master/images/kuva1-3.png)
 
 Nyt voit poistaa toisen paikallisista kopioista
 
