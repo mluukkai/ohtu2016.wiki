@@ -253,14 +253,60 @@ Travis-buildien toimintaa on mahdollista [konfuguroida](https://docs.travis-ci.c
 
 ## 9. TravisCI, osa 3
 
-code klimate
+Tee repositorioosi tiedosto _README.md_ ja laita sinne repositorion koodin tilasta kertova [Travis Badge](https://docs.travis-ci.com/user/status-images/)
 
-## 10. Forkaa repositorio https://github.com/mluukkai/ohtu2015
+Tee nyt jokin muutos repositorioosi ja yritä pushata koodi GitHubiin. Toimenpiteestä seuraa virhe:
+
+<pre>
+To git@github.com:mluukkai/ohtutesti16.git
+ ! [rejected]        master -> master (fetch first)
+error: failed to push some refs to 'git@github.com:mluukkai/ohtutesti16.git'
+hint: Updates were rejected because the remote contains work that you do
+hint: not have locally. This is usually caused by another repository pushing
+hint: to the same ref. You may want to first integrate the remote changes
+hint: (e.g., 'git pull ...') before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+</pre>
+
+Tulet todennäköisesti törmäämään vastaavaan virheeseen usein. Syynä virheelle on se, että yrität pushata muutoksia GitHubiin vaikka GitHub on "edellä" paikallista repositorioasi (ts. sinne lisättiin tiedosto README.md).
+
+Ongelma ratkeaa kun teet ensin komennon <code>git pull</code> ja pushaat koodin sen jälkeen. 
+
+## 10. Coveralls
+
+Tehtävässä 6 määrittelimme projektin testauskattavuuden _coberturan_ avulla. [coveralls.io](https://coveralls.io/)-palvelu mahdollistaa projektien koodikattavuuden julkaisemisen verkossa. 
+
+* kirjaudu [coveralssiin](https://coveralls.io/) (GitHub signin)
+* jos repositorio ei näy avautuvalla listalla, klikkaa "re-sync repos"
+* lisää repositorio coverallsin alaisuuteen
+
+Projektille on määritelty valmiiksi Coverallsin [Java](https://github.com/trautonen/coveralls-maven-plugin)-plugin
+
+Saamme generoitua projektimme testiraportin lisäämällä tiedostoon <code>.travis.yml</code> seuraavat rivit:
+
+```yml
+after_success:
+  - mvn clean cobertura:cobertura coveralls:report
+```
+
+Käytännössä pyydämme travisia onnistuneen buildin (eli komennon <code>mvn test</code>) jälkeen suorittamaan maven-komennon joka ensin suorittaa testien kattavuusanalyysin coberturalla ja sen jälkeen lähettää tiedot coverallsiin
+
+Pushaa muutokset GitHubiin ja seuraa _sekä_ Travis-buildin lokia, että repositorion coveralls-sivua (jonne pääset repositorion vierestä olevasta _details_-napista)
+
+Lisää projektin _readme badge_ (ks. projektin coveralls-sivun oikea laita) repositoriosi README.md-tiedostoon.
+
+Projektisi GitHub-sivun tulisi lopulta näyttää suunilleen seuraavalta:
+
+![kuva](https://raw.githubusercontent.com/mluukkai/ohtu2016/master/images/kuva1-5.png)
+
+Huomaa, että Travisin ja Coverallsin badget eivät päivity täysin reaaliajassa. Eli vaikka projektin testikattavuus nousisi, kestää hetken ennen kuin badge näyttää tuoreen tilanteen.
+
+## 10. Forkaa repositorio https://github.com/mluukkai/ohtu2016
 
 * forkkaaminen tapahtuu seuraavasti:
   * kun olet kirjautuneena GitHubiin, mene yo. osoitteeseen
   * paina oikeassa yläkulmassa olevaa nappia "fork"
-* saat näin oman "forkatun" kopion repositoriosta ohtu2015
+* saat näin oman "forkatun" kopion repositoriosta ohtu2016
 * kloonaa forkattu repositorio paikalliselle koneellesi
 * lisää repositorioon hakemisto jonka nimi on muotoa SukunimiEtunimi
   * eli esim. oma hakemistoni olisi LuukkainenMatti
@@ -272,8 +318,6 @@ code klimate
   * anna tehtävistä palautetta avautuvaan lomakkeeseen
 
 ## tehtävien kirjaaminen palautetuksi
-
-**Jos olet tehnyt Jenkins-tehtävät, muista että github-repositoriosi readme.MD-tiedostossa tulee olla linkki projektisi Jenkins-sivulle!**
 
 * Kirjaa tekemäsi tehtävät [tänne](http://ohtustats-2016.herokuapp.com) 
   * huom: tehtävien palautuksen deadline on su 15.3. klo 23.59
