@@ -106,7 +106,7 @@ Luodaan nyt paikalliselle koneelle repositoriosta toinen klooni:
 * lisää alkuperäiseen kopioon joitain tiedostoja ja pushaa ne GitHubiin
 * mene jälleen kloonattuun kopioon ja pullaa
 
-* hae osoitteesta https://github.com/mluukkai/ohtu2015/blob/master/viikko1/OhtuVarasto.zip?raw=true löytyvä zipattu paketti, pura se kloonattuun repositorioon siten, että **paketissa olevat tiedostot ja hakemistot tulevat repositorion juureen**
+* hae osoitteesta https://github.com/mluukkai/ohtu2016/blob/master/viikko1/OhtuVarasto.zip?raw=true löytyvä zipattu paketti, pura se kloonattuun repositorioon siten, että **paketissa olevat tiedostot ja hakemistot tulevat repositorion juureen**
 * lisää ja committoi zipistä purettu hakemisto repositorioon ja pushaa se GitHubiin
 * katso vielä kerran selaimella että GitHubissa kaikki on ajan tasalla
 
