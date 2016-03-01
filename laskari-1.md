@@ -153,7 +153,7 @@ Ohjelmakoodin editointi kannattaa tehdä IDE:llä, ja välillä myös ohjelman j
 * aja testit komennolla <code>mvn test</code>
   * suorita jälleen komento <code>tree</code>
   * huomaat, että testien ajaminen luo hakemiston target/surefire-reports, testien diagnostiikka tulee hakemistoon
-* tee projektista jar-tiedosto: <code>mvn install</code>
+* tee projektista [jar](https://en.wikipedia.org/wiki/JAR_(file_format))-tiedosto: <code>mvn install</code>
   *  komennolla tree näet minne hakemistoon jar tulee
 * suorita jar komennolla <code>java -cp tiedostonNimi.jar ohtu.ohtuvarasto.Main</code>
   * komento siis annetaan hakemistosta, jossa jar-tiedosto sijaitsee 
