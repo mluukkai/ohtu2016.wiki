@@ -198,118 +198,64 @@ Ohjelmakoodin editointi kannattaa tehdä IDE:llä, ja välillä myös ohjelman j
   * saat avattua raportin esim. komennolla <code>firefox target/site/cobertura/index.html</code>
 * kun luokan <code>Varasto</code> testien rivikattavuus (line coverage) on 100% pushaa tekemäsi muutokset GitHubiin
 
-## 7. Jenkins, osa 1
+## 7. TravisCI, osa 1
 
-Alkuvalmistelut:
+[https://travis-ci.org/](https://travis-ci.org/) on jatkuvaan integrointiin ja käyttöönottoon tarkoitettu web-palvelu. 
 
-* Suomen johtava IaaS-palvelu [UpCloud](http://fi.upcloud.com/) on tarjonnut kurssin käyttöön palvelimen Jenkinsin hostaamista varten, palvelin on osoittessa http://ohtu.jamo.io/
-* luo käyttäjätunnus Jenkinsiin
-  * sign up oikeassa yläkulmassa
-* Downloadaa Jenkins Guide osoitteesta http://www.wakaleo.com/books/jenkins-the-definitive-guide
-  * jos et halua täyttää kaikkia lomakkeita, löytyy myös paikallinen kopio [intranetissä](https://www.cs.helsinki.fi/i/mluukkai/jenkins-the-definitive-guide.pdf)
-  * tarkempia ohjeita allaoleviin tehtäviin on Jenkins Guidessa, sivuilla 21-40 tehdään periaatteessa lähes sama kuin alla
+Konfiguroidaan seuraavaksi Travis huolehtimaan projektistamme. 
 
-Luodaan ensimmäinen "build job" ja määritellään se kääntämään ja testaamaan edellisen tehtävän "OhtuVarasto"
+* mene osoitteeseen [https://travis-ci.org/](https://travis-ci.org/) ja valitse _sign in with GitHub_
+* klikkaa omaa nimeäsi, valitse _accounts_
+* näin avautuu lista GitHub-repositorioistasi
+![kuva](https://raw.githubusercontent.com/mluukkai/ohtu2016/master/images/kuva1-4.png)
+* jos et näe listalla edellisissä tehtävissä luotua repositoria, paina _Sync account_
+* paina repositorion kohdalla olevaa valitsinta siten, että se muuttuu vihreäksi
 
-* Varmista ensin, että Jenkins on sivun autorefreshaavassa moodissa:
+Tämän jälkeen Travis alkaa tarkkailla jokaista muutosta, jonka teet repositorioon.
 
-![kuva](https://github.com/mluukkai/ohtu2015/raw/master/images/viikko1-4.png)
+* Tee repositorioon joku muutos ja pushaa se GitHubiin. 
+* Mene osoitteeseen [https://travis-ci.org/](https://travis-ci.org/)
+* hetken kuluttua sivulle avautuu näkymä, joka kertoo siitä että Travis yrittää _buildata_ koodin jonka repositorio sisältää
 
-* valitse *new item* ja *free style software project*
-  * nimeä projekti muodossa **<käyttäjätunnus>-viikko1**
-* täytä lomakkeesta kohdat:
-  * laita rasti kohtaan *discard old build* ja merkkaa avautuvaan laatikkoon esim 10
-  * kohtaan *GitHub project* projetkin GitHub-repositorion osoite
-* Source Code Management
-  * valitse *git*
-  * laita kohtaan *Repository URL* GitHubista projektin kohdalta löytyvä *HTTPS clone URL* (**Katso ao. kuva**)
+![kuva](https://raw.githubusercontent.com/mluukkai/ohtu2016/master/images/kuva1-5.png)
 
-![kuva](https://github.com/mluukkai/ohtu2015/raw/master/images/viikko1-3.png)
+## 8. TravisCI, osa 2
 
-* Build
-  * *add build step -> invoke top-level maven targets*
-  * kohtaan *goals* laitetaan halutut maven-targetit, tällä kertaa <code>clean test</code>
-  * klikkaa *advanced* ja määrittele kohtaan *POM* tiedoston pom.xml sijainti projektissasi eli <code>OhtuVarasto/pom.xml</code>
-  * tämän jälkeen voit sanoa *save*
-* peruskonfiguraatio on valmis, klikkaa *build now*
-* jos kaikki on hyvin, tulee build job -kohtaan sininen pallo
-  * klikkaa palloa katso mitä *console output*:ista löytyy
-  * console output on tärkeä paikka jos kaikki ei mene odotusten mukaisesti
+Edellinen tehtävässä tekemämme Travis-build päättyy seuraavaan virheilmoitukseen
+<pre>
+WARNING: We were unable to find a .travis.yml file. This may not be what you
+  want. Build will be run with default settings.
+</pre>
 
-**Lisää github-repositoriosi readme.MD-tiedostoon linkki projektisi Jenkins-sivulle!**
+Travis ei siis löydä projektista konfiguraatiotiedostoa <code>.travis.yml</code>.
 
-## 8. Jenkins, osa 2
+* Lisää projektiin tiedosto .tarvis.yml jonka sisältö on seuraava:
+```yml
+language: java
+```
+* Pushaa muutos githubiin ja tarkkaile projektin Travis-näkymää. Näkymän päivittymiseen menee heti. Uusi buildi saattaa nääkyä jo hieman aiemmin jos menet välilehdelle _braches_ tai _build history_
+* Jos testisi menevät läpi paikallisesti, pitäisi seurauksena olla onnistunut Travis-build
 
-jatketaan kokeiluja
+Mitä Travisissa oikeastaan tapahtuu?
 
-* riko projektistasi joku testi, pushaa se githubiin ja tee uudelleen *build now*
-  * huomioi miten Jenkins raportoi tilanteen, katso myös *console outputia* rikki menneestä buildista
-* testitulosten parempi raportointi
-  * valitse *configure* ja laita rasti *post build actions*:in alta löytyvään kohtaan *Publish JUnit test result report*
-  * määrittele testiraporttiesi sijainti, se on todennäköisesti seuraava __OhtuVarasto/target/surefire-reports/TEST-ohtu.ohtuvarasto.VarastoTest.xml__, varmista komennolla <code>tree</code>
-  * talleta ja buildaa taas
-  * tarkista punaisen pallon takaa löytyvästä kohdasta *Test results* miten Jenkins raportoi testituloksen
-* buildaa projektisi vielä kerran
-  * mene build job:in pääsivulle ja refreshaa selain. testien läpimenostatistiikan pitäisi nyt näkyä etusivulla 
-* korjaa rikottu testi, commitoi koodi ja suorita jenkins build uudelleen  
-  
-  
-__varmista, että ennen seuraavaa vaihetta testisi menevät läpi!__
+* Kun Travisiin rekisteröity projekti pushataan GitHubiin, ilmoittaa GitHub-asiasta Travisille
+* Travis käynnistää uuden virtuaalikoneen, jolle se kloonaa muuttuneen repositorion (komennolla git clone ...)
+* Travis lukee repositoriossa olevan konfiguraatiotiedoston <code>.travis.yml</code> ja toimii tiedostossa olevien ohjeiden mukaan
+* Jos kyseesä on Java-projekti, suorittaa Travis oletusarvoisesti [projektille](https://docs.travis-ci.com/user/languages/java) komennot <code>mvn install</code ja <code>mvn test</code> eli suorittaa projektin testit. Jos testit menevät läpi on Travis buildin tila _passed_.
 
-* konfiguroi Jenkins myös näyttämään testikattavuus 
-  * toimi Jenkins Guiden sivujen 34-39 ohjeiden mukaan
-  * huom1: plugin on Jenkinsissä valmiiksi asennettuna
-  * huom2: Uudeksi build goaliksi testikattavuuden osalta pitää laittaa <code>cobertura:cobertura -Dcobertura.report.format=xml</code>
-  * kohtaan "Cobertura xml report pattern" voit laittaa <code>OhtuVarasto/target/site/cobertura/coverage.xml</code>
-  * huom3: jos määrittelet erillisen build-stepin, muista määritellä pom.xml-tiedoston sijainti!
-  
-## 9 Jenkins, osa 3  
-  
-Konfiguroi Jenkins näyttämään myös JavaDoc
+Travis-buildien toimintaa on mahdollista [konfuguroida](https://docs.travis-ci.com/user/customizing-the-build/) melko vapaasti.
 
-* kokeile javadoc:ien generointia paikallisella koneella antamalla komento <code>mvn javadoc:javadoc</code>
-* etsi tree-komennon avulla generoitujen dokumenttien sijaintipaikka ja avaa JavaDoc selaimella
-* Lisää Jenkinsin *Build Targeteihin* JavaDoc:in generointi samoin kuin edellä
-  * **HUOM!** Älä poista vanhoja Build Targeteja
-* Valitse *Post build -actions*:in alta *Publish Javadoc*, laita javadoc-directoryksi *OhtuVarasto/target/site/apidocs*
-* kun suoritat seuraavan kerran jenkins-buildin, tulee koodista generoitu javadoc projektin sivulle, huonosti nimetyn linkin *Document* taakse
-  
-Konfiguroi Jenkins vielä generoimaan projektistasi jar-tiedosto
+* Muuta jostain testiä siten, että testi ei mene läpi ja pushaa koodi GitHubiin
+* Tarkkaile projektin Travis-näkymää. Lue Travisnäkymään tulostuva loki kokonaisuudessaan läpi
 
-* lisää *build goal*:iksi *install* (tämä tekee oikeastaan test-goalin tarpeettomaksi sillä install:ia ennen tehdään aina test)
-* Valitse *Post build -actions*:sta kohta  *Archive the artifacts*
-  * kohtaan *files to archive tulee* generoidun jar-tiedoston polku. Selvitä se tekemällä <code>mvn install</code> paikallisesti
+* Korjaa testi ja pushaa muutokset uudelleen GitHubiin
+* Tarkkaile jälleen Travis-näkymää ja lue loki läpi
 
-Aktivoi motivaatio Matti:
+## 9. TravisCI, osa 3
 
-* Valitse *Post build -actions*:sta kohta *Activate Matti Luukkainen*
+code klimate
 
-Tutki mitä kaikkea Jenkins-projektissasi nyt on
-* mikä on Workspace:n sisältö?
-
-## 10 Jenkins, osa 4
-
-Automatisoidaan vielä buildaus siten, että Jenkins tekee kaikki konfiguroidut toimenpiteet automaattisesti kun GitHubissa olevaan koodiin tulee muutos
-
-Huonompi tapa hoitaa asia on laittaa Jenkins pollaamaan repositorioa määräajoin, kokeillaan ensin tätä
-* valitse *configure* ja laita rasti kohtaan *poll scm*
-* avautuvaan schedule-laatikkoon määritellään cron-formaatissa miten usein repositorioa pollataan
-* määrittele että pollaus tapahtuu kerran minuutissa
-* riko ohjelmasta joku testi, pushaa se githubiin ja varmista että Jenkins huomaa muutoksen
-* korjaa testi ja varmista että Jenkins reagoi taas
-
-Parempi tapa on määritellä GitHub kertomaan Jenkinssille aina kun projektiin tulee muutoksia, eli määritellä GitHubiin Post Update hook
-* poista rasti kohdasta *poll scm*
-* valitse *Trigger builds remotely*
-* anna kohtaan *authentication token* joku merkkijono
-* tämän jälkeen voit triggeröidä käänöksen urlista __<jenkinsprojektisi-url>/build?token=TOKEN_NAME__
-* kokeile komentoriviltä että tämä onnistuu, voit käyttää esim, curl-komentoa tyyliin: <code>curl http://ohtu.jamo.io/job/kayttajatunnuksesi-ohtu-viikko1/build?token=maarittelemasi-token</code>
-* mene selaimella GitHub-projektiisi ja klikkaa oikealta *settings*
-* valitse *Webhooks and services* ja *Add webhook*
-* lisää tähän Jenkins-projektisi buildin triggeröivä url kohtaan *payload url*
-* tee muutos projektiisi ja varmista että Jenkins reagoi
-
-## 11. Forkaa repositorio https://github.com/mluukkai/ohtu2015
+## 10. Forkaa repositorio https://github.com/mluukkai/ohtu2015
 
 * forkkaaminen tapahtuu seuraavasti:
   * kun olet kirjautuneena GitHubiin, mene yo. osoitteeseen
@@ -329,5 +275,5 @@ Parempi tapa on määritellä GitHub kertomaan Jenkinssille aina kun projektiin 
 
 **Jos olet tehnyt Jenkins-tehtävät, muista että github-repositoriosi readme.MD-tiedostossa tulee olla linkki projektisi Jenkins-sivulle!**
 
-* Kirjaa tekemäsi tehtävät [tänne](http://ohtustats-2015.herokuapp.com) 
+* Kirjaa tekemäsi tehtävät [tänne](http://ohtustats-2016.herokuapp.com) 
   * huom: tehtävien palautuksen deadline on su 15.3. klo 23.59
