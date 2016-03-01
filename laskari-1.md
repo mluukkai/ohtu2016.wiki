@@ -26,7 +26,7 @@ Jos haluat käyttöösi yksityisiä repositorioita, voit hakea akateemista tunnu
 
 Luo paikalliselle koneellesi ssh-avain (tapahtuu komentoriviltä käsin)
 
-* ks. ohje http://www.cs.helsinki.fi/group/kuje/compfac/ssh_avain.html
+* Ohje avaimen luomiseen esim. sivulla [http://www.cs.helsinki.fi/group/kuje/compfac/ssh_avain.html](http://www.cs.helsinki.fi/group/kuje/compfac/ssh_avain.html) kohdassa Avainparin luonti
 
 Lisää avaimen julkinen pari githubiin:
 
@@ -64,8 +64,8 @@ Nyt paikalliselle koneellesi syntynyt hakemisto <code>ohtu-viikko1</code> joka o
 * lisää ja committaa repositorioon kaksi tiedostoa ja hakemistoa, joiden sisällä on tiedostoja
   * muista hyödyllinen komento git status
 * muuta ainakin kahden tiedoston sisältöä ja committaa muutokset repositorioon
-* tee .gitignore-tiedosto, jossa määrittelet että repositorion juurihakemistossa olevat tiedostot joiden pääte on xxx ja hakemisto jonka nimi on target ignoroidaan
-* lisää xxx-päätteisä tiedostoja repositorioon ja varmista että git jättää ne huomioimatta
+* tee .gitignore-tiedosto, jossa määrittelet että repositorion juurihakemistossa olevat tiedostot, joiden pääte on _tmp_ ja hakemisto jonka nimi on _target_ ignoroidaan
+* lisää tmp-päätteisä tiedostoja repositorioon ja varmista että git jättää ne huomioimatta
 * lisää myös hakemisto nimeltä _target_ ja hakemiston sisälle joku tiedosto, varmista että target sisältöineen ei mene versionhallinnan alaisuuteen
 * tee muutos tiedostoon, älä lisää tiedostoa "staging"-alueelle
   * peru muutos (git status -komento antaa vihjeen miten tämä tapahtuu)
@@ -107,10 +107,7 @@ Luodaan nyt paikalliselle koneelle repositoriosta toinen klooni:
 * mene jälleen kloonattuun kopioon ja pullaa
 
 
-
-* hae osoitteesta https://github.com/mluukkai/ohtu2015/blob/master/viikko1/OhtuVarasto.zip?raw=true löytyvä zipattu paketti, pura se kloonattuun repositorioon
-* lisää .gitignore-tiedostoosi hakemisto _OhtuVarasto/target/_
-  * huom: hakemistoa ei vielä ole olemassa
+* hae osoitteesta https://github.com/mluukkai/ohtu2015/blob/master/viikko1/OhtuVarasto.zip?raw=true löytyvä zipattu paketti, pura se kloonattuun repositorioon siten, että **paketissa olevat tiedostot ja hakemistot tulevat repositorion juureen**
 * lisää ja committoi zipistä purettu hakemisto repositorioon ja pushaa se GitHubiin
 * katso vielä kerran selaimella että GitHubissa kaikki on ajan tasalla
 
