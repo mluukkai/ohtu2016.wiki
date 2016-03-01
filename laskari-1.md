@@ -110,7 +110,7 @@ Luodaan nyt paikalliselle koneelle repositoriosta toinen klooni:
 * lisää ja committoi zipistä purettu hakemisto repositorioon ja pushaa se GitHubiin
 * katso vielä kerran selaimella että GitHubissa kaikki on ajan tasalla
 
-Repositoriosi tulee näyttää tehtävän jälkeen suunilleen seuraavalta:
+Repositoriosi tulee näyttää tehtävän jälkeen suunilleen seuraavalta (poislukien tehtävissä lisätyt muut tiedostot ja hakemistot):
 
 ![kuva](https://raw.githubusercontent.com/mluukkai/ohtu2016/master/images/kuva1-3.png)
 
