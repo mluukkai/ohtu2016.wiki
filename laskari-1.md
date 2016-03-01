@@ -276,7 +276,7 @@ Ongelma ratkeaa kun teet ensin komennon <code>git pull</code> ja pushaat koodin 
 
 Tehtävässä 6 määrittelimme projektin testauskattavuuden _coberturan_ avulla. [coveralls.io](https://coveralls.io/)-palvelu mahdollistaa projektien koodikattavuuden julkaisemisen verkossa. 
 
-* kirjaudu [coveralssiin](https://coveralls.io/) (GitHub signin)
+* kirjaudu [Coveralssiin](https://coveralls.io/) (GitHub signin)
 * jos repositorio ei näy avautuvalla listalla, klikkaa "re-sync repos"
 * lisää repositorio coverallsin alaisuuteen
 
@@ -289,7 +289,7 @@ after_success:
   - mvn clean cobertura:cobertura coveralls:report
 ```
 
-Käytännössä pyydämme travisia onnistuneen buildin (eli komennon <code>mvn test</code>) jälkeen suorittamaan maven-komennon joka ensin suorittaa testien kattavuusanalyysin coberturalla ja sen jälkeen lähettää tiedot coverallsiin
+Käytännössä pyydämme Travisia suorittamaan onnistuneen buildin (eli komennon <code>mvn test</code>) jälkeen maven-komennon, joka ensin suorittaa testien kattavuusanalyysin coberturalla ja sen jälkeen lähettää tiedot coverallsiin
 
 Pushaa muutokset GitHubiin ja seuraa _sekä_ Travis-buildin lokia, että repositorion coveralls-sivua (jonne pääset repositorion vierestä olevasta _details_-napista)
 
