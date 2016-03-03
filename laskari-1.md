@@ -297,7 +297,7 @@ Lisää projektin _readme badge_ (ks. projektin coveralls-sivun oikea laita) rep
 
 Projektisi GitHub-sivun tulisi lopulta näyttää suunilleen seuraavalta:
 
-![kuva](https://raw.githubusercontent.com/mluukkai/ohtu2016/master/images/kuva1-5.png)
+![kuva](https://raw.githubusercontent.com/mluukkai/ohtu2016/master/images/kuva1-6.png)
 
 Huomaa, että Travisin ja Coverallsin badget eivät päivity täysin reaaliajassa. Eli vaikka projektin testikattavuus nousisi, kestää hetken ennen kuin badge näyttää tuoreen tilanteen.
 
