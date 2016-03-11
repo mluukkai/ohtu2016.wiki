@@ -1,8 +1,8 @@
 Kurssilla käsitellään ohjelmistotuotantoprojektien hallinnan, työvaiheiden ja työvälineiden perusteita. Erityinen painotus ketterissä ohjelmistotutantomenetelmissä.
 
-Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtävät ja ns. 
+Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtävät ja ns.
 
-**kurssin opetusjärjestelyt ja arvosteluperusteet** on kuvattu tarkemmin [luennon 1 kalvoilta](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento1.pdf?raw=true) 
+**kurssin opetusjärjestelyt ja arvosteluperusteet** on kuvattu tarkemmin [luennon 1 kalvoilta](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento1.pdf?raw=true)
 
 ## Ajankohtaista
 
@@ -10,7 +10,7 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
   *   *Huom:  * kaikki epäasialliset, halventavat ja jotain ihmisryhmää syrjivät kommentit kanavalla ovat kiellettyjä ja tälläisten kommenttien esittäjät poistetaan kanavalta
 
 ## Linkkejä
-* kalvot [1](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento1.pdf?raw=true) [2](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento2.pdf?raw=true) 
+* kalvot [1](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento1.pdf?raw=true) [2](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento2.pdf?raw=true)
 
 * laskarit: Sivuvalikossa
 * tehtävien palautus [http://ohtustats-2016.herokuapp.com/](http://ohtustats-2016.herokuapp.com/)
@@ -152,74 +152,73 @@ taustamateriaalia
 ## Viikko 4
 
 
-### luento 7: ma 30.3. B123 klo 14-16
+### luento 7: ma 11.4. B123 klo 14-16
 
 * ohjelmiston arkkitehtuuri
 * arkkitehtuuri ketterissä menetelmissä
 
-* [kalvot](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento7.pdf?raw=true
+* [kalvot](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento7.pdf?raw=true)
 
 taustamateriaalia
 
-* [http://msdn.microsoft.com/en-us/architecture/ff476940](http://msdn.microsoft.com/en-us/architecture/ff476940
-* [http://jamesshore.com/Agile-Book/incremental_design.html](http://jamesshore.com/Agile-Book/incremental_design.html
-* [http://butunclebob.com/ArticleS.UncleBob.IncrementalArchitecture](http://butunclebob.com/ArticleS.UncleBob.IncrementalArchitecture
-* [http://martinfowler.com/articles/designDead.html](http://martinfowler.com/articles/designDead.html
+* [http://msdn.microsoft.com/en-us/architecture/ff476940](http://msdn.microsoft.com/en-us/architecture/ff476940)
+* [http://jamesshore.com/Agile-Book/incremental_design.html](http://jamesshore.com/Agile-Book/incremental_design.html)
+* [http://butunclebob.com/ArticleS.UncleBob.IncrementalArchitecture](http://butunclebob.com/ArticleS.UncleBob.IncrementalArchitecture)
+* [http://martinfowler.com/articles/designDead.html](http://martinfowler.com/articles/designDead.html)
 
-### luento 8: ti 31.3. CK112 klo 12-14
+### luento 8: ti 12.4. CK112 klo 12-14
 
 * ohjelmiston suunnittelu osa 1
   * oliosuunnittelun periaatteita
   * suunnittelumalleja: composed method, static factory, strategy, command, template method
 
-* [kalvot](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento8.pdf?raw=true
+* [kalvot](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento8.pdf?raw=true)
 
-* [kalvoihin liittyvä koodi](https://github.com/mluukkai/ohtu2016/blob/master/web/luento8.md
+* [kalvoihin liittyvä koodi](https://github.com/mluukkai/ohtu2016/blob/master/web/luento8.md)
 
 taustamateriaalia
-* [http://www.ibm.com/developerworks/java/library/j-eaed4/index.html](http://www.ibm.com/developerworks/java/library/j-eaed4/index.html
-* [http://www.objectmentor.com/resources/articles/srp.pdf](http://www.objectmentor.com/resources/articles/srp.pdf
-* [http://www.artima.com/lejava/articles/designprinciples.html](http://www.artima.com/lejava/articles/designprinciples.html
-* [http://www.oodesign.com/strategy-pattern.html](http://www.oodesign.com/strategy-pattern.html
-* [http://sourcemaking.com/design_patterns/strategy](http://sourcemaking.com/design_patterns/strategy
-* [http://www.oodesign.com/command-pattern.html](http://www.oodesign.com/command-pattern.html
-* [http://sourcemaking.com/design_patterns/command](http://sourcemaking.com/design_patterns/command
-* [http://www.oodesign.com/template-method-pattern.html](http://www.oodesign.com/template-method-pattern.html
-* [http://www.netobjectives.com/PatternRepository/index.php?title=TheTemplateMethodPattern](http://www.netobjectives.com/PatternRepository/index.php?title=TheTemplateMethodPattern
+* [http://www.ibm.com/developerworks/java/library/j-eaed4/index.html](http://www.ibm.com/developerworks/java/library/j-eaed4/index.html)
+* [http://www.objectmentor.com/resources/articles/srp.pdf](http://www.objectmentor.com/resources/articles/srp.pdf)
+* [http://www.artima.com/lejava/articles/designprinciples.html](http://www.artima.com/lejava/articles/designprinciples.html)
+* [http://www.oodesign.com/strategy-pattern.html](http://www.oodesign.com/strategy-pattern.html)
+* [http://sourcemaking.com/design_patterns/strategy](http://sourcemaking.com/design_patterns/strategy)
+* [http://www.oodesign.com/command-pattern.html](http://www.oodesign.com/command-pattern.html)
+* [http://sourcemaking.com/design_patterns/command](http://sourcemaking.com/design_patterns/command)
+* [http://www.oodesign.com/template-method-pattern.html](http://www.oodesign.com/template-method-pattern.html)
+* [http://www.netobjectives.com/PatternRepository/index.php?title=TheTemplateMethodPattern](http://www.netobjectives.com/PatternRepository/index.php?title=TheTemplateMethodPattern)
 
 ### Laskarit 4
 
-* "tehtävät](Laskari-4
+* [tehtävät](Laskari-4)
 
 ### miniprojektin aloitus
 
-* [https://github.com/mluukkai/ohtu2016/wiki/miniprojekti](https://github.com/mluukkai/ohtu2016/wiki/miniprojekti
+* [https://github.com/mluukkai/ohtu2016/wiki/miniprojekti](https://github.com/mluukkai/ohtu2016/wiki/miniprojekti)
 
 ## Viikko 5
 
-  *HUOM:  * pääsisiloma 2.-8.4.
-
-### luento 9: ma 13.4. B123 klo 14-17
+### luento 9: ma 18.4. B123 klo 14-17
 
 * ohjelmiston suunnittelu osa 2
   * suunnittelumalleja: dekoraattori, komposiitti, proxy, adapteri, fasaadi, MVC, observer
   * domain driven design
   * DSL
 
-* [kalvot](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento9.pdf?raw=true
+* [kalvot](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento9.pdf?raw=true)
 
-* [kalvoihin liittyvä koodi](https://github.com/mluukkai/ohtu2016/blob/master/web/luento9.md
+* [kalvoihin liittyvä koodi](https://github.com/mluukkai/ohtu2016/blob/master/web/luento9.md)
 
 taustamateriaalia
 
-* [http://sourcemaking.com/design_patterns/decorator](http://sourcemaking.com/design_patterns/decorator
-* [http://sourcemaking.com/design_patterns/builder](http://sourcemaking.com/design_patterns/builder
-* [http://martinfowler.com/bliki/FluentInterface.html](http://martinfowler.com/bliki/FluentInterface.html
-* [http://www.infoq.com/articles/internal-dsls-java](http://www.infoq.com/articles/internal-dsls-java
-* [http://sourcemaking.com/design_patterns/composite](http://sourcemaking.com/design_patterns/composite
-* [http://sourcemaking.com/design_patterns/proxy](http://sourcemaking.com/design_patterns/proxy
-* [http://sourcemaking.com/design_patterns/adapter](http://sourcemaking.com/design_patterns/adapter
+* [http://sourcemaking.com/design_patterns/decorator](http://sourcemaking.com/design_patterns/decorator)
+* [http://sourcemaking.com/design_patterns/builder](http://sourcemaking.com/design_patterns/builder)
+* [http://martinfowler.com/bliki/FluentInterface.html](http://martinfowler.com/bliki/FluentInterface.html)
+* [http://www.infoq.com/articles/internal-dsls-java](http://www.infoq.com/articles/internal-dsls-java)
+* [http://sourcemaking.com/design_patterns/composite](http://sourcemaking.com/design_patterns/composite)
+* [http://sourcemaking.com/design_patterns/proxy](http://sourcemaking.com/design_patterns/proxy)
+* [http://sourcemaking.com/design_patterns/adapter](http://sourcemaking.com/design_patterns/adapter)
 * [http://www.infoq.com/articles/ddd-evolving-architecture](http://www.infoq.com/articles/ddd-evolving-architecture
+* <http://www.infoq.com/articles/ddd-evolving-architecture>
 * [http://martinfowler.com/eaaCatalog/serviceLayer.html](http://martinfowler.com/eaaCatalog/serviceLayer.html
 * [http://sourcemaking.com/design_patterns/facade](http://sourcemaking.com/design_patterns/facade
 * [http://sourcemaking.com/design_patterns/observer](http://sourcemaking.com/design_patterns/observer
