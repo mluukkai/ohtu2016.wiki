@@ -118,24 +118,22 @@ Kurssilla sis채lt채채 luentoja 4 tuntia viikossa, viikottaiset harjoitusteht채v�
     * Continuous integration
     * tutkiva testaaminen
 * [kalvot](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento6.pdf?raw=true)
-
-taustamateriaalia
-
-* [http://jamesshore.com/Agile-Book/test_driven_development.html](http://jamesshore.com/Agile-Book/test_driven_development.html)
-* [http://butunclebob.com/ArticleS.UncleBob.TheThreeRulesOfTdd](http://butunclebob.com/ArticleS.UncleBob.TheThreeRulesOfTdd)
-* [http://martinfowler.com/articles/mocksArentStubs.html](http://martinfowler.com/articles/mocksArentStubs.html)
-* [http://testobsessed.com/wp-content/uploads/2011/04/atddexample.pdf](http://testobsessed.com/wp-content/uploads/2011/04/atddexample.pdf)
-* [http://www.methodsandtools.com/archive/archive.php?id=23](http://www.methodsandtools.com/archive/archive.php?id=23)
-* [http://www.methodsandtools.com/archive/archive.php?id=72](http://www.methodsandtools.com/archive/archive.php?id=72)
-* [http://www.industriallogic.com/papers/storytest.pdf](http://www.industriallogic.com/papers/storytest.pdf)
-* [http://dannorth.net/introducing-bdd/](http://dannorth.net/introducing-bdd/)
-* [http://seleniumhq.org/docs/03_webdriver.html](http://seleniumhq.org/docs/03_webdriver.html)
-* [http://www.stevemcconnell.com/ieeesoftware/bp04.htm](http://www.stevemcconnell.com/ieeesoftware/bp04.htm)
-* [http://martinfowler.com/articles/continuousIntegration.html](http://martinfowler.com/articles/continuousIntegration.html)
-* [http://jamesshore.com/Agile-Book/continuous_integration.html](http://jamesshore.com/Agile-Book/continuous_integration.html)
-* [http://www.thoughtworks.com/insights/blog/case-continuous-delivery](http://www.thoughtworks.com/insights/blog/case-continuous-delivery)
-* [http://www.satisfice.com/articles/et-article.pdf](http://www.satisfice.com/articles/et-article.pdf)
-* [http://www.satisfice.com/articles/what_is_et.shtml](http://www.satisfice.com/articles/what_is_et.shtml)
+* taustamateriaalia
+  * [http://jamesshore.com/Agile-Book/test_driven_development.html](http://jamesshore.com/Agile-Book/test_driven_development.html)
+  * [http://butunclebob.com/ArticleS.UncleBob.TheThreeRulesOfTdd](http://butunclebob.com/ArticleS.UncleBob.TheThreeRulesOfTdd)
+  * [http://martinfowler.com/articles/mocksArentStubs.html](http://martinfowler.com/articles/mocksArentStubs.html)
+  * [http://testobsessed.com/wp-content/uploads/2011/04/atddexample.pdf](http://testobsessed.com/wp-content/uploads/2011/04/atddexample.pdf)
+  * [http://www.methodsandtools.com/archive/archive.php?id=23](http://www.methodsandtools.com/archive/archive.php?id=23)
+  * [http://www.methodsandtools.com/archive/archive.php?id=72](http://www.methodsandtools.com/archive/archive.php?id=72)
+  * [http://www.industriallogic.com/papers/storytest.pdf](http://www.industriallogic.com/papers/storytest.pdf)
+  * [http://dannorth.net/introducing-bdd/](http://dannorth.net/introducing-bdd/)
+  * [http://seleniumhq.org/docs/03_webdriver.html](http://seleniumhq.org/docs/03_webdriver.html)
+  * [http://www.stevemcconnell.com/ieeesoftware/bp04.htm](http://www.stevemcconnell.com/ieeesoftware/bp04.htm)
+  * [http://martinfowler.com/articles/continuousIntegration.html](http://martinfowler.com/articles/continuousIntegration.html)
+  * [http://jamesshore.com/Agile-Book/continuous_integration.html](http://jamesshore.com/Agile-Book/continuous_integration.html)
+  * [http://www.thoughtworks.com/insights/blog/case-continuous-delivery](http://www.thoughtworks.com/insights/blog/case-continuous-delivery)
+  * [http://www.satisfice.com/articles/et-article.pdf](http://www.satisfice.com/articles/et-article.pdf)
+  * [http://www.satisfice.com/articles/what_is_et.shtml](http://www.satisfice.com/articles/what_is_et.shtml)
 
 ### laskarit
 
@@ -147,20 +145,17 @@ taustamateriaalia
 
 ## Viikko 4
 
-
 ### luento 7: ma 11.4. B123 klo 14-16
 
 * aiheet
   * ohjelmiston arkkitehtuuri
   * arkkitehtuuri ketteriss채 menetelmiss채
 * [kalvot](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento7.pdf?raw=true)
-
-taustamateriaalia
-
-* [http://msdn.microsoft.com/en-us/architecture/ff476940](http://msdn.microsoft.com/en-us/architecture/ff476940)
-* [http://jamesshore.com/Agile-Book/incremental_design.html](http://jamesshore.com/Agile-Book/incremental_design.html)
-* [http://butunclebob.com/ArticleS.UncleBob.IncrementalArchitecture](http://butunclebob.com/ArticleS.UncleBob.IncrementalArchitecture)
-* [http://martinfowler.com/articles/designDead.html](http://martinfowler.com/articles/designDead.html)
+* taustamateriaalia
+  * [http://msdn.microsoft.com/en-us/architecture/ff476940](http://msdn.microsoft.com/en-us/architecture/ff476940)
+  * [http://jamesshore.com/Agile-Book/incremental_design.html](http://jamesshore.com/Agile-Book/incremental_design.html)
+  * [http://butunclebob.com/ArticleS.UncleBob.IncrementalArchitecture](http://butunclebob.com/ArticleS.UncleBob.IncrementalArchitecture)
+  * [http://martinfowler.com/articles/designDead.html](http://martinfowler.com/articles/designDead.html)
 
 ### luento 8: ti 12.4. CK112 klo 12-14
 
@@ -262,4 +257,4 @@ taustamateriaalia
 
 ## kurssikoe
 
-Tiistaina 10.5. salissa A111 klo 16.00
+* Tiistaina 10.5. salissa A111 klo 16.00
