@@ -20,8 +20,9 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 
 ### luento 1: ma 14.3. B123 klo 14-16
 
-* johdanto, ohjelmistoprosessin vaiheet, prosessimallit
-* tekniset asiat: versionhallinnan ja buildhallinnan alkeet
+* aiheina
+  * johdanto, ohjelmistoprosessin vaiheet, prosessimallit
+  * tekniset asiat: versionhallinnan ja buildhallinnan alkeet
 
 * [kalvot](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento1.pdf?raw=true)
 
@@ -33,11 +34,10 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 
 ### luento 2: ti 15.3. CK112 klo 12-14
 
-* ketterä/iteratiivinen ohjelmistoprosessi: scrum
-* design pattern of the day: dependency injection
-
+* aiheina
+  * ketterä/iteratiivinen ohjelmistoprosessi: scrum
+  * design pattern of the day: dependency injection
 * [kalvot](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento2.pdf?raw=true)
-
 * taustamaterialia:
   * [http://assets.scrumfoundation.com/downloads/1/scrumprimer121.pdf](http://assets.scrumfoundation.com/downloads/1/scrumprimer121.pdf)
   * [http://www.scrumguides.org/](http://www.scrumguides.org/)
@@ -46,20 +46,19 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 
 ### Laskarit 1
 
-* [tehtävät](Laskari-1)
+* [tehtävät](Laskari-1) deadline su 20.3. klo 23.59
 
 ## Viikko 2
 
 ### luento 3: ma 21.3. B123 klo 14-16
 
-* vaatimusmäärittely
-* ketterä vaatimustenhallinta ja projektisuunnittelu, osa 1:
-  * vaatimusten kerääminen
-  * vaatimusten dokumentointi: user storyt
-  * estimointi
-
-* [kalvot](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento3.pdf?raw=true]
-
+* aiheina
+  * vaatimusmäärittely
+  * ketterä vaatimustenhallinta ja projektisuunnittelu, osa 1:
+    * vaatimusten kerääminen
+    * vaatimusten dokumentointi: user storyt
+    * estimointi
+* [kalvot](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento3.pdf?raw=true)
 * taustamateriaalia
   * Sommerville: "Integrated requirements engineering: a tutorial](http://ieeexplore.ieee.org/search/srchabstract.jsp?tp=&arnumber=1377118&openedRefinements%3D*%26filter%3DAND%28NOT%284283010803%29%29%26searchField%3DSearch+All%26queryText%3DIntegrated+requirements+engineering%3A+a+tutorial]
   ** huom: artikkeli downloadattavissa vain laitoksen verkosta. paikallinen kopio "täällä](https://www.cs.helsinki.fi/i/mluukkai/sommerville.pdf]
@@ -72,13 +71,13 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 
 ### luento 4: ti 22.3. CK112 klo 12-14
 
-* vaatimusmäärittely
-  * hyvän backlogin tunnusmerkit
-  * release planning
-* ketterä vaatimustenhallinta ja projektisuunnittelu, osa 2:
-  * iteration suunnittelu
-  * edistymisen raportointi
-
+* aiheina
+  * vaatimusmäärittely
+    * hyvän backlogin tunnusmerkit
+    * release planning
+  * ketterä vaatimustenhallinta ja projektisuunnittelu, osa 2:
+    * iteration suunnittelu
+    * edistymisen raportointi
 * [kalvot](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento4.pdf?raw=true)
 
 * taustamateriaalia
@@ -89,7 +88,6 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
   * [http://www.mountaingoatsoftware.com/scrum/sprint-planning-meeting](http://www.mountaingoatsoftware.com/scrum/sprint-planning-meeting)
   * [http://jamesshore.com/Agile-Book/the_planning_game.html](http://jamesshore.com/Agile-Book/the_planning_game.html)
   * [http://www.mountaingoatsoftware.com/scrum/sprint-backlog](http://www.mountaingoatsoftware.com/scrum/sprint-backlog)
-
 
 ### Laskarit 2
 
