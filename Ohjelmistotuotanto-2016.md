@@ -47,6 +47,8 @@ Kurssilla sis채lt채채 luentoja 4 tuntia viikossa, viikottaiset harjoitusteht채v�
 
 ## Viikko 2
 
+*HUOM: p채채sisiloma 24.-30.3.*
+
 ### luento 3: ma 21.3. B123 klo 14-16
 
 * aiheina
