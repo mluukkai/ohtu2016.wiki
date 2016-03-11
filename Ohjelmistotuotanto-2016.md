@@ -57,8 +57,8 @@ Kurssilla sis채lt채채 luentoja 4 tuntia viikossa, viikottaiset harjoitusteht채v�
     * estimointi
 * [kalvot](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento3.pdf?raw=true)
 * taustamateriaalia
-  * Sommerville: "Integrated requirements engineering: a tutorial](http://ieeexplore.ieee.org/search/srchabstract.jsp?tp=&arnumber=1377118&openedRefinements%3D*%26filter%3DAND%28NOT%284283010803%29%29%26searchField%3DSearch+All%26queryText%3DIntegrated+requirements+engineering%3A+a+tutorial]
-  ** huom: artikkeli downloadattavissa vain laitoksen verkosta. paikallinen kopio "t채채ll채](https://www.cs.helsinki.fi/i/mluukkai/sommerville.pdf]
+  * Sommerville: [Integrated requirements engineering: a tutorial](http://ieeexplore.ieee.org/search/srchabstract.jsp?tp=&arnumber=1377118&openedRefinements%3D*%26filter%3DAND%28NOT%284283010803%29%29%26searchField%3DSearch+All%26queryText%3DIntegrated+requirements+engineering%3A+a+tutorial)
+  * **huom:** artikkeli downloadattavissa vain laitoksen verkosta. paikallinen kopio [t채채ll채](https://www.cs.helsinki.fi/i/mluukkai/sommerville.pdf)
   * [Lean startup](http://theleanstartup.com/principles)
   * Kniberg: [Scrum and XP form the trenches](http://www.infoq.com/minibooks/scrum-xp-from-the-trenches) sivut 9-55
   * Shore: Art of agile development, luvut [release planning](http://www.jamesshore.com/Agile-Book/release_planning.html) ja [stories](http://www.jamesshore.com/Agile-Book/stories.html)
@@ -78,7 +78,7 @@ Kurssilla sis채lt채채 luentoja 4 tuntia viikossa, viikottaiset harjoitusteht채v�
 * taustamateriaalia
   * [http://www.romanpichler.com/blog/product-backlog/making-the-product-backlog-deep/](http://www.romanpichler.com/blog/product-backlog/making-the-product-backlog-deep/)
   * [http://www.romanpichler.com/blog/product-backlog/grooming-the-product-backlog/](http://www.romanpichler.com/blog/product-backlog/grooming-the-product-backlog/)
-  * Kniberg: [Scrum and XP form the trenches](http://www.infoq.com/minibooks/scrum-xp-from-the-trenches sivut 9-55
+  * Kniberg: [Scrum and XP form the trenches](http://www.infoq.com/minibooks/scrum-xp-from-the-trenches) sivut 9-55
   * ](http://www.richardlawrence.info/2009/10/28/patterns-for-splitting-user-stories/](http://www.richardlawrence.info/2009/10/28/patterns-for-splitting-user-stories/)
   * [http://www.mountaingoatsoftware.com/scrum/sprint-planning-meeting](http://www.mountaingoatsoftware.com/scrum/sprint-planning-meeting)
   * [http://jamesshore.com/Agile-Book/the_planning_game.html](http://jamesshore.com/Agile-Book/the_planning_game.html)
