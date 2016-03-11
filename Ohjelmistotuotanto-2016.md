@@ -149,6 +149,10 @@ taustamateriaalia
 
 * [tehtävät](Laskari-3)
 
+### miniprojektin aloitus
+
+* [https://github.com/mluukkai/ohtu2016/wiki/miniprojekti](https://github.com/mluukkai/ohtu2016/wiki/miniprojekti)
+
 ## Viikko 4
 
 
@@ -191,9 +195,7 @@ taustamateriaalia
 
 * [tehtävät](Laskari-4)
 
-### miniprojektin aloitus
-
-* [https://github.com/mluukkai/ohtu2016/wiki/miniprojekti](https://github.com/mluukkai/ohtu2016/wiki/miniprojekti)
+### miniprojekti: sprintin 1 demo ja sprintin 2 suunnittelu
 
 ## Viikko 5
 
@@ -219,11 +221,11 @@ taustamateriaalia
 * [http://sourcemaking.com/design_patterns/adapter](http://sourcemaking.com/design_patterns/adapter)
 * [http://www.infoq.com/articles/ddd-evolving-architecture](http://www.infoq.com/articles/ddd-evolving-architecture
 * <http://www.infoq.com/articles/ddd-evolving-architecture>
-* [http://martinfowler.com/eaaCatalog/serviceLayer.html](http://martinfowler.com/eaaCatalog/serviceLayer.html
-* [http://sourcemaking.com/design_patterns/facade](http://sourcemaking.com/design_patterns/facade
-* [http://sourcemaking.com/design_patterns/observer](http://sourcemaking.com/design_patterns/observer
+* <http://martinfowler.com/eaaCatalog/serviceLayer.html>
+* <http://sourcemaking.com/design_patterns/facade>
+* <http://sourcemaking.com/design_patterns/observer>
 
-### luento 10: ti 14.4. CK112 klo 12-14
+### luento 10: ti 19.4. CK112 klo 12-14
 
 * ohjelmiston suunnittelu osa 3
   * koodinhajut
@@ -231,25 +233,25 @@ taustamateriaalia
 * käytetäänkö ketteriä menetelmiä ja toimivatko ne?
 * katsaus kokeen kannalta tärkeimpiin asioihin
 
-* [kalvot](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento10.pdf?raw=true
+* [kalvot](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento10.pdf?raw=true)
 
 taustamateriaalia
 
-* [http://www.infoq.com/articles/technical-debt-levison](http://www.infoq.com/articles/technical-debt-levison
-* [http://blogs.construx.com/blogs/stevemcc/archive/2007/11/01/technical-debt-2.aspx](http://blogs.construx.com/blogs/stevemcc/archive/2007/11/01/technical-debt-2.aspx
-* [http://msdn.microsoft.com/en-us/magazine/ee819135.aspx](http://msdn.microsoft.com/en-us/magazine/ee819135.aspx
-* [http://sourcemaking.com/refactoring/bad-smells-in-code](http://sourcemaking.com/refactoring/bad-smells-in-code
-* [http://c2.com/xp/CodeSmell.html](http://c2.com/xp/CodeSmell.html
-* [http://wiki.java.net/bin/view/People/SmellsToRefactorings](http://wiki.java.net/bin/view/People/SmellsToRefactorings
-* [http://www.codinghorror.com/blog/2006/05/code-smells.html](http://www.codinghorror.com/blog/2006/05/code-smells.html
-* [http://sourcemaking.com/refactoring](http://sourcemaking.com/refactoring
-* "Survey on agile and lean usage in Finnish software industry](http://dl.acm.org/citation.cfm?id=2372251.2372275&coll=DL&dl=GUIDE
+* [http://www.infoq.com/articles/technical-debt-levison](http://www.infoq.com/articles/technical-debt-levison)
+* [http://blogs.construx.com/blogs/stevemcc/archive/2007/11/01/technical-debt-2.aspx](http://blogs.construx.com/blogs/stevemcc/archive/2007/11/01/technical-debt-2.aspx)
+* [http://msdn.microsoft.com/en-us/magazine/ee819135.aspx](http://msdn.microsoft.com/en-us/magazine/ee819135.aspx)
+* [http://sourcemaking.com/refactoring/bad-smells-in-code](http://sourcemaking.com/refactoring/bad-smells-in-code)
+* [http://c2.com/xp/CodeSmell.html](http://c2.com/xp/CodeSmell.html)
+* [http://wiki.java.net/bin/view/People/SmellsToRefactorings](http://wiki.java.net/bin/view/People/SmellsToRefactorings)
+* [http://www.codinghorror.com/blog/2006/05/code-smells.html](http://www.codinghorror.com/blog/2006/05/code-smells.html)
+* [http://sourcemaking.com/refactoring](http://sourcemaking.com/refactoring)
+* "Survey on agile and lean usage in Finnish software industry](http://dl.acm.org/citation.cfm?id=2372251.2372275&coll=DL&dl=GUIDE)
 
 ### Laskarit 5
 
-* "tehtävät](Laskari-5
+* [tehtävät](Laskari-5)
 
-### miniprojekti: sprintin 1 demo ja sprintin 2 suunnittelu
+### miniprojekti: sprintin 2 demo ja sprintin 3 suunnittelu
 
 ## Viikko 6
 
@@ -257,9 +259,9 @@ taustamateriaalia
 
 ### Laskarit 6
 
-* "tehtävät](Laskari-6
+* [tehtävät](Laskari-6)
 
-### miniprojekti: sprintin 2 demo ja sprintin 3 suunnittelu
+### miniprojekti: sprintin 3 demo ja sprintin 4 suunnittelu
 
 ## Viikko 7
 
@@ -267,8 +269,12 @@ taustamateriaalia
 
 ### Laskarit 7
 
-* "tehtävät](Laskari-7
+* [tehtävät](Laskari-7)
 
 ### miniprojekti, loppudemot
 
-* miniprojektin kolmannen sprintin demot 29.4. kello 10:15 - 11:45 salissa CK112
+* miniprojektin kolmannen sprintin demot myöhemmin ilmoitettavana ajankohtana
+
+## kurssikoe
+
+Tiistaina 10.5. salissa A111 klo 16.00
