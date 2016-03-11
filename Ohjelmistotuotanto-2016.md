@@ -88,7 +88,7 @@ Kurssilla sis채lt채채 luentoja 4 tuntia viikossa, viikottaiset harjoitusteht채v�
 
 ### Laskarit 2
 
-* [teht채v채t](Laskari-2) deadline 3.4. klo 23.59
+* [teht채v채t](Laskari-2) deadline su 3.4. klo 23.59
 
 ## Viikko 3
 
@@ -139,7 +139,7 @@ Kurssilla sis채lt채채 luentoja 4 tuntia viikossa, viikottaiset harjoitusteht채v�
 
 ### laskarit
 
-* [teht채v채t](Laskari-3) deadline 10.4. klo 23.59
+* [teht채v채t](Laskari-3) deadline su 10.4. klo 23.59
 
 ### miniprojektin aloitus
 
