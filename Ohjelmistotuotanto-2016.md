@@ -2,15 +2,15 @@ Kurssilla käsitellään ohjelmistotuotantoprojektien hallinnan, työvaiheiden j
 
 Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtävät ja ns. 
 
-*kurssin opetusjärjestelyt ja arvosteluperusteet on kuvattu tarkemmin "luennon 1 kalvoilta":https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento1.pdf?raw=true*
+*kurssin opetusjärjestelyt ja arvosteluperusteet on kuvattu tarkemmin [luennon 1 kalvoilta](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento1.pdf?raw=true) *
 
 h2. Ajankohtaista
 
-* kurssin irc-kanava "#ohtu2016":http://chat.mibbit.com/?server=ircnet.eversible.com&channel=%23ohtu2016
+* kurssin irc-kanava [#ohtu2016](http://chat.mibbit.com/?server=ircnet.eversible.com&channel=%23ohtu2016)
   * **Huom:** kaikki epäasialliset, halventavat ja jotain ihmisryhmää syrjivät kommentit kanavalla ovat kiellettyjä ja tälläisten kommenttien esittäjät poistetaan kanavalta
 
 h2. Linkkejä
-* kalvot "1":https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento1.pdf?raw=true "2":https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento2.pdf?raw=true 
+* kalvot [1](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento1.pdf?raw=true) [2](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento2.pdf?raw=true) 
 
 * laskarit: Sivuvalikossa
 * tehtävien palautus [http://ohtustats-2016.herokuapp.com/](http://ohtustats-2016.herokuapp.com/)
@@ -23,7 +23,7 @@ h3. luento 1: ma 14.3. B123 klo 14-16
 * johdanto, ohjelmistoprosessin vaiheet, prosessimallit
 * tekniset asiat: versionhallinnan ja buildhallinnan alkeet
 
-* "kalvot":https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento1.pdf?raw=true
+* [kalvot":https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento1.pdf?raw=true
 
 * taustamateriaalia:
 ** Martin Fowler The New Methodology "http://martinfowler.com/articles/newMethodology.html":http://martinfowler.com/articles/newMethodology.html
