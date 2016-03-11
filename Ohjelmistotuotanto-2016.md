@@ -23,7 +23,7 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 * johdanto, ohjelmistoprosessin vaiheet, prosessimallit
 * tekniset asiat: versionhallinnan ja buildhallinnan alkeet
 
-* [kalvot](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento1.pdf?raw=true
+* [kalvot](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento1.pdf?raw=true)
 
 * taustamateriaalia:
   * Martin Fowler The New Methodology [http://martinfowler.com/articles/newMethodology.html](http://martinfowler.com/articles/newMethodology.html)
