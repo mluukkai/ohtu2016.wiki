@@ -36,21 +36,21 @@ Kurssilla sis채lt채채 luentoja 4 tuntia viikossa, viikottaiset harjoitusteht채v�
 * ketter채/iteratiivinen ohjelmistoprosessi: scrum
 * design pattern of the day: dependency injection
 
-* [kalvot](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento2.pdf?raw=true
+* [kalvot](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento2.pdf?raw=true)
 
 * taustamaterialia:
-  * [http://assets.scrumfoundation.com/downloads/1/scrumprimer121.pdf](http://assets.scrumfoundation.com/downloads/1/scrumprimer121.pdf
-  * [http://www.scrumguides.org/](http://www.scrumguides.org/
-  * [http://www.martinfowler.com/bliki/FlaccidScrum.html](http://www.martinfowler.com/bliki/FlaccidScrum.html
-  * [http://jamesshore.com/Blog/Dependency-Injection-Demystified.html](http://jamesshore.com/Blog/Dependency-Injection-Demystified.html
+  * [http://assets.scrumfoundation.com/downloads/1/scrumprimer121.pdf](http://assets.scrumfoundation.com/downloads/1/scrumprimer121.pdf)
+  * [http://www.scrumguides.org/](http://www.scrumguides.org/)
+  * [http://www.martinfowler.com/bliki/FlaccidScrum.html](http://www.martinfowler.com/bliki/FlaccidScrum.html)
+  * [http://jamesshore.com/Blog/Dependency-Injection-Demystified.html](http://jamesshore.com/Blog/Dependency-Injection-Demystified.html)
 
 ### Laskarit 1
 
-* "teht채v채t](Laskari-1
+* [teht채v채t](Laskari-1)
 
 ## Viikko 2
 
-### luento 3: ma 16.3. B123 klo 14-16
+### luento 3: ma 21.3. B123 klo 14-16
 
 * vaatimusm채채rittely
 * ketter채 vaatimustenhallinta ja projektisuunnittelu, osa 1:
@@ -58,19 +58,19 @@ Kurssilla sis채lt채채 luentoja 4 tuntia viikossa, viikottaiset harjoitusteht채v�
   * vaatimusten dokumentointi: user storyt
   * estimointi
 
-* [kalvot](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento3.pdf?raw=true
+* [kalvot](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento3.pdf?raw=true]
 
 * taustamateriaalia
-  * Sommerville: "Integrated requirements engineering: a tutorial](http://ieeexplore.ieee.org/search/srchabstract.jsp?tp=&arnumber=1377118&openedRefinements%3D*%26filter%3DAND%28NOT%284283010803%29%29%26searchField%3DSearch+All%26queryText%3DIntegrated+requirements+engineering%3A+a+tutorial
-  ** huom: artikkeli downloadattavissa vain laitoksen verkosta. paikallinen kopio "t채채ll채](https://www.cs.helsinki.fi/i/mluukkai/sommerville.pdf
-  * "Lean startup](http://theleanstartup.com/principles
-  * Kniberg: "Scrum and XP form the trenches](http://www.infoq.com/minibooks/scrum-xp-from-the-trenches sivut 9-55
-  * Shore: Art of agile development, luvut "release planning](http://www.jamesshore.com/Agile-Book/release_planning.html ja "stories](http://www.jamesshore.com/Agile-Book/stories.html
+  * Sommerville: "Integrated requirements engineering: a tutorial](http://ieeexplore.ieee.org/search/srchabstract.jsp?tp=&arnumber=1377118&openedRefinements%3D*%26filter%3DAND%28NOT%284283010803%29%29%26searchField%3DSearch+All%26queryText%3DIntegrated+requirements+engineering%3A+a+tutorial]
+  ** huom: artikkeli downloadattavissa vain laitoksen verkosta. paikallinen kopio "t채채ll채](https://www.cs.helsinki.fi/i/mluukkai/sommerville.pdf]
+  * [Lean startup](http://theleanstartup.com/principles)
+  * Kniberg: [Scrum and XP form the trenches](http://www.infoq.com/minibooks/scrum-xp-from-the-trenches) sivut 9-55
+  * Shore: Art of agile development, luvut [release planning](http://www.jamesshore.com/Agile-Book/release_planning.html) ja [stories](http://www.jamesshore.com/Agile-Book/stories.html)
   * Rasmussen: The Agile Samurai, luvut 6-8
-  * [http://xp123.com/articles/invest-in-good-stories-and-smart-tasks/](http://xp123.com/articles/invest-in-good-stories-and-smart-tasks/
+  * [http://xp123.com/articles/invest-in-good-stories-and-smart-tasks/](http://xp123.com/articles/invest-in-good-stories-and-smart-tasks/)
 
 
-### luento 4: ti 17.3. CK112 klo 12-14
+### luento 4: ti 22.3. CK112 klo 12-14
 
 * vaatimusm채채rittely
   * hyv채n backlogin tunnusmerkit
@@ -79,25 +79,27 @@ Kurssilla sis채lt채채 luentoja 4 tuntia viikossa, viikottaiset harjoitusteht채v�
   * iteration suunnittelu
   * edistymisen raportointi
 
-* [kalvot](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento4.pdf?raw=true
+* [kalvot](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento4.pdf?raw=true)
 
 * taustamateriaalia
-  * [http://www.romanpichler.com/blog/product-backlog/making-the-product-backlog-deep/](http://www.romanpichler.com/blog/product-backlog/making-the-product-backlog-deep/
-  * [http://www.romanpichler.com/blog/product-backlog/grooming-the-product-backlog/](http://www.romanpichler.com/blog/product-backlog/grooming-the-product-backlog/
-  * Kniberg: "Scrum and XP form the trenches](http://www.infoq.com/minibooks/scrum-xp-from-the-trenches sivut 9-55
-  * ](http://www.richardlawrence.info/2009/10/28/patterns-for-splitting-user-stories/](http://www.richardlawrence.info/2009/10/28/patterns-for-splitting-user-stories/
-  * [http://www.mountaingoatsoftware.com/scrum/sprint-planning-meeting](http://www.mountaingoatsoftware.com/scrum/sprint-planning-meeting
-  * [http://jamesshore.com/Agile-Book/the_planning_game.html](http://jamesshore.com/Agile-Book/the_planning_game.html
-  * [http://www.mountaingoatsoftware.com/scrum/sprint-backlog](http://www.mountaingoatsoftware.com/scrum/sprint-backlog
+  * [http://www.romanpichler.com/blog/product-backlog/making-the-product-backlog-deep/](http://www.romanpichler.com/blog/product-backlog/making-the-product-backlog-deep/)
+  * [http://www.romanpichler.com/blog/product-backlog/grooming-the-product-backlog/](http://www.romanpichler.com/blog/product-backlog/grooming-the-product-backlog/)
+  * Kniberg: [Scrum and XP form the trenches](http://www.infoq.com/minibooks/scrum-xp-from-the-trenches sivut 9-55
+  * ](http://www.richardlawrence.info/2009/10/28/patterns-for-splitting-user-stories/](http://www.richardlawrence.info/2009/10/28/patterns-for-splitting-user-stories/)
+  * [http://www.mountaingoatsoftware.com/scrum/sprint-planning-meeting](http://www.mountaingoatsoftware.com/scrum/sprint-planning-meeting)
+  * [http://jamesshore.com/Agile-Book/the_planning_game.html](http://jamesshore.com/Agile-Book/the_planning_game.html)
+  * [http://www.mountaingoatsoftware.com/scrum/sprint-backlog](http://www.mountaingoatsoftware.com/scrum/sprint-backlog)
 
 
 ### Laskarit 2
 
-* "teht채v채t](Laskari-2
+* [teht채v채t](Laskari-2)
 
 ## Viikko 3
 
-### luento 5: ma 23.3. B123 klo 14-16
+*HUOM: p채채sisiloma 24.-30.3.*
+
+### luento 5: ma 4.4. B123 klo 14-16
 
 * testaus, osa 1
   * verifiointi ja validointi
@@ -106,16 +108,16 @@ Kurssilla sis채lt채채 luentoja 4 tuntia viikossa, viikottaiset harjoitusteht채v�
   * testitapausten valinta
   * testauksen kattavuuden mittaus
 
-* [kalvot](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento5.pdf?raw=true
+* [kalvot](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento5.pdf?raw=true)
 
 * taustamateriaalia
-  * [http://jamesshore.com/Agile-Book/pair_programming.html](http://jamesshore.com/Agile-Book/pair_programming.html
-  * [http://jamesshore.com/Agile-Book/collective_code_ownership.html](http://jamesshore.com/Agile-Book/collective_code_ownership.html
-  * [http://jamesshore.com/Agile-Book/coding_standards.html](http://jamesshore.com/Agile-Book/coding_standards.html
-  * [http://c2.com/cgi/wiki?InternalAndExternalQuality](http://c2.com/cgi/wiki?InternalAndExternalQuality
-  * [http://en.wikipedia.org/wiki/Mutation_testing](http://en.wikipedia.org/wiki/Mutation_testing
+  * [http://jamesshore.com/Agile-Book/pair_programming.html](http://jamesshore.com/Agile-Book/pair_programming.html)
+  * [http://jamesshore.com/Agile-Book/collective_code_ownership.html](http://jamesshore.com/Agile-Book/collective_code_ownership.html)
+  * [http://jamesshore.com/Agile-Book/coding_standards.html](http://jamesshore.com/Agile-Book/coding_standards.html)
+  * [http://c2.com/cgi/wiki?InternalAndExternalQuality](http://c2.com/cgi/wiki?InternalAndExternalQuality)
+  * [http://en.wikipedia.org/wiki/Mutation_testing](http://en.wikipedia.org/wiki/Mutation_testing)
 
-### luento 6: ti 24.3. CK112 klo 12-14
+### luento 6: ti 5.4. CK112 klo 12-14
 
 * testaus, osa 2
   * TDD
@@ -123,33 +125,32 @@ Kurssilla sis채lt채채 luentoja 4 tuntia viikossa, viikottaiset harjoitusteht채v�
   * Continuous integration
   * tutkiva testaaminen
 
-* [kalvot](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento6.pdf?raw=true
+* [kalvot](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento6.pdf?raw=true)
 
 taustamateriaalia
 
-* [http://jamesshore.com/Agile-Book/test_driven_development.html](http://jamesshore.com/Agile-Book/test_driven_development.html
-* [http://butunclebob.com/ArticleS.UncleBob.TheThreeRulesOfTdd](http://butunclebob.com/ArticleS.UncleBob.TheThreeRulesOfTdd
-* [http://martinfowler.com/articles/mocksArentStubs.html](http://martinfowler.com/articles/mocksArentStubs.html
-* [http://testobsessed.com/wp-content/uploads/2011/04/atddexample.pdf](http://testobsessed.com/wp-content/uploads/2011/04/atddexample.pdf
-* [http://www.methodsandtools.com/archive/archive.php?id=23](http://www.methodsandtools.com/archive/archive.php?id=23
-* [http://www.methodsandtools.com/archive/archive.php?id=72](http://www.methodsandtools.com/archive/archive.php?id=72
-* [http://www.industriallogic.com/papers/storytest.pdf](http://www.industriallogic.com/papers/storytest.pdf
-* [http://dannorth.net/introducing-bdd/](http://dannorth.net/introducing-bdd/
-* [http://seleniumhq.org/docs/03_webdriver.html](http://seleniumhq.org/docs/03_webdriver.html
-* [http://www.stevemcconnell.com/ieeesoftware/bp04.htm](http://www.stevemcconnell.com/ieeesoftware/bp04.htm
-* [http://martinfowler.com/articles/continuousIntegration.html](http://martinfowler.com/articles/continuousIntegration.html
-* [http://jamesshore.com/Agile-Book/continuous_integration.html](http://jamesshore.com/Agile-Book/continuous_integration.html
-* [http://www.thoughtworks.com/insights/blog/case-continuous-delivery](http://www.thoughtworks.com/insights/blog/case-continuous-delivery
-* [http://www.satisfice.com/articles/et-article.pdf](http://www.satisfice.com/articles/et-article.pdf
-* [http://www.satisfice.com/articles/what_is_et.shtml](http://www.satisfice.com/articles/what_is_et.shtml
+* [http://jamesshore.com/Agile-Book/test_driven_development.html](http://jamesshore.com/Agile-Book/test_driven_development.html)
+* [http://butunclebob.com/ArticleS.UncleBob.TheThreeRulesOfTdd](http://butunclebob.com/ArticleS.UncleBob.TheThreeRulesOfTdd)
+* [http://martinfowler.com/articles/mocksArentStubs.html](http://martinfowler.com/articles/mocksArentStubs.html)
+* [http://testobsessed.com/wp-content/uploads/2011/04/atddexample.pdf](http://testobsessed.com/wp-content/uploads/2011/04/atddexample.pdf)
+* [http://www.methodsandtools.com/archive/archive.php?id=23](http://www.methodsandtools.com/archive/archive.php?id=23)
+* [http://www.methodsandtools.com/archive/archive.php?id=72](http://www.methodsandtools.com/archive/archive.php?id=72)
+* [http://www.industriallogic.com/papers/storytest.pdf](http://www.industriallogic.com/papers/storytest.pdf)
+* [http://dannorth.net/introducing-bdd/](http://dannorth.net/introducing-bdd/)
+* [http://seleniumhq.org/docs/03_webdriver.html](http://seleniumhq.org/docs/03_webdriver.html)
+* [http://www.stevemcconnell.com/ieeesoftware/bp04.htm](http://www.stevemcconnell.com/ieeesoftware/bp04.htm)
+* [http://martinfowler.com/articles/continuousIntegration.html](http://martinfowler.com/articles/continuousIntegration.html)
+* [http://jamesshore.com/Agile-Book/continuous_integration.html](http://jamesshore.com/Agile-Book/continuous_integration.html)
+* [http://www.thoughtworks.com/insights/blog/case-continuous-delivery](http://www.thoughtworks.com/insights/blog/case-continuous-delivery)
+* [http://www.satisfice.com/articles/et-article.pdf](http://www.satisfice.com/articles/et-article.pdf)
+* [http://www.satisfice.com/articles/what_is_et.shtml](http://www.satisfice.com/articles/what_is_et.shtml)
 
 ### laskarit
 
-* "teht채v채t](Laskari-3
+* [teht채v채t](Laskari-3)
 
 ## Viikko 4
 
-  *HUOM:  * p채채sisiloma 2.-8.4.
 
 ### luento 7: ma 30.3. B123 klo 14-16
 
