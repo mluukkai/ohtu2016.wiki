@@ -1,6 +1,6 @@
 ## Huom: ohjausta tehtävien tekoon xxx
 
-### Tehtävien palautuksen deadline su 22.3. klo 23.59
+### Tehtävien palautuksen deadline su 20.3. klo 23.59
 
 ## Miten viikon 1 tehtävät palautetaan?
 
@@ -320,4 +320,4 @@ Huomaa, että Travisin ja Coverallsin badget eivät päivity täysin reaaliajass
 ## tehtävien kirjaaminen palautetuksi
 
 * Kirjaa tekemäsi tehtävät [tänne](http://ohtustats2016.herokuapp.com) 
-  * huom: tehtävien palautuksen deadline on su 22.3. klo 23.59
+  * huom: tehtävien palautuksen deadline on su 20.3. klo 23.59
