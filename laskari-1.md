@@ -319,5 +319,5 @@ Huomaa, että Travisin ja Coverallsin badget eivät päivity täysin reaaliajass
 
 ## tehtävien kirjaaminen palautetuksi
 
-* Kirjaa tekemäsi tehtävät [tänne](http://ohtustats-2016.herokuapp.com) 
+* Kirjaa tekemäsi tehtävät [tänne](http://ohtustats2016.herokuapp.com) 
   * huom: tehtävien palautuksen deadline on su 22.3. klo 23.59
