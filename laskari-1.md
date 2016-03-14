@@ -1,4 +1,4 @@
-## Huom: ohjausta tehtävien tekoon xxx
+## Huom: ohjausta tehtävien tekoon to 14-17 B221
 
 ### Tehtävien palautuksen deadline su 20.3. klo 23.59
 
