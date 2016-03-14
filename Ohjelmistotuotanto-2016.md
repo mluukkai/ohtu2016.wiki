@@ -37,7 +37,7 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
   * design pattern of the day: dependency injection
 * [kalvot](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento2.pdf?raw=true)
 * taustamaterialia:
-  * [http://assets.scrumfoundation.com/downloads/1/scrumprimer121.pdf](http://assets.scrumfoundation.com/downloads/1/scrumprimer121.pdf)
+  * <http://www.scrumprimer.org/scrumprimer20.pdf>
   * [http://www.scrumguides.org/](http://www.scrumguides.org/)
   * [http://www.martinfowler.com/bliki/FlaccidScrum.html](http://www.martinfowler.com/bliki/FlaccidScrum.html)
   * [http://jamesshore.com/Blog/Dependency-Injection-Demystified.html](http://jamesshore.com/Blog/Dependency-Injection-Demystified.html)
