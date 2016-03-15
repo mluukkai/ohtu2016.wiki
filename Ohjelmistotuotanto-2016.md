@@ -82,7 +82,7 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
   * [http://www.romanpichler.com/blog/product-backlog/making-the-product-backlog-deep/](http://www.romanpichler.com/blog/product-backlog/making-the-product-backlog-deep/)
   * [http://www.romanpichler.com/blog/product-backlog/grooming-the-product-backlog/](http://www.romanpichler.com/blog/product-backlog/grooming-the-product-backlog/)
   * Kniberg: [Scrum and XP form the trenches](http://www.infoq.com/minibooks/scrum-xp-from-the-trenches) sivut 9-55
-  * ](http://www.richardlawrence.info/2009/10/28/patterns-for-splitting-user-stories/](http://www.richardlawrence.info/2009/10/28/patterns-for-splitting-user-stories/)
+  * [http://www.richardlawrence.info/2009/10/28/patterns-for-splitting-user-stories/](http://www.richardlawrence.info/2009/10/28/patterns-for-splitting-user-stories/)
   * [http://www.mountaingoatsoftware.com/scrum/sprint-planning-meeting](http://www.mountaingoatsoftware.com/scrum/sprint-planning-meeting)
   * [http://jamesshore.com/Agile-Book/the_planning_game.html](http://jamesshore.com/Agile-Book/the_planning_game.html)
   * [http://www.mountaingoatsoftware.com/scrum/sprint-backlog](http://www.mountaingoatsoftware.com/scrum/sprint-backlog)
@@ -204,7 +204,7 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
   * [http://sourcemaking.com/design_patterns/composite](http://sourcemaking.com/design_patterns/composite)
   * [http://sourcemaking.com/design_patterns/proxy](http://sourcemaking.com/design_patterns/proxy)
   * [http://sourcemaking.com/design_patterns/adapter](http://sourcemaking.com/design_patterns/adapter)
-  * [http://www.infoq.com/articles/ddd-evolving-architecture](http://www.infoq.com/articles/ddd-evolving-architecture
+  * [http://www.infoq.com/articles/ddd-evolving-architecture](http://www.infoq.com/articles/ddd-evolving-architecture)
   * <http://www.infoq.com/articles/ddd-evolving-architecture>
   * <http://martinfowler.com/eaaCatalog/serviceLayer.html>
   * <http://sourcemaking.com/design_patterns/facade>
@@ -228,7 +228,7 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
   * [http://wiki.java.net/bin/view/People/SmellsToRefactorings](http://wiki.java.net/bin/view/People/SmellsToRefactorings)
   * [http://www.codinghorror.com/blog/2006/05/code-smells.html](http://www.codinghorror.com/blog/2006/05/code-smells.html)
   * [http://sourcemaking.com/refactoring](http://sourcemaking.com/refactoring)
-  * "Survey on agile and lean usage in Finnish software industry](http://dl.acm.org/citation.cfm?id=2372251.2372275&coll=DL&dl=GUIDE)
+  * [Survey on agile and lean usage in Finnish software industry](http://dl.acm.org/citation.cfm?id=2372251.2372275&coll=DL&dl=GUIDE)
 
 ### Laskarit 5
 
