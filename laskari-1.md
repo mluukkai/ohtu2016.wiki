@@ -229,7 +229,7 @@ WARNING: We were unable to find a .travis.yml file. This may not be what you
 
 Travis ei siis löydä projektista konfiguraatiotiedostoa <code>.travis.yml</code>.
 
-* Lisää projektiin tiedosto .tarvis.yml, jonka sisältö on seuraava:
+* Lisää projektiin tiedosto .travis.yml, jonka sisältö on seuraava:
 ```yml
 language: java
 ```
