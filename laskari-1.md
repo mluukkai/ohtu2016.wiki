@@ -20,7 +20,7 @@ Luo repositorio nimellä ohtu-viikko1
 * klikkaa yläpalkin oikeassa reunassa olevaa  "Create a new repo"-ikonia 
 * **laita rasti** kohtaan Initialize this repository with a README 
 
-![kuva](https://github.com/mluukkai/ohtu2015/raw/master/images/viikko1-1.png)
+![README-tiedoston alustusrasti](https://github.com/mluukkai/ohtu2015/raw/master/images/viikko1-1.png)
 
 Jos haluat käyttöösi yksityisiä repositorioita, voit hakea akateemista tunnusta osoitteesta [https://github.com/edu](https://github.com/edu) kurssin tehtävät voit tehdä myös julkiseen repositorioon.
 
@@ -46,7 +46,7 @@ Kloonaa nyt githubiin tehty repositorio **paikalliselle koneelle**. Tämä tapah
 
 missä komennon <code>git clone</code> parametrina on repositoriosi sivulta selviävä 'clone URL' (huomaa, että formaatin on oltava SSH):
 
-![kuva](https://github.com/mluukkai/ohtu2015/raw/master/images/viikko1-2.png)
+![ssh-kloonausurlin sijainti](https://github.com/mluukkai/ohtu2015/raw/master/images/viikko1-2.png)
 
 Nyt paikalliselle koneellesi syntynyt hakemisto <code>ohtu-viikko1</code>, joka on on githubissa olevan repositorion klooni.
 
@@ -112,7 +112,7 @@ Luodaan nyt paikalliselle koneelle repositoriosta toinen klooni:
 
 Repositoriosi tulee näyttää tehtävän jälkeen suunnilleen seuraavalta (poislukien tehtävissä lisätyt muut tiedostot ja hakemistot):
 
-![kuva](https://raw.githubusercontent.com/mluukkai/ohtu2016/master/images/kuva1-3.png)
+![githubissa nyt hakemisto src, tiedostot .gitignore, pom.xml, README.md sekä tehtävissä lisätyt tiedostot ja hakemistot](https://raw.githubusercontent.com/mluukkai/ohtu2016/master/images/kuva1-3.png)
 
 Nyt voit poistaa toisen paikallisista kopioista.
 
@@ -207,7 +207,7 @@ Konfiguroidaan seuraavaksi Travis huolehtimaan projektistamme.
 * mene osoitteeseen [https://travis-ci.org/](https://travis-ci.org/) ja valitse _sign in with GitHub_
 * klikkaa omaa nimeäsi. Valitse _accounts_
 * näin avautuu lista GitHub-repositorioistasi
-![kuva](https://raw.githubusercontent.com/mluukkai/ohtu2016/master/images/kuva1-4.png)
+![kuvassa lista githubissa olevia repositorioita joissa jokaisen kohdalla "valintakytkin"](https://raw.githubusercontent.com/mluukkai/ohtu2016/master/images/kuva1-4.png)
 * jos et näe listalla edellisissä tehtävissä luotua repositoria, paina _Sync account_
 * paina repositorion kohdalla olevaa valitsinta siten, että se muuttuu vihreäksi
 
@@ -217,7 +217,7 @@ Tämän jälkeen Travis alkaa tarkkailla jokaista muutosta, jonka teet repositor
 * Mene osoitteeseen [https://travis-ci.org/](https://travis-ci.org/)
 * hetken kuluttua sivulle avautuu näkymä, joka kertoo siitä, että Travis yrittää _buildata_ koodin, jonka repositorio sisältää
 
-![kuva](https://raw.githubusercontent.com/mluukkai/ohtu2016/master/images/kuva1-5.png)
+![lokinäkymä, joka näyttää miten projektin buildaus etenee travisissa](https://raw.githubusercontent.com/mluukkai/ohtu2016/master/images/kuva1-5.png)
 
 ## 8. TravisCI, osa 2
 
@@ -297,7 +297,7 @@ Lisää projektin _readme badge_ (ks. projektin coveralls-sivun oikea laita) rep
 
 Projektisi GitHub-sivun tulisi lopulta näyttää suunilleen seuraavalta:
 
-![kuva](https://raw.githubusercontent.com/mluukkai/ohtu2016/master/images/kuva1-6.png)
+![badget githubin readmessa](https://raw.githubusercontent.com/mluukkai/ohtu2016/master/images/kuva1-6.png)
 
 Huomaa, että Travisin ja Coverallsin badget eivät päivity täysin reaaliajassa. Eli vaikka projektin testikattavuus nousisi kestää hetken ennen, kuin badge näyttää tuoreen tilanteen.
 
