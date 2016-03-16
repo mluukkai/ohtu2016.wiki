@@ -166,7 +166,7 @@ Ohjelmistotimi voi käyttää Gitiä hyvin monella eri tyylillä. Artikkeli
 
 > The core idea behind the Feature Branch Workflow is that all feature development should take place in a dedicated branch instead of the master branch. This encapsulation makes it easy for multiple developers to work on a particular feature without disturbing the main codebase. It also means the master branch will never contain broken code, which is a huge advantage for continuous integration environments.
 
-Jos kiinnostaa, lue lisää yo. dokumentista.
+Jos kiinnostaa, lue lisää yo. dokumentista. Tai tästä <https://www.javacodegeeks.com/2015/11/git-branching-strategies.html>
 
 ## 7. epäajantasaisen kopion pushaaminen
 
@@ -178,16 +178,16 @@ Demonstroidaan usein esiintyvää tilannetta, jossa epäajantasaisen repositorio
 * kaikki ei kuitenkaan mene hyvin, seurauksena on seuraavantyylinen virheilmoitus:
 
 <pre>
-mbp-18:ohtu-viikko1-2015 mluukkai$ git push
-To git@github.com:mluukkai/ohtu-viikko1-2015.git
+mbp-18:ohtu-viikko1-2016 mluukkai$ git push
+To git@github.com:mluukkai/ohtu-viikko1-2016.git
  ! [rejected]        master -> master (fetch first)
-error: failed to push some refs to 'git@github.com:mluukkai/ohtu-viikko1-2015.git'
+error: failed to push some refs to 'git@github.com:mluukkai/ohtu-viikko1-2016.git'
 hint: Updates were rejected because the remote contains work that you do
 hint: not have locally. This is usually caused by another repository pushing
 hint: to the same ref. You may want to first merge the remote changes (e.g.,
 hint: 'git pull') before pushing again.
 hint: See the 'Note about fast-forwards' in 'git push --help' for details.
-mbp-18:ohtu-viikko1-2015 mluukkai$ 
+mbp-18:ohtu-viikko1-2016 mluukkai$ 
 </pre>
 
 Virheen syynä on se, että githubissa oleva __master__-haara oli edellä paikallisen repositorion __master__-haaraa. Ongelma korjaantuu tekemällä ensin <code>git pull</code>, ratkaisemalla mahdolliset konfliktit ja pushaamalla sitten uudelleen.
@@ -195,7 +195,7 @@ Virheen syynä on se, että githubissa oleva __master__-haara oli edellä paikal
 
 ## 8. riippuvuuksien injektointi osa 3: Verkkokauppa
 
-Repositorion [https://github.com/mluukkai/ohtu2015/](https://github.com/mluukkai/ohtu2015/) hakemistossa viikko2/Verkkokauppa1 on yksinkertaisen verkkokaupan ohjelmakoodi
+Repositorion [https://github.com/mluukkai/ohtu2016/](https://github.com/mluukkai/ohtu2016/) hakemistossa viikko2/Verkkokauppa1 on yksinkertaisen verkkokaupan ohjelmakoodi
 
 * tutustu koodiin, piirrä luokkakaavio ohjelman rakenteesta
 * ohjelman luokista <code>Pankki</code>, <code>Varasto</code>, <code>Viitegeneraattori</code> ja <code>Kirjanpito</code> ovat sellaisia, että niistä on tarkoitus olla olemassa vain yksi olio. Tälläisiä ainutkertaisia olioita sanotaan **singletoneiksi**. Koodissa singletonit ovat toteutettu "klassisella tavalla"
@@ -244,7 +244,7 @@ Kuten huomaamme, alkaa kaupan konfigurointi olla aika vaivalloista...
 
 Spring tarjoaa pelastuksen käsillä olevaan tilanteeseen.
 
-Lue nyt [sivu](https://github.com/mluukkai/ohtu2015/blob/master/web/riippuvuuksien_injektointi.md) Riippuvuuksien-injektointi kohdasta [Dependency injection Spring-sovelluskehyksessä](https://github.com/mluukkai/ohtu2015/blob/master/web/riippuvuuksien_injektointi.md#dependency-injection-spring-sovelluskehyksess%C3%A4) loppuun asti
+Lue nyt [sivu](https://github.com/mluukkai/ohtu2016/blob/master/web/riippuvuuksien_injektointi.md) Riippuvuuksien-injektointi kohdasta [Dependency injection Spring-sovelluskehyksessä](https://github.com/mluukkai/ohtu2016/blob/master/web/riippuvuuksien_injektointi.md#dependency-injection-spring-sovelluskehyksess%C3%A4) loppuun asti
 
 *  projektiin on konfiguroitu valmiiksi springin tarvitsemat riippuvuudet, konfiguraatiotiedosto <code>spring-context.xml</code> löytyy hakemiston _src/main/resources_ alta (NetBeansissa tämä löytyy kohdan Other Sources -alta)
   * *HUOM* mahdolliset virheilmoitukset __"org.springframework... package does not exist"__ katoavat kun buildaat projektin ensimmäisen kerran!
@@ -265,7 +265,7 @@ Kannattanee edetä tehtävässä pienin askelin siirtäen yksi luokka kerrallaan
 
 * HUOM: älä tee tätä edellisen tehtävän päälle, tee projektista kopio
 * tai tee se erilliseen branchiin:
-  * lue kohta branches osoitteesta http://www.ralfebert.de/tutorials/git/
+  * lue kohta branches osoitteesta <http://www.ralfebert.de/tutorials/git/>
   * tee tälle tehtävälle branch "annotaatiot"
   * jotta joku muu branch kuin master (eli "pääbranch") saadaan githubiin, tulee push-komennon olla muodossa git push origin <branchin-nimi>
   * palaamme brancheihin tarkemmin ensi viikon tehtävissä
@@ -281,8 +281,8 @@ Kannattanee edetä tehtävässä pienin askelin siirtäen yksi luokka kerrallaan
 
 tehtävien kirjaus:
 
-* Kirjaa tekemäsi tehtävät [tänne](https://ohtustats-s2015.herokuapp.com/) 
-  * huom: tehtävien palautuksen deadline on ma 14.9. klo 23.59
+* Kirjaa tekemäsi tehtävät [tänne](https://ohtustats2016.herokuapp.com/) 
+  * huom: tehtävien palautuksen deadline on su 3.4. klo 23.59
 
 palaute tehtävistä:
 
