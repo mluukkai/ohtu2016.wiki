@@ -242,6 +242,10 @@ Kuten huomaamme, alkaa kaupan konfigurointi olla aika vaivalloista...
 
 ## 10. Spring osa 1: Verkkokauppa siistiksi
 
+<quote>
+Tulet todennäköisesti saamaan Springiä käyttäessäsi pitkiä ja kryptiseltä vaikuttavia virheilmoituksia. Lue virheilmoitusten _stack trace_ huolellisesti läpi, yleensä se antaa viheitä siitä missä vika on. Virheilmoitusten tulkitseminen ja virheiden etsiminen on yksi tärkeimpiä taitoja ohjelmistoalalla, se voi tuntua ikävältä mutta oikoteitä ei ole. 
+</quote>
+
 Spring tarjoaa pelastuksen käsillä olevaan tilanteeseen.
 
 Lue nyt [sivu](https://github.com/mluukkai/ohtu2016/blob/master/web/riippuvuuksien_injektointi.md) Riippuvuuksien-injektointi kohdasta [Dependency injection Spring-sovelluskehyksessä](https://github.com/mluukkai/ohtu2016/blob/master/web/riippuvuuksien_injektointi.md#dependency-injection-spring-sovelluskehyksess%C3%A4) loppuun asti
