@@ -1,5 +1,3 @@
-# KESKEN
-
 <pre>
 Tehtävien palautuksen deadline su 3.4. klo 23.59
 
