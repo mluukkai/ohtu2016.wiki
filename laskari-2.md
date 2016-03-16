@@ -95,6 +95,7 @@ tee seuraavat paikalliseen git-repositorioosi (kyseessä ei siis tarvitse olla t
 * siirry takaisin __master__-branchiin
 * tarkasta että __eka__-branchiin lisätyt muutokset eivät ole masterissa
 * tarkastele komennolla <code>gitk --all</code> miltä repositorio ja branchit näyttävät (gitk toimii windowsilla ainakin Github for Windowsin Git Shellissä.)
+  * jos käytät Macia voit halutessasi asentaa  [gitx:n](http://gitx.frim.nl/) joka on modernisoitu versio gitk-ohjelmasta
 * mergeä branchin __eka__ sisältö __masteriin__
 * katso jälleen miltä näyttää gitk --all
 * tuhoa branchi __eka__
