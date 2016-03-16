@@ -21,7 +21,7 @@ Huom: pääsiaäisloma 24-30.3. ohjausta tehtävien tekoon to 31.3. 14-17 B221
 
 ## 2. riippuvuuksien injektointi osa 2: NHL-tilastot
 
-* repositorion [https://github.com/mluukkai/ohtu2016/](https://github.com/mluukkai/ohtu2016/) hakemistossa viikko2/Ohtu-NHLStatistics1 on ohjelma, jonka avulla on mahdollista tutkia [http://nhl.com](http://nhl.com)-sivulla olevia pelaajien tilastotietoja
+* repositorion [https://github.com/mluukkai/ohtu2016/](https://github.com/mluukkai/ohtu2016/) hakemistossa viikko2/Ohtu-NHLStatistics1 on ohjelma, jonka avulla on mahdollista tutkia [http://nhl.com](http://nhl.com)-sivulla olevia, vuoden 2013-14 tilastotietoja
 
 * Ohjelma koostuu kolmesta luokasta.
   * <code>Statistics</code> on palvelun tarjoava luokka, se tarjoaa metodit yhden pelaajan tietojen näyttämiseen, pistepörssin näyttämiseen ja yhden joukkueen pelaajien tietojen näyttämiseen
