@@ -253,8 +253,7 @@ Travis-buildien toimintaa on mahdollista [konfuguroida](https://docs.travis-ci.c
 * Tarkkaile jälleen Travis-näkymää ja lue loki läpi
 
 ## 9. TravisCI, osa 3
-
-Tee repositorioosi tiedosto _README.md_ ja laita sinne repositorion koodin tilasta kertova [Travis Badge](https://docs.travis-ci.com/user/status-images/)
+Laita repositoriossasi olevaan tiedostoon _README.md_ koodin tilasta kertova [Travis Badge](https://docs.travis-ci.com/user/status-images/)
 
 Tee nyt jokin muutos repositorioosi ja yritä pushata koodi GitHubiin. Toimenpiteestä seuraa virhe:
 
