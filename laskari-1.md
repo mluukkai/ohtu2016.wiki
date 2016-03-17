@@ -107,12 +107,13 @@ Luodaan nyt paikalliselle koneelle repositoriosta toinen klooni:
 * mene jälleen kloonattuun kopioon ja pullaa
 
 * hae osoitteesta https://github.com/mluukkai/ohtu2016/blob/master/viikko1/OhtuVarasto.zip?raw=true löytyvä zipattu paketti, pura se kloonattuun repositorioon siten, että **paketissa olevat tiedostot ja hakemistot tulevat repositorion juureen**
-* lisää ja committoi zipistä purettu hakemisto repositorioon ja pushaa se GitHubiin
+* lisää ja committoi zipistä puretut tavarat
 * katso vielä kerran selaimella, että GitHubissa kaikki on ajan tasalla
 
-Repositoriosi tulee näyttää tehtävän jälkeen suunnilleen seuraavalta (poislukien tehtävissä lisätyt muut tiedostot ja hakemistot):
+**Huomaa, että repositoriosi tulee näyttää tehtävän jälkeen suunnilleen seuraavalta** (poislukien tehtävissä lisätyt muut tiedostot ja hakemistot):
 
 ![githubissa nyt hakemisto src, tiedostot .gitignore, pom.xml, README.md sekä tehtävissä lisätyt tiedostot ja hakemistot](https://raw.githubusercontent.com/mluukkai/ohtu2016/master/images/kuva1-3.png)
+
 
 Nyt voit poistaa toisen paikallisista kopioista.
 
