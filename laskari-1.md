@@ -301,7 +301,7 @@ Projektisi GitHub-sivun tulisi lopulta näyttää suunilleen seuraavalta:
 
 Huomaa, että Travisin ja Coverallsin badget eivät päivity täysin reaaliajassa. Eli vaikka projektin testikattavuus nousisi kestää hetken ennen, kuin badge näyttää tuoreen tilanteen.
 
-## 10. Forkaa repositorio https://github.com/mluukkai/ohtu2016
+## 11. Forkaa repositorio https://github.com/mluukkai/ohtu2016
 
 * forkkaaminen tapahtuu seuraavasti:
   * kun olet kirjautuneena GitHubiin, mene yo. osoitteeseen
