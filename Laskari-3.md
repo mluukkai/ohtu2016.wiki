@@ -69,13 +69,8 @@ checkstylen tarkkailemien virheiden joukko on konfiguroitavissa erillisen konigu
   * ei yli yhtä sisäkkäisiä if:iä
   * ei sisäkkäisiä for:eja
   * koodi on oikein sisennettyä
+  * lohkon avaava aaltosulku on aina rivin lopussa
   * syklomaattinen koodikompleksisuus korkeinaan 3 (selvitä mitä tarkoittaa!)
-  * ei yli 5 rivin copy-pasteja, huom: tätä tarkastusta ei tule laittaa tree-walkerin sisälle vaan "samalle tasolle" walkerin kanssa. Tätä ei löydy enää checkstylen dokumentaatiosta, mutta se on : 
-``` XML 
-<module name="StrictDuplicateCode">
-    <property name="min" value="tähän suurin rivimäärä joka hyväksytään"/>
-</module>
-```
   * tee koodiin muutoksia, jolla testaat että rikkoutuvat ehdot huomataan
 
 * kun suoritamme tarkastukset komennolla <code>mvn checkstyle:checkstyle ...</code> checkstyle ainoastaan generoi raportin mahdollisista sääntörikkeistä. jos tarkastukset suoritetaan komennolla <code>mvn checkstyle:check ...</code>, aiheuttaa sääntörikkomus sen, että projektin käännös ei onnistu.
