@@ -72,6 +72,13 @@ checkstylen tarkkailemien virheiden joukko on konfiguroitavissa erillisen konigu
   * syklomaattinen koodikompleksisuus korkeinaan 3 (selvitä mitä tarkoittaa!)
   * ei yli 5 rivin copy-pasteja, huom: tätä tarkastusta ei tule laittaa tree-walkerin sisälle vaan "samalle tasolle" walkerin kanssa. Tätä ei löydy enää checkstylen dokumentaatiosta, mutta se on : 
 
+* kun suoritamme tarkastukset komennolla <code>mvn checkstyle:checkstyle ...</code> checkstyle ainoastaan generoi raportin mahdollisista sääntörikkeistä. jos tarkastukset suoritetaan komennolla <code>mvn checkstyle:check ...</code>, aiheuttaa sääntörikkomus sen, että projektin käännös ei onnistu.
+* muuta koodiasi siten, että jokin checkstyle-sääntö rikkoutuu ja suorita checkstyle komennolla
+<code>mvn checkstyle:check -D"checkstyle.config.location=my_checks.xml"</code>  
+* korjaa koodisi ja suorita edellinen komento uudelleen
+
+Jos projektissa on käytössä travis.ci, kannattaakin käyttää komentoa <code>mvn checkstyle:check ...</code> jotta tyylirikkeet aiheuttavat travis-buildin rikkoutumisen
+
 ``` XML 
 <module name="StrictDuplicateCode">
     <property name="min" value="tähän suurin rivimäärä joka hyväksytään"/>
