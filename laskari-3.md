@@ -93,6 +93,9 @@ tutustu linkin takana olevan ohjelman rakenteeseen ja aja siihen liittyvään te
 
 tee User storyn *User can log in with valid username/password-combination* kaikista testeistä ajettavia
 
+
+**HUOM:** jos testit eivät mene läpi **lue koko virheilmoitus**, ongelmasta kertovat oleelliset asiat löytyvät virheilmoituksen seasta.
+
 ## 4. Uuden käyttäjän rekisteröitymisen testit
 
 tee User storyn *A new user account can be created if a proper unused username and a proper password are given* kaikista testeistä ajattavia.
@@ -101,7 +104,7 @@ tee User storyn *A new user account can be created if a proper unused username a
 * salasanan on oltava pituudeltaan vähintään 8 merkkiä ja sen tulee sisältää vähintään yksi numero tai erikoismerkki
 * **Täydennä ohjelmaa siten että testit menevät läpi**
 
-Testejä kannattaa tehdä yksi kerrallaan, laittaen samalla vastaava ominaisuus ohjelmasta kuntoon.
+Testejä kannattaa tehdä yksi kerrallaan, laittaen samalla vastaava ominaisuus ohjelmasta kuntoon. Jos testit eivät mene läpi **lue koko virheilmoitus**, ongelmasta kertovat oleelliset asiat löytyvät virheilmoituksen seasta.
 
 **HUOM** voit vähentää testikoodisi copypastea määrittelemällä testeille apumetodeja. Ohjeita metodien määrittelemiseen ym. [täällä](http://groovy-lang.org/documentation.html)
 
