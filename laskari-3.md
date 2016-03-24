@@ -140,27 +140,28 @@ Ohjeita löytyy viikon 2 laskareiden [lisämateriaalista](https://github.com/mlu
 Laitetaan edellisen tehtävän projekti Travisin tarkkailtavaksi.
 
 * tee projektihakemistosta github-repositorio 
-  * **HUOM:** älä laita repositorioa minkää muun repositorion sisälle, siitä seuraa ongelmia
-  * varmista että koodi, eli tiedosto _pom.xml_ ja hakemisto _src_ ovat **repositorion juuressa**, jos näin ei ole, on seurauksena ongelmia...
-* kopioi tehtävässä 1 tehty checkstyle-konfiguraatiotiedosto projektin hakemistoon
+  * **HUOM:** älä laita repositorioa minkään muun repositorion sisälle, siitä seuraa ongelmia
+  * varmista että koodi, eli tiedosto _pom.xml_ ja hakemisto _src_ ovat **repositorion juuressa**, jos näin ei ole, on seurauksena ongelmia
+* kopioi tehtävässä 1 tehty checkstyle-konfiguraatiotiedosto repositorion juureen
 * suorita koodille checkstyle-tarkastus 
   * refaktoroi koodia siten, että ehdot täyttyvät
 * seuraa viikon 1 ohjeita Travisin suhteen
 * Huomaa, että [oletusarvoisesti](https://docs.travis-ci.com/user/languages/java) Travis suorittaa maven-projekteille komennon <code>mvn test</code>. Kuten edellisessä tehtävässä näimme, projektimme testit suoritetaan komennolla <code>mvn integration-test</code>
 * konfiguroi Travis suorittamaan projektille testit _sekä_ sellainen checkstyle-tarkastus, joka hajottaa buildin jos koodi rikkoo checkstylen ehtoja
-  * katso [https://docs.travis-ci.com/user/customizing-the-build/](https://docs.travis-ci.com/user/customizing-the-build/) kohta _Customizing the Build Step_
-* testaa että Travis-buildi hajoaa kun
-  * kun muutat koodia siten, että jokin testi ei mene läpi
-  * kun muutat koodia siten, koodi rikkoo jonkin checkstyle-ehdon
+  * katso [https://docs.travis-ci.com/user/customizing-the-build/](https://docs.travis-ci.com/user/customizing-the-build/) kohta _Customizing the Build Step_ ja tehtävä 1
+* testaa että Travis-buildi hajoaa kun muutat koodia siten, että
+  * jokin testi ei mene läpi
+  * koodi rikkoo jonkin checkstyle-ehdon
 
 ## 7. Retrospektiivitekniikat
 
-http://retrospectivewiki.org/index.php?title=Retrospective_Plans
+Wikipedian mukaan retrospektiivi on "a meeting held by a project team at the end of a project or process (often after an iteration) to discuss what was successful about the project or time period covered by that retrospective, what could be improved, and how to incorporate the successes and improvements in future iterations or projects."
 
-* sad, mad, glad
-* jokumuu
+Tutstu sivulla [http://retrospectivewiki.org/index.php?title=Retrospective_Plans](http://retrospectivewiki.org/index.php?title=Retrospective_Plans) esiteltyihin retrospektiivitekniikoihin [Start, Stop, Continue, More of, Less of Wheel](http://retrospectivewiki.org/index.php?title=Start,_Stop,_Continue,_More_of,_Less_of_Wheel) ja [Glad, Sad, Mad](http://retrospectivewiki.org/index.php?title=Glad,_Sad,_Mad)
 
-0.25 sivun tiivistelmä
+Tee aiheesta noin 0.25 sivun tiivistelmä repositorion juureen sijoitettavaan tiedostoon _retro.md_
+
+Pidä huoli siitä, että miniprojektitiimisi pitää ensimmäisen sprintin lopussa jompaa kumpaa tekniikkaa noudattavan retrospektiivin!
 
 ## 8. FileUserDAO
 
