@@ -106,7 +106,7 @@ tee User storyn *A new user account can be created if a proper unused username a
 
 Testejä kannattaa tehdä yksi kerrallaan, laittaen samalla vastaava ominaisuus ohjelmasta kuntoon. Jos testit eivät mene läpi **lue koko virheilmoitus**, ongelmasta kertovat oleelliset asiat löytyvät virheilmoituksen seasta.
 
-**HUOM** voit vähentää testikoodisi copypastea määrittelemällä testeille apumetodeja. Ohjeita metodien määrittelemiseen ym. [täällä](http://groovy-lang.org/documentation.html)
+**HUOM** voit vähentää testikoodisi copypastea määrittelemällä testeille apumetodeja. Ohjeita metodien määrittelemiseen ym. [täällä](http://groovy-lang.org/documentation.html) tai googlella
 
 ## 5. Spring jälleen kerran
 
