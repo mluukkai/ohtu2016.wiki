@@ -1,8 +1,10 @@
-<pre>
-KESKEN
-</pre>
+# KESKEN parin viimeisen tehtävän osalta
 
-### Tehtävien palautuksen deadline su 10.4. klo 23.59
+<pre>
+Tehtävien palautuksen deadline su 10.4. klo 23.59
+
+Ohjausta tehtävien tekoon to 7.3. 14-17 B221
+</pre>
 
 ## palautetaan GitHubin kautta
 
