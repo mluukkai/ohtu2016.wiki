@@ -18,6 +18,21 @@ KESKEN
   * jxr:n avulla checkstylen raportista pääsee klikkaamalla vastaaville sorsakoodin riveille
 
 mene nyt johonkin valmiiseen projektiisi, esim. viikon 2 verkkokauppaan
+* haluamme käyttää _checkystyle_-pluginin versiota 2.15, jotta saamme oikean version käyttöön, tulee projektin _pom.xml_-tiedostoon lisätä seuraava:
+
+```XML
+<plugins>
+  <!-- muut mahdolliset pluginit -->
+ 
+  <plugin>
+    <groupId>org.apache.maven.plugins</groupId>
+    <artifactId>maven-checkstyle-plugin</artifactId>
+    <version>2.15</version>
+  </plugin>
+</plugins>
+```
+
+eli lisää uusi __plugin__-määrittely __plugins__-määrittelyjen sisälle. Jos __plugins__:eja ei ole, joudut lisäämään myös `<plugins>...</plugins>`-tägit. 
 * kokeile suorittaa <code>mvn jxr:jxr checkstyle:checkstyle</code>
 * avaa raportti selaimella polulta __/target/site/checkstyle.html__
   * tutki raporttia
@@ -29,6 +44,7 @@ checkstylen tarkkailemien virheiden joukko on konfiguroitavissa erillisen konigu
 * komennossa oleva polku olettaa että konfiguraatiotiedosto sijaitsee projektihakemiston juuressa
   * saattaa olla, että windowsissa komentoon on lisättävä pari hipsua: <code>mvn jxr:jxr checkstyle:checkstyle -D"checkstyle.config.location=my_checks.xml"</code>  
   * huom: saattaa olla, että komento ei toimi windowsilla, ongelma ehkä vaan win 8:ssa. jos näin käy, konfiguraatiotiedoston sijainnin voi määritellä pom.xml-tiedostossa seuraavasti:
+
 
 ```XML
 <plugins>
@@ -44,8 +60,6 @@ checkstylen tarkkailemien virheiden joukko on konfiguroitavissa erillisen konigu
   </plugin>
 </plugins>
 ```
-
-eli lisää uusi __plugin__-määrittely __plugins__-määrittelyjen sisälle. Jos __plugins__:eja ei ole, joudut lisäämään myös `<plugins>...</plugins>`-tägit. 
 
 **Toimi nyt seuraavasti**
 
