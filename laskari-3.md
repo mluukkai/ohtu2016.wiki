@@ -6,8 +6,7 @@ KESKEN
 
 ## palautetaan GitHubin kautta
 
-* palautusta varten tarvitaan yksityinen repositorio, jolla collaboratorina käyttäjä mluukkai
-  * kannattaa käyttää samaa repoa kuin viikon 2 tehtävissä
+* **tämän viikon palautusta varten tehtävä repositorio tehdään tehtävässä 6**
 * palautusrepositorion nimi ilmoitetaan tehtävien lopussa olevalla palautuslomakkeella
 
 ## 1. lisää mavenia: koodin staattinen analyysi
@@ -134,20 +133,32 @@ public static void main(String[] args) {
 
 Ohjeita löytyy viikon 2 laskareiden [lisämateriaalista](https://github.com/mluukkai/ohtu2016/blob/master/web/riippuvuuksien_injektointi.md#dependency-injection-spring-sovelluskehyksessä)
 
-## 6. Travis
+## 6. Travisiin
 
-koodi travisiin
-* tee projektihakemistosta github-repo 
-  * ÄLÄ laita sitä muun repon sisälle tai prblms
-* tehtävän 1 mychecki tänne
-  * koodi ei täytä ehtoja: korjaa
-* [https://docs.travis-ci.com/user/customizing-the-build/](https://docs.travis-ci.com/user/customizing-the-build/)
-  * scrip jonne integraatiotest ja bildin hajottava checkstyletsekki 
-* testaa että buildi hajoaa kun
-  * testi menee rikki tai
-  * tulee tyylivirhe
+Laitetaan edellisen tehtävän projekti Travisin tarkkailtavaksi.
+
+* tee projektihakemistosta github-repositorio 
+  * **HUOM:** älä laita repositorioa minkää muun repositorion sisälle, siitä seuraa ongelmia
+  * varmista että koodi, eli tiedosto _pom.xml_ ja hakemisto _src_ ovat **repositorion juuressa**, jos näin ei ole, on seurauksena ongelmia...
+* kopioi tehtävässä 1 tehty checkstyle-konfiguraatiotiedosto projektin hakemistoon
+* suorita koodille checkstyle-tarkastus 
+  * refaktoroi koodia siten, että ehdot täyttyvät
+* seuraa viikon 1 ohjeita Travisin suhteen
+* Huomaa, että [oletusarvoisesti](https://docs.travis-ci.com/user/languages/java) Travis suorittaa maven-projekteille komennon <code>mvn test</code>. Kuten edellisessä tehtävässä näimme, projektimme testit suoritetaan komennolla <code>mvn integration-test</code>
+* konfiguroi Travis suorittamaan projektille testit _sekä_ sellainen checkstyle-tarkastus, joka hajottaa buildin jos koodi rikkoo checkstylen ehtoja
+  * katso [https://docs.travis-ci.com/user/customizing-the-build/](https://docs.travis-ci.com/user/customizing-the-build/) kohta _Customizing the Build Step_
+* testaa että Travis-buildi hajoaa kun
+  * kun muutat koodia siten, että jokin testi ei mene läpi
+  * kun muutat koodia siten, koodi rikkoo jonkin checkstyle-ehdon
 
 ## 7. Retrospektiivitekniikat
+
+http://retrospectivewiki.org/index.php?title=Retrospective_Plans
+
+* sad, mad, glad
+* jokumuu
+
+0.25 sivun tiivistelmä
 
 ## 8. FileUserDAO
 
