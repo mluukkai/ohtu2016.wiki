@@ -136,6 +136,16 @@ Ohjeita löytyy viikon 2 laskareiden [lisämateriaalista](https://github.com/mlu
 
 ## 6. TRAVIS
 
+koodi travisiin
+* tee projektihakemistosta github-repo 
+  * ÄLÄ laita sitä muun repon sisälle tai prblms
+* tehtävän 1 mychecki tänne
+* [https://docs.travis-ci.com/user/customizing-the-build/](https://docs.travis-ci.com/user/customizing-the-build/)
+  * scrip jonne integraatiotest ja bildin hajottava checkstyletsekki 
+* testaa että buildi hajoaa kun
+  * testi menee rikki tai
+  * tulee tyylivirhe
+
 ## 7. Retrospektiivitekniikat
 
 ## 8. FileUserDAO
