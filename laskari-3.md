@@ -134,12 +134,13 @@ public static void main(String[] args) {
 
 Ohjeita löytyy viikon 2 laskareiden [lisämateriaalista](https://github.com/mluukkai/ohtu2016/blob/master/web/riippuvuuksien_injektointi.md#dependency-injection-spring-sovelluskehyksessä)
 
-## 6. TRAVIS
+## 6. Travis
 
 koodi travisiin
 * tee projektihakemistosta github-repo 
   * ÄLÄ laita sitä muun repon sisälle tai prblms
 * tehtävän 1 mychecki tänne
+  * koodi ei täytä ehtoja: korjaa
 * [https://docs.travis-ci.com/user/customizing-the-build/](https://docs.travis-ci.com/user/customizing-the-build/)
   * scrip jonne integraatiotest ja bildin hajottava checkstyletsekki 
 * testaa että buildi hajoaa kun
