@@ -12,7 +12,7 @@ Kurssilla sis채lt채채 luentoja 4 tuntia viikossa, viikottaiset harjoitusteht채v�
 
 ## Linkkej채
 * luentokalvot [1](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento1.pdf?raw=true) [2](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento2.pdf?raw=true) [3](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento3.pdf?raw=true) [4](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento4.pdf?raw=true)
-* laskarit: Sivuvalikossa
+* laskarit: [1](https://github.com/mluukkai/ohtu2016/wiki/laskari-1) [2](https://github.com/mluukkai/ohtu2016/wiki/laskari-2) [3](https://github.com/mluukkai/ohtu2016/wiki/laskari-3)
 * teht채vien palautus [http://ohtustats2016.herokuapp.com/](http://ohtustats2016.herokuapp.com/)
 
 
