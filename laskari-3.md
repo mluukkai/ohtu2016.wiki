@@ -94,7 +94,6 @@ tutustu linkin takana olevan ohjelman rakenteeseen ja aja siihen liittyvään te
 
 tee User storyn *User can log in with valid username/password-combination* kaikista testeistä ajettavia
 
-
 **HUOM:** jos testit eivät mene läpi **lue koko virheilmoitus**, ongelmasta kertovat oleelliset asiat löytyvät virheilmoituksen seasta.
 
 ## 4. Uuden käyttäjän rekisteröitymisen testit
@@ -165,7 +164,7 @@ Pidä huoli siitä, että miniprojektitiimisi pitää ensimmäisen sprintin lopu
 
 ## 8. FileUserDAO
 
-Tallenna ohjelma käyttäjätiedot tiedostoon. Hoida asia siten, että teet luokan <code>FileUserDAO</code>, joka toteuttaa rajapinnan <code>UserDAO</code>. Anna FileUserDAO:lle sen käyttämä tiedosto konstruktorin parametrina. Testatessa on edelleen mielekästä käyttää InMemoryUserDAO:a.
+Tallenna ohjelma käyttäjätiedot tiedostoon. Hoida asia siten, että teet luokan <code>FileUserDAO</code>, joka toteuttaa rajapinnan <code>UserDAO</code> ja sisältää kaiken tiedostonkäsittelyyn liittyvän koodin. Anna FileUserDAO:lle sen käyttämän tiedoston nimi konstruktorin parametrina. Testatessa on edelleen mielekästä käyttää InMemoryUserDAO:a.
 
 * Jos tiedostojen käsittely on päässyt unohtumaan, ohjeita esim. [Ohjelmoinnin jatkokurssin](https://www.cs.helsinki.fi/group/java/s15-materiaali/) viikoilta [10](https://www.cs.helsinki.fi/group/java/s15-materiaali/viikko10/) ja [12](https://www.cs.helsinki.fi/group/java/s15-materiaali/viikko12/)
   * jos salasanatiedosto sijaitsee projektihakemiston juuressa, sen luettavaksi avaaminen onnistuu komennolla <code>new Scanner(new File("salasanat.txt"));</code>
