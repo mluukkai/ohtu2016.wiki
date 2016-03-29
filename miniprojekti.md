@@ -1,7 +1,7 @@
 ## Ajankohtaista
 
 * [ensimmäisen sprintin arvosteluperusteet](https://github.com/mluukkai/ohtu2016/wiki/Miniprojektin-arvosteluperusteita#sprintin-1-arvosteluperusteet)
-* [ilmoittautuminen ensimmäiseen asiakastapaamiseen](https://docs.google.com/document/d/1QmrRlVE4kN_ATFU2SbE2xGPT2Jkk199HDGN1GvBFqlg/edit)
+* [ilmoittautuminen ensimmäiseen asiakastapaamiseen](https://docs.google.com/document/d/1iF7-T3dVkNs-q8H8IwtwIJlvn0E-IcDPLLwh8e8Mdno/edit?usp=sharing)
 
 ## Johdanto
 
@@ -16,9 +16,9 @@
 
 ## Ryhmän muodostaminen
 
-* Ryhmä muodostetaan "spontaanisti", ma 44.4. ja ti 5.4. luennolla tai tulemalla paikalle saliin xxx:n ... tai ...
+* Ryhmä muodostetaan "spontaanisti", ma 4.4. ja ti 5.4. luennolla tai tulemalla paikalle saliin xxx:n ... tai ...
 * Ryhmä keksii itselleen nimen, luo Github-repositorion ja rekisteröi itsensä [tänne](http://ohtustats2016.herokuapp.com/miniprojects)
-* ryhmä varaa ajan asiakastapaamiselle [täältä]()
+* ryhmä varaa ajan asiakastapaamiselle [täältä](https://docs.google.com/document/d/1iF7-T3dVkNs-q8H8IwtwIJlvn0E-IcDPLLwh8e8Mdno/edit?usp=sharing)
 * asiakastapaamisia pidetään keskiviikkona, torstaina ja perjantaina
 * kun tulet asiakastapaamiseen, sinun tulee tuntea viikolla 2 käsitellyt termit **User story, Product backlog ja Sprint backlog** 
 
@@ -28,16 +28,16 @@
 
 * ryhmä muodostuu/muodostetaan
 * ryhmät tapaavat asiakkaan (ke-pe)
-  * tapaamisaikojen varaaminen [täällä]()
+  * tapaamisaikojen varaaminen [täällä](https://docs.google.com/document/d/1iF7-T3dVkNs-q8H8IwtwIJlvn0E-IcDPLLwh8e8Mdno/edit?usp=sharing)
 * asiakaspalaverin pohjalta ryhmä tekee alustavan product backlogin ja sopii asiakkaan kanssa ensimmäisen sprintin tavoitteesta
 * ryhmä suunnittelee ensimmäisen sprintin ja aloittaa työskentelyn
   * sprintin suunnittelun tuloksena ryhmä tekee sprint backlogin
-* sprintin 1 [arvosteluperusteet]()
+* sprintin 1 [arvosteluperusteet](https://github.com/mluukkai/ohtu2016/wiki/Miniprojektin-arvosteluperusteita#sprintin-1-arvosteluperusteet)
 
 ### viikko 4 (11-15.4)
 
 * ryhmät tapaavat asiakkaan (ke-pe)
-  * tapaamisaikojen varaaminen [täältä]()
+  * tapaamisaikojen varaaminen [täältä](https://docs.google.com/document/d/1iF7-T3dVkNs-q8H8IwtwIJlvn0E-IcDPLLwh8e8Mdno/edit?usp=sharing)
 * asiakaspalaverin pohjalta ryhmä ajantasaistaa product backlogin ja sopii asiakkaan kanssa toisen sprintin tavoitteesta
 * ryhmä suunnittelee toisen sprintin ja työskentelee sen tavoitteiden saavuttamiseksi
 
