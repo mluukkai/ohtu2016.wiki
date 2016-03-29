@@ -61,7 +61,7 @@
 
 ## Toteutettava ohjelmisto
 
-* asiakkaan visio tuotteesta [täällä(]https://github.com/mluukkai/ohtu2016/wiki/miniprojekti-speksi)
+* asiakkaan visio tuotteesta [täällä](https://github.com/mluukkai/ohtu2016/wiki/miniprojekti-speksi)
 * vaatimukset sovitaan ja niitä tarkennetaan viikoittaisissa palavereissa
 
 ## Tekniset ja prosessiin liittyvät vaatimukset
