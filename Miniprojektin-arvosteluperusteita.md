@@ -21,6 +21,7 @@ Linkit projektin backlogeihin ja muihin dokumentteihin, ja travisiin tulee laitt
   * koodi githubissa
 * definition of done kirjattu eksplisiittisesti
 * toteutus
-  * sprintin tavoitteeseen sovitut storyt toteutettu Definition of donen mukaisella tasolla
+  * suurin osa sprintin tavoitteeseen sovituista storyistä toteutettu Definition of donen mukaisella tasolla
 * työtä tehty tasaisesti
   * kaikki ei saa olla yhtenä päivänä tehty
+* toimiva, demossa näytettävä versio on _tagatty_ (tagilla sprintti1) ja siitä on luotu GitHubiin [release](https://help.github.com/articles/creating-releases/)
