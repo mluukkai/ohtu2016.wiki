@@ -1,6 +1,6 @@
 ## Ajankohtaista
 
-* [ensimmäisen sprintin arvosteluperusteet](https://github.com/mluukkai/ohtu2014/wiki/Miniprojektin-arvosteluperusteita#sprintin-3-arvosteluperusteet)
+* [ensimmäisen sprintin arvosteluperusteet](https://github.com/mluukkai/ohtu2016/wiki/Miniprojektin-arvosteluperusteita#sprintin-1-arvosteluperusteet)
 * [ilmoittautuminen ensimmäiseen asiakastapaamiseen](https://docs.google.com/document/d/1QmrRlVE4kN_ATFU2SbE2xGPT2Jkk199HDGN1GvBFqlg/edit)
 
 ## Johdanto
