@@ -1,6 +1,6 @@
 # PAHASTI KESKEN
 
-### Tehtävien palautuksen deadline su 72.4. klo 23.59
+### Tehtävien palautuksen deadline su 17.4. klo 23.59
 
 ## palautetaan GitHubin kautta
 
