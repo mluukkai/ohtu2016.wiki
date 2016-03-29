@@ -477,6 +477,8 @@ Määrittele shade-pluginille mainClassin sijainti lisäämällä pom.xml:ääsi
 
 Saat luotua jar:in komennolla <code>mvn package</code>, ja ohjelman suoritus tapahtuu komennolla <code>java -jar tiedostonnimi.jar</code>
 
+## UUSI: riippuvuus projektiin
+
 ## 4. git: tägit
 
 Tee tämä tehtävä repositorioon, jonka palautat
