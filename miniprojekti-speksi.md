@@ -4,7 +4,7 @@ Arto kirjoittaa väitöskirjan ja tutkimustaan raportoivat artikkelin LaTeX:illa
 
 Seuraavassa Arton  tyylinäyte:
 
-!http://www.cs.helsinki.fi/u/mluukkai/viitteet.png!
+![kuva latexilla tehdystä artikkelista](http://www.cs.helsinki.fi/u/mluukkai/viitteet.png)
 
 Huomaamme että artikkeli päättyy oikeaoppisesti lähdeviitteisiin ja juuri lähdeviitteiden hallintaan nyt toteutettavan ohjelmiston on tarkoitus tuoda helpotusta.
 
@@ -173,19 +173,19 @@ publisher = {ACM},
 
 Lisää bibtexistä esim. seuraavassa:
 
-* "http://en.wikipedia.org/wiki/BibTeX":http://en.wikipedia.org/wiki/BibTeX
+* <http://en.wikipedia.org/wiki/BibTeX":http://en.wikipedia.org/wiki/BibTeX>
 
 Arto haluaa järjestelmän, jonka avulla hän voi hallinnoida viitteitä helposti. Ohjelmalla pitää olla ainakin seuraavat ominaisuudet:
 
 * viitteitä pitää pystyä lisäämään järjestelmään ihmiselle hyvässä muodossa, esimerkiksi jonkun lomakkeen avulla
-** esim. ääkköset pitää toimia kunnolla, ei saa joutua lisäämään tuollaisessa hankalassa muodossa kuten yllä, samoin kirjainlyhenteet 
+  * esim. ääkköset pitää toimia kunnolla, ei saa joutua lisäämään tuollaisessa hankalassa muodossa kuten yllä, samoin kirjainlyhenteet 
 * järjestelmässä olevista viitteistä pitää saada generoitua LaTeX-dokumenttiin sopiva BibTeX-muotoinen tiedosto
 * myös viitteiden listaaminen ihmiselle sopivammassa formaatissa pitää onnistua
 * viitelistoja pitäisi pystyä jotenkin rajoittamaan
-** esim. kirjottajan, vuoden, julkaisun mukaan
-** olisi kyllä hyvä, jos jokaiseen viitteeseen voisi liittää joukon kategorioita tai tägejä, jotka mahdollistaisivat tarkemmat haut
+  * esim. kirjottajan, vuoden, julkaisun mukaan
+  * olisi kyllä hyvä, jos jokaiseen viitteeseen voisi liittää joukon kategorioita tai tägejä, jotka mahdollistaisivat tarkemmat haut
 * ihan jees jos kyseessä on yhdellä koneella toimiva sovellus, parempi olisi kuitenkin jos se olisi verkossa ja joka paikassa käytettävissä
-** jos toimii vaan paikallisella koneella, pitää eri koneiden välillä pystyä jotenkin synkronoimaan talletetut viitteet
-* sellanen olisi loistavaa, että jos antaa linkin acm-digitaalikirjastoon, esim. "näin":http://dl.acm.org/citation.cfm?id=2380552.2380613&coll=DL&dl=GUIDE&CFID=293493744&CFTOKEN=23554239, niin softa crawlaa sieltä kaikki viitteet
+  * jos toimii vaan paikallisella koneella, pitää eri koneiden välillä pystyä jotenkin synkronoimaan talletetut viitteet
+* sellanen olisi loistavaa, että jos antaa linkin acm-digitaalikirjastoon, esim. [näin](http://dl.acm.org/citation.cfm?id=2380552.2380613&coll=DL&dl=GUIDE&CFID=293493744&CFTOKEN=23554239), niin softa crawlaa sieltä kaikki viitteet
 
 vaatimuksia tarkennetaan asiakkaan kanssa viikoittaisissa palavereissa
