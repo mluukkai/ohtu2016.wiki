@@ -1,2 +1,4 @@
-* [laskari 1](https://github.com/mluukkai/ohtu2016/wiki/laskari-1)
-* [laskari 1](https://github.com/mluukkai/ohtu2016/wiki/laskari-1)
+laskarit [1](https://github.com/mluukkai/ohtu2016/wiki/laskari-1) [2](https://github.com/mluukkai/ohtu2016/wiki/laskari-2)
+ [3](https://github.com/mluukkai/ohtu2016/wiki/laskari-3)
+
+
