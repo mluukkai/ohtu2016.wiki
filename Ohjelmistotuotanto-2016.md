@@ -6,6 +6,7 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 
 ## Ajankohtaista
 
+* [Miniprojekti](https://github.com/mluukkai/ohtu2016/wiki/miniprojekti) alkaa kolmannella viikolla...
 * ohjausta tehtävien tekoon torstaisin klo 14-17 B221
 * kurssin irc-kanava [#ohtu2016](http://chat.mibbit.com/?server=ircnet.eversible.com&channel=%23ohtu2016)
   *  **Huom:** kaikki epäasialliset, halventavat ja jotain ihmisryhmää syrjivät kommentit kanavalla ovat kiellettyjä ja tälläisten kommenttien esittäjät poistetaan kanavalta
