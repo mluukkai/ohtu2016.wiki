@@ -19,7 +19,7 @@
 * Ryhmä muodostetaan "spontaanisti", ma 4.4. ja ti 5.4. luennolla tai tulemalla paikalle ti 5.4. klo 15 C221, ke 6.4. klo 17 tai pe 8.4. A218 klo 14 C221
 * Ryhmä keksii itselleen nimen, luo Github-repositorion ja rekisteröi itsensä [tänne](http://ohtustats2016.herokuapp.com/miniprojects)
 * ryhmä varaa ajan asiakastapaamiselle [täältä](https://docs.google.com/document/d/1iF7-T3dVkNs-q8H8IwtwIJlvn0E-IcDPLLwh8e8Mdno/edit?usp=sharing)
-* asiakastapaamisia pidetään keskiviikkona, torstaina ja perjantaina
+* asiakastapaamisia pidetään tiistaina, keskiviikkona, torstaina ja perjantaina
 * kun tulet asiakastapaamiseen, sinun tulee tuntea viikolla 2 käsitellyt termit **User story, Product backlog ja Sprint backlog** 
 
 ## Työn eteneminen
@@ -27,7 +27,7 @@
 ### viikko 3 (4-8.4)
 
 * ryhmä muodostuu/muodostetaan
-* ryhmät tapaavat asiakkaan (ke-pe)
+* ryhmät tapaavat asiakkaan (ti-pe)
   * tapaamisaikojen varaaminen [täällä](https://docs.google.com/document/d/1iF7-T3dVkNs-q8H8IwtwIJlvn0E-IcDPLLwh8e8Mdno/edit?usp=sharing)
 * asiakaspalaverin pohjalta ryhmä tekee alustavan product backlogin ja sopii asiakkaan kanssa ensimmäisen sprintin tavoitteesta
 * ryhmä suunnittelee ensimmäisen sprintin ja aloittaa työskentelyn
@@ -36,21 +36,21 @@
 
 ### viikko 4 (11-15.4)
 
-* ryhmät tapaavat asiakkaan (ke-pe)
+* ryhmät tapaavat asiakkaan (ti-pe)
   * tapaamisaikojen varaaminen [täältä](https://docs.google.com/document/d/1iF7-T3dVkNs-q8H8IwtwIJlvn0E-IcDPLLwh8e8Mdno/edit?usp=sharing)
 * asiakaspalaverin pohjalta ryhmä ajantasaistaa product backlogin ja sopii asiakkaan kanssa toisen sprintin tavoitteesta
 * ryhmä suunnittelee toisen sprintin ja työskentelee sen tavoitteiden saavuttamiseksi
 
 ### viikko 5 (18-22.4)
 
-* ryhmät tapaavat asiakkaan (ke-pe)
+* ryhmät tapaavat asiakkaan (ti-pe)
 * asiakaspalaverin pohjalta ryhmä ajantasaistaa product backlogin ja sopii asiakkaan kanssa kolmanne sprintin tavoitteesta
 * ryhmä suunnittelee kolmannen sprintin ja työskentelee sen tavoitteiden saavuttamiseksi
 
 
 ### viikko 6 (25-29.4)
 
-* ryhmät tapaavat asiakkaan (ke-pe)
+* ryhmät tapaavat asiakkaan (ti-pe)
 * asiakaspalaverin pohjalta ryhmä ajantasaistaa product backlogin ja sopii asiakkaan kanssa kolmanne sprintin tavoitteesta
 * ryhmä suunnittelee neljännen sprintin ja työskentelee sen tavoitteiden saavuttamiseksi
 
