@@ -16,7 +16,7 @@
 
 ## Ryhmän muodostaminen
 
-* Ryhmä muodostetaan "spontaanisti", ma 4.4. ja ti 5.4. luennolla tai tulemalla paikalle saliin xxx:n ti 5.4. klo 15, ke 6.4. klo 17 tai pe 8.4. klo 14
+* Ryhmä muodostetaan "spontaanisti", ma 4.4. ja ti 5.4. luennolla tai tulemalla paikalle ti 5.4. klo 15 C221, ke 6.4. klo 17 tai pe 8.4. A218 klo 14 C221
 * Ryhmä keksii itselleen nimen, luo Github-repositorion ja rekisteröi itsensä [tänne](http://ohtustats2016.herokuapp.com/miniprojects)
 * ryhmä varaa ajan asiakastapaamiselle [täältä](https://docs.google.com/document/d/1iF7-T3dVkNs-q8H8IwtwIJlvn0E-IcDPLLwh8e8Mdno/edit?usp=sharing)
 * asiakastapaamisia pidetään keskiviikkona, torstaina ja perjantaina
