@@ -150,6 +150,7 @@ Osassa *build* määritellään kääntämiseen liittyvien pluginien toimintaa
 
 * kääntämisessä määritellään käytettävän javan versiota 1.6, tämä tapahtuu maven-compiler-plugin:ia konfiguroimalla
   * jos tätä konfiguraatiota ei tehdä käyttää compiler-plugin oletusarvoista javan versiota. maven 3:ssa se on 1.6 mutta maven 2.*:ssa versio 1.3
+* seuraavaksi määritellään, että cobertura-plugin tuottaa raporttinsa html:nä ja xml:nä
 * jetty-pluginiin liittyy enemmänkin konfiguraatioita
   * kohdan __executions__-alla määritellään, että jetty (eli sovelluksen käyttämä maven-projektiin integroitu web-palvelin) käynnistetään vaiheessa __pre-integration-test__ ja sammutetaan vaiheessa __post-integration-test__, tämä saa aikaan sen, että kun ajetaan integraatiotestejä, eli suoritetaan komento <code>mvn integration-test</code>, on jetty päällä testien ajamisen aikana
 * easyb-pluginin määritellään ajavan testit __integration-test__-vaiheessa
