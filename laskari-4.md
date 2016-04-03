@@ -401,7 +401,7 @@ Varmista, etä tagit siirtyvät Githubiin:
 
 Tarkastellaan edelliseltä viikolta tutun toiminnallisuuden tarjoamaa esimerkkiprojektia joka löytyy repositorion <https://github.com/mluukkai/ohtu2016> hakemistossa __viikko4/LoginWeb2__
 
-Hae projekti ja käynnistä se komennolla
+**Hae projekti ja käynnistä se komennolla**
 
 ```sh
 mvn jetty:run
@@ -447,7 +447,7 @@ public static void main(String[] args) {
 }
 ```
 
-Käynnistä sovellus edellisen tehtävän tapaan komentoriviltä. Varmista selaimella että sovellus on päällä.
+**Käynnistä sovellus edellisen tehtävän tapaan komentoriviltä.** Varmista selaimella että sovellus on päällä.
 
 Aja Tester.java:ssa oleva ohjelma. Esim. NetBeansilla tämä onnistuu valitsemalla tiedoston nimen kohdalta oikealla hiiren napilla "Run file".
 
