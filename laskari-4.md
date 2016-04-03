@@ -13,7 +13,7 @@
 
 Maven-projekti konfiguroidaan projektin juuressa olevassa pom.xml-tiedostossa.
 
-Tutkitaan hieman viime viikon tehtävissä 7-11 käytetyn projektin eli repositorion [https://github.com/mluukkai/ohtu2015](https://github.com/mluukkai/ohtu2015) hakemistossa __viikko4/LoginWeb2__ olevan projektin pom.xml:in sisältöä.
+Tutkitaan hieman [viime viikon tehtävissä 3-5](https://github.com/mluukkai/ohtu2016/wiki/laskari-3) käytetyn projektin eli repositorion [https://github.com/mluukkai/ohtu2015](https://github.com/mluukkai/ohtu2015) hakemistossa __viikko4/LoginWeb2__ olevan projektin pom.xml:in sisältöä.
 
 ```xml
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
