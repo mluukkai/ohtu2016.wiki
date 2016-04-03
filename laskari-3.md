@@ -17,22 +17,6 @@ Ohjausta tehtävien tekoon to 7.3. 14-17 B221
   * jxr:n avulla checkstylen raportista pääsee klikkaamalla vastaaville sorsakoodin riveille
 
 mene nyt johonkin valmiiseen projektiisi, esim. viikon 2 verkkokauppaan
-* haluamme käyttää _checkystyle_-pluginin versiota 2.15, jotta saamme oikean version käyttöön, tulee projektin _pom.xml_-tiedostoon lisätä seuraava:
-
-```XML
-<build>
-  <plugins>
-    <!-- muut mahdolliset pluginit -->
-    <plugin>
-      <groupId>org.apache.maven.plugins</groupId>
-      <artifactId>maven-checkstyle-plugin</artifactId>
-      <version>2.15</version>
-    </plugin>
-  </plugins>
-</build>
-```
-
-eli lisää uusi __plugin__-määrittely __plugins__-määrittelyjen sisälle. Jos __plugins__:eja ei ole, joudut lisäämään myös `<plugins>...</plugins>`-tägit. 
 * kokeile suorittaa <code>mvn jxr:jxr checkstyle:checkstyle</code>
 * avaa raportti selaimella polulta __/target/site/checkstyle.html__
   * tutki raporttia
