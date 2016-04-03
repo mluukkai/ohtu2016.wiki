@@ -465,7 +465,15 @@ Tämän jälkeen täytetään vielä salasanakenttä ja painetaan lomakkeessa ol
 
 Ohjelma siis simuloi selaimen käyttöskenaarion, jossa kirjaudutaan sovellukseen.
 
-Muuta koodia siten, että läpikäyt seuraavat skenaariot:
+Jos koneessasi on Firefox, muutta Testerin pääohjelman rivi 11 muotoon:
+
+```java
+WebDriver driver = new FirefoxDriver();
+```
+
+Suorita tester uudelleen. Jos koneesi Firefox-versio on yhteensopiva käytössä olevan selenium-version kanssa, sinun pitäisi nähdä Firefoxin käynnistyvän ja seleniumin "suorittavan" koodin skenaario Firefoxilla. 
+
+**Muuta nyt koodia siten, että läpikäyt seuraavat skenaariot** (jos FirefoxFriver ei toimi koneellasi, käytä alunperin koodissa käytettyä <code>HtmlUnitDriver</code>:ia):
 
 * epäonnistunut kirjautuminen: oikea käyttäjätunnus, väärä salasana
 * epäonnistunut kirjautuminen: ei-olemassaoleva käyttäjätunnus
