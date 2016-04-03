@@ -338,9 +338,39 @@ Määrittele shade-pluginille mainClassin sijainti lisäämällä pom.xml:ääsi
 
 Saat luotua jar:in komennolla <code>mvn package</code>, ja ohjelman suoritus tapahtuu komennolla <code>java -jar tiedostonnimi.jar</code>
 
-## UUSI: riippuvuus projektiin
 
-## 4. git: tägit
+## 4. git: monta etärepositorioa
+
+Tehtävässä oletetaan, että sinulla on 2 repositoria GitHub:issa. Käytetään niistä nimiä A ja B
+
+* kloonaa A koneellesi
+* liitä B paikalliselle koneelle kloonaamaasi repositorioon etärepositorioksi
+  * katso ohje [http://git-scm.com/book/en/Git-Basics-Working-with-Remotes](http://git-scm.com/book/en/Git-Basics-Working-with-Remotes)
+* nyt paikallisella repositoriollasi on kaksi remotea A (nimellä origin) ja B (määrittelemälläsi nimellä)
+  * tarkista komennolla git remote -v että näin todellakin on
+* pullaa B:n master-haaran sisältö paikalliseen repositorioon (komennolla <code>git pull beelleantamasinimi master</code>)
+  * pullaus siis aiheuttaa sen, että etärepositorin master-haara mergetään lokaalin repositorion masteriin, tämä voi aiheuttaa konfliktin, jos, niin ratkaise konflikti!
+* pushaa paikallisen repositorion sisältö A:han eli originiin
+
+## 5. git: monta etärepositorioa jatkuu
+
+jatketaan edellistä
+
+* liitä paikalliseen repositorioosi (edellisen tehtävän A) remoteksi repositorio `git://github.com/mluukkai/ohtu2016.git` esim. nimellä ohtu
+* ei pullata ohtu-repossa olevaa tavaraa lokaaliin, vaan tehdään sille oma träkkäävä branchi:
+  * anna komennot <code>git fetch ohtu</code> ja <code>git checkout -b ohtu-lokaali ohtu/master</code>
+  * varmista komennolla <code>git branch</code> että branchi (nimeltä ohtu-lokaali) syntyi ja että olet branchissa
+  * tee komento <code>ls</code> niin näet, että olet todellakin ohtu-repon lokaalissa kopiossa
+* siirretään (tai otetaan mukaan, alkuperäinen ei häviä) ohtu-lokaali:n hakemisto viikko2 paikallisen repon masteriin:
+  * palaa master-branchiin komennolla <code>git checkout master</code>
+  * liitä branchin ohtu-lokaali hakemisto viikko2 masteriin komennolla <code>git checkout ohtu-lokaali viikko2</code>      
+  * varmista että hakemisto on nyt staging-alueella komennolla <code>git status</code>
+  * committaa
+  * nyt sait siirrettyä sopivan osan toisen etärepositorion tavarasta lokaaliin repositorioon!
+* pushaa lokaalin repositorion sisältö sekä originiin että B:hen
+
+
+## 6. git: tägit
 
 Tee tämä tehtävä repositorioon, jonka palautat
 
@@ -367,7 +397,7 @@ Varmista, etä tagit siirtyvät Githubiin:
 
 ![kuva](https://github.com/mluukkai/ohtu2015/raw/master/images/viikko4-1.png)
 
-## 5. Spring WebMVC
+## 7. Spring WebMVC
 
 Tarkastellaan edelliseltä viikolta tutun toiminnallisuuden tarjoamaa esimerkkiprojektia joka löytyy repositorion <https://github.com/mluukkai/ohtu2016> hakemistossa __viikko4/LoginWeb2__
 
@@ -389,7 +419,7 @@ SpringWebMVC:stä tällä kurssilla ei tarvitse ymmärtää. Kannattaa kuitenkin
 
 Eli tutustu nyt sovelluksen rakenteeseen ja toiminnallisuuteen. Saat sammutettua sovelluksen painamalla konsolissa ctrl+c tai ctrl+d.
 
-## 6. Selenium, eli web-selaimen simulointi ohjelmakoodista
+## 8. Selenium, eli web-selaimen simulointi ohjelmakoodista
 
 Web-selaimen simulointi onnistuu mukavasti [Selenium WebDriver](http://docs.seleniumhq.org/projects/webdriver/) -kirjaston avulla. Edellisessä tehtävässä olevassa projektissa on luokassa __ohtu.Tester.java__ pääohjelma, jonka koodi on seuraava:
 
@@ -444,11 +474,11 @@ Muuta koodia siten, että läpikäyt seuraavat skenaariot:
 
 *HUOM:* salasanan varmistuskentän (confirm password) nimi on __passwordConfirmation__
 
-## 7. Web-sovelluksen testaaminen: easyB+Selenium
+## 9. Web-sovelluksen testaaminen: easyB+Selenium
 
 Pääsemme jälleen käyttämään viime viikolta tuttua [easyB:tä](https://github.com/mluukkai/ohtu2016/blob/master/web/easyb.md). Hakemistosta Other Test Sources/easyb löytyy valmiina User storyn *User can log in with valid username/password-combination* määrittelevä story. Yksi skenaarioista on valmiiksi mäpätty koodiin. Täydennä kaksi muuta skenaariota.
 
-## 8. Web-sovelluksen testaaminen osa 2
+## 10. Web-sovelluksen testaaminen osa 2
 
 Kuten viime viikolta muistamme, toinen järjestelmän toimintaa määrittelevä User story on *A new user account can be created if a proper unused username and a proper password are given*
 
