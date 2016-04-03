@@ -13,7 +13,7 @@
 
 Maven-projekti konfiguroidaan projektin juuressa olevassa pom.xml-tiedostossa.
 
-Tutkitaan hieman [viime viikon tehtävissä 3-5](https://github.com/mluukkai/ohtu2016/wiki/laskari-3) käytetyn projektin eli repositorion [https://github.com/mluukkai/ohtu2015](https://github.com/mluukkai/ohtu2015) hakemistossa __viikko4/LoginWeb2__ olevan projektin pom.xml:in sisältöä.
+Tutkitaan hieman [viime viikon tehtävissä 3-5](https://github.com/mluukkai/ohtu2016/wiki/laskari-3) käytetyn projektin eli repositorion [https://github.com/mluukkai/ohtu2016](https://github.com/mluukkai/ohtu2016) hakemistossa __viikko4/LoginWeb2__ olevan projektin pom.xml:in sisältöä.
 
 ```xml
 
@@ -157,13 +157,13 @@ Osassa *build* määritellään kääntämiseen liittyvien pluginien toimintaa
 
 ## 2. lisää mavenia: riippuvuuksien lisääminen
 
-Hae repositorion [https://github.com/mluukkai/ohtu2015](https://github.com/mluukkai/ohtu2015) hakemistossa viikko5/TyhjaProjekti lähes tyhjän maven-projektin runko.
+Hae repositorion [https://github.com/mluukkai/ohtu2016](https://github.com/mluukkai/ohtu2016) hakemistossa viikko4/TyhjaProjekti lähes tyhjän maven-projektin runko.
 
 * mukana on kohta tarvitsemasi luokka __Submission__ 
 
-Tehdään ohjelma jonka avulla voit lukea kurssilla palauttamiesi tehtävien statistiikan osoitteesta [http://ohtustats-2015.herokuapp.com/](http://ohtustats-2015.herokuapp.com/)
+Tehdään ohjelma jonka avulla voit lukea kurssilla palauttamiesi tehtävien statistiikan osoitteesta [http://ohtustats2016.herokuapp.com/](http://ohtustats2016.herokuapp.com/)
 
-Omat palautukset palauttava sivu on __http://ohtustats-2015.herokuapp.com/students/012345678/submissions__, missä vaihda __012345678__ omaksi opiskelijanumeroksesi. Palvelin palauttaa tietosi [json-muodossa](http://en.wikipedia.org/wiki/JSON)
+Omat palautukset palauttava sivu on __http://ohtustats2016.herokuapp.com/students/012345678/submissions__, missä vaihda __012345678__ omaksi opiskelijanumeroksesi. Palvelin palauttaa tietosi [json-muodossa](http://en.wikipedia.org/wiki/JSON)
 
 Tavoitteena on tehdä ohjelma, joka ottaa komentoriviparametrina opiskelijanumeron ja tulostaa palautettujen tehtävien statistiikan ihmisystävällisessä muodossa.
 
@@ -200,7 +200,7 @@ public class Main {
             studentNr = args[0];
         }
 
-        String url = "http://ohtustats-2015.herokuapp.com/students/"+studentNr+"/submissions";
+        String url = "http://ohtustats2016.herokuapp.com/students/"+studentNr+"/submissions";
 
         HttpClient client = new HttpClient();
         GetMethod method = new GetMethod(url);
@@ -369,7 +369,7 @@ Varmista, etä tagit siirtyvät Githubiin:
 
 ## 5. Spring WebMVC
 
-Tarkastellaan edelliseltä viikolta tutun toiminnallisuuden tarjoamaa esimerkkiprojektia joka löytyy repositorion <https://github.com/mluukkai/ohtu2015> hakemistossa __viikko4/LoginWeb2__
+Tarkastellaan edelliseltä viikolta tutun toiminnallisuuden tarjoamaa esimerkkiprojektia joka löytyy repositorion <https://github.com/mluukkai/ohtu2016> hakemistossa __viikko4/LoginWeb2__
 
 Hae projekti ja käynnistä se komennolla
 
@@ -446,7 +446,7 @@ Muuta koodia siten, että läpikäyt seuraavat skenaariot:
 
 ## 7. Web-sovelluksen testaaminen: easyB+Selenium
 
-Pääsemme jälleen käyttämään viime viikolta tuttua [easyB:tä](https://github.com/mluukkai/ohtu2015/blob/master/web/easyb.md). Hakemistosta Other Test Sources/easyb löytyy valmiina User storyn *User can log in with valid username/password-combination* määrittelevä story. Yksi skenaarioista on valmiiksi mäpätty koodiin. Täydennä kaksi muuta skenaariota.
+Pääsemme jälleen käyttämään viime viikolta tuttua [easyB:tä](https://github.com/mluukkai/ohtu2016/blob/master/web/easyb.md). Hakemistosta Other Test Sources/easyb löytyy valmiina User storyn *User can log in with valid username/password-combination* määrittelevä story. Yksi skenaarioista on valmiiksi mäpätty koodiin. Täydennä kaksi muuta skenaariota.
 
 ## 8. Web-sovelluksen testaaminen osa 2
 
