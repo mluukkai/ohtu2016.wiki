@@ -465,7 +465,7 @@ Tämän jälkeen täytetään vielä salasanakenttä ja painetaan lomakkeessa ol
 
 Ohjelma siis simuloi selaimen käyttöskenaarion, jossa kirjaudutaan sovellukseen.
 
-Jos koneessasi on Firefox, muutta Testerin pääohjelman rivi 11 muotoon:
+Jos koneessasi on Firefox, **muuta Testerin pääohjelman rivi 11** muotoon:
 
 ```java
 WebDriver driver = new FirefoxDriver();
