@@ -225,7 +225,7 @@ public class Main {
 }
 ```
 
-*HUOM:* jos teet koodia NetBeansilla, kirjastoja ei ehkä tunnisteta ennenkiun teet clean and buildin ja NB lataa ne mavenin repositoriosta koneellesi.
+*HUOM:* jos teet koodia NetBeansilla, kirjastoja ei ehkä tunnisteta ennenkuin teet clean and buildin ja NB lataa ne mavenin repositoriosta koneellesi.
 
 Tehtäväpohjassa on valmiina luokan <code>Submission</code> koodin runko. Gson-kirjaston avulla json-muotoisesta datasta saadaan taulukollinen <code>Submission</code>-olioita, joissa jokainen olio vastaa yhden viikon palautusta. Tee luokkaan oliomuuttuja (sekä tarvittaessa getteri ja setteri) jokaiselle json-datassa olevalle kentälle, jota ohjelmasi tarvitsee. Kentät _a1_, _a2_ jne vastaavat viikolla tehtyjä yksittäisiä tehtäviä.
 
