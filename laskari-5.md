@@ -368,7 +368,11 @@ Lisää samantapaisia refaktorointitehtäviä osoitteessa [https://github.com/em
   * varmista että komento toimii oikein
   * vanhan master-haarankaan tavarat eivät katoa mihinkään, jos niihin jostain syystä vielä halutaan palata
 
-## 8. Git: rebase
+<pre>
+seuraavat laskariin 7
+</pre>
+
+## 9. Git: rebase
 
 Lue [http://git-scm.com/book/en/Git-Branching-Rebasing](http://git-scm.com/book/en/Git-Branching-Rebasing)
 
@@ -402,9 +406,7 @@ Lopputuloksena pitäisi siis olla lineaarinen historia ja master sekä haara sam
 
 Poista branch haara. Etsi googlaamalla komento jolla saat tuhottua branchin.
 
-
-
-## 9. git: stash
+## 10. git: stash
 
 Lue [http://git-scm.com/book/en/Git-Tools-Stashing](http://git-scm.com/book/en/Git-Tools-Stashing) kohtaan Un-applying a Stash asti.
 
