@@ -381,7 +381,6 @@ Tee tämä tehtävä repositorioon, jonka palautat
 * katso <code>gitk</code>-komennolla miltä historiasi näyttää
 * palaa tagi1:n aikaan, eli anna komento <code>git checkout tagi1</code>
   * varmista, että tagin jälkeisiä muutoksia ei näy
-  * kokeile komentoa <code>git status</code>, mitä erikoista huomaat!
 * palaa nykyaikaan
   * tämä onnistuu komennolla <code>git checkout master</code>
 * lisää tägi edelliseen committiin
