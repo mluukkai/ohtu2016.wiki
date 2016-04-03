@@ -176,7 +176,7 @@ Ohjelmassa tarvitaan muutamaa kirjastoa:
 Liitä projektisi pom.xml:n seuraavat riippuvuudet
 
 * commons-httpclient, Commons IO, gson
-* löydät riippuvuuksien tiedot seuraavista [http://search.maven.org](http://search.maven.org) tai [http://mvnrepository.com/](http://mvnrepository.com/)
+* löydät riippuvuuksien tiedot osoitteesta [http://mvnrepository.com/](http://mvnrepository.com/)
 * Ainakin seuraavat versiot on todettu yhteensopiviksi ja toimivaksi projektin koodin kanssa: commons-httpclient 3.1, Commons IO 2.0, gson 2.1
 
 Ota mallia edellisen tehtävän projektista ja määrittele maven-compiler-plugin käyttämään javan versiota 1.6
