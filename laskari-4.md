@@ -1,7 +1,8 @@
-# PAHASTI KESKEN
+<pre>
+Tehtävien palautuksen deadline su 17.4. klo 23.59
 
-### Tehtävien palautuksen deadline su 17.4. klo 23.59
-
+Ohjausta tehtävien tekoon to 14.4. 14-17 B221
+</pre>
 ## palautetaan GitHubin kautta
 
 * palautusta varten tarvitaan yksityinen repositorio, jolla collaboratorina käyttäjä mluukkai
