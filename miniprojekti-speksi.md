@@ -173,7 +173,7 @@ publisher = {ACM},
 
 Lisää bibtexistä esim. seuraavassa:
 
-* <http://en.wikipedia.org/wiki/BibTeX":http://en.wikipedia.org/wiki/BibTeX>
+* <http://en.wikipedia.org/wiki/BibTeX>
 
 Arto haluaa järjestelmän, jonka avulla hän voi hallinnoida viitteitä helposti. Ohjelmalla pitää olla ainakin seuraavat ominaisuudet:
 
