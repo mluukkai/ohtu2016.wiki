@@ -33,11 +33,13 @@
 * ryhmä suunnittelee ensimmäisen sprintin ja aloittaa työskentelyn
   * sprintin suunnittelun tuloksena ryhmä tekee sprint backlogin
 * sprintin 1 [arvosteluperusteet](https://github.com/mluukkai/ohtu2016/wiki/Miniprojektin-arvosteluperusteita#sprintin-1-arvosteluperusteet)
+* ryhmät varaavat tapaamisen seuraavien viikkojen asiakastapaamisille
+  * tapaamisaikojen varaaminen [täältä](https://docs.google.com/document/d/1YfrhtcZt9n19NWn44HIjgnbkudxjDk_jeq9JR2YxshQ/edit)
 
 ### viikko 4 (11-15.4)
 
 * ryhmät tapaavat asiakkaan (ti-pe)
-  * tapaamisaikojen varaaminen [täältä](https://docs.google.com/document/d/1iF7-T3dVkNs-q8H8IwtwIJlvn0E-IcDPLLwh8e8Mdno/edit?usp=sharing)
+  * tapaamisaikojen varaaminen [täältä](https://docs.google.com/document/d/1YfrhtcZt9n19NWn44HIjgnbkudxjDk_jeq9JR2YxshQ/edit)
 * asiakaspalaverin pohjalta ryhmä ajantasaistaa product backlogin ja sopii asiakkaan kanssa toisen sprintin tavoitteesta
 * ryhmä suunnittelee toisen sprintin ja työskentelee sen tavoitteiden saavuttamiseksi
 
