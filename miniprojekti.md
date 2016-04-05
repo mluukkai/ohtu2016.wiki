@@ -2,6 +2,7 @@
 
 * [ensimmäisen sprintin arvosteluperusteet](https://github.com/mluukkai/ohtu2016/wiki/Miniprojektin-arvosteluperusteita#sprintin-1-arvosteluperusteet)
 * [ilmoittautuminen ensimmäiseen asiakastapaamiseen](https://docs.google.com/document/d/1iF7-T3dVkNs-q8H8IwtwIJlvn0E-IcDPLLwh8e8Mdno/edit?usp=sharing)
+* [ilmoittautuminen sprinttien 2-4 asiakastapaamiseen](https://docs.google.com/document/d/1YfrhtcZt9n19NWn44HIjgnbkudxjDk_jeq9JR2YxshQ/edit)
 
 ## Johdanto
 
