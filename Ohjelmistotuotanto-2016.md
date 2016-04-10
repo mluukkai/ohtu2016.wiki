@@ -6,13 +6,13 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 
 ## Ajankohtaista
 
-* [Miniprojekti](https://github.com/mluukkai/ohtu2016/wiki/miniprojekti) alkaa kolmannella viikolla...
+* [Miniprojekti](https://github.com/mluukkai/ohtu2016/wiki/miniprojekti) käynnissä
 * ohjausta tehtävien tekoon torstaisin klo 14-17 B221
 * kurssin irc-kanava [#ohtu2016](http://chat.mibbit.com/?server=ircnet.eversible.com&channel=%23ohtu2016)
   *  **Huom:** kaikki epäasialliset, halventavat ja jotain ihmisryhmää syrjivät kommentit kanavalla ovat kiellettyjä ja tälläisten kommenttien esittäjät poistetaan kanavalta
 
 ## Linkkejä
-* luentokalvot [1](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento1.pdf?raw=true) [2](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento2.pdf?raw=true) [3](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento3.pdf?raw=true) [4](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento4.pdf?raw=true) [5](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento5.pdf?raw=true) [6](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento6.pdf?raw=true)
+* luentokalvot [1](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento1.pdf?raw=true) [2](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento2.pdf?raw=true) [3](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento3.pdf?raw=true) [4](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento4.pdf?raw=true) [5](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento5.pdf?raw=true) [6](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento6.pdf?raw=true) [7](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento7.pdf?raw=true) [8](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento8.pdf?raw=true)
 * laskarit: [1](https://github.com/mluukkai/ohtu2016/wiki/laskari-1) [2](https://github.com/mluukkai/ohtu2016/wiki/laskari-2) [3](https://github.com/mluukkai/ohtu2016/wiki/laskari-3)
 * tehtävien palautus [http://ohtustats2016.herokuapp.com/](http://ohtustats2016.herokuapp.com/)
 
