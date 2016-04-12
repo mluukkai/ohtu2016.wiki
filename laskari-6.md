@@ -18,7 +18,7 @@ Useimmissa viikon tehtävistä voi ja kannattaakin hyödyntää Java 8:ia. Jos h
 
 ## 1. Laskin ja komento-oliot
 
-Repositorion <https://github.com/mluukkai/ohtu2015> hakemistosta __viikko6/Laskin__ löytyy hieman modifioitu versio Ohjelmoinnin jatkokurssin viikon 5 [tehtävästä](https://www.cs.helsinki.fi/group/java/s2013-ohpe/ohja/viikko11/#147laskin).
+Repositorion <https://github.com/mluukkai/ohtu2016> hakemistosta __viikko6/Laskin__ löytyy hieman modifioitu versio Ohjelmoinnin jatkokurssin viikon 5 [tehtävästä](https://www.cs.helsinki.fi/group/java/s2013-ohpe/ohja/viikko11/#147laskin).
 
 Sovellusta on laajennettu lisäämällä siihen painike _undo_-toiminnallisuutta varten, undoa ei kuitenkaan ole vielä toteutettu.
 
