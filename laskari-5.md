@@ -176,7 +176,6 @@ Testataan viikolta 2 tutun Verkkokaupan Kauppa-luokkaa
 
 * Spring-versio löytyy <https://github.com/mluukkai/ohtu2016> hakemistossa viikko2/Verkkokauppa3 (xml:llä konfiguroitu) ja viikko2/Verkkokauppa4 (annotaatioilla konfiguroitu)
 * ota edellisistä jompi kumpi pohjaksi jos et tehnyt tehtävää
-* liitä _pom.xml_:n mockitoa vastaava riippuvuus
 
 Kaupalle injektoidaan konstruktorissa Pankki, Viitelaskuri ja Varasto.
 
