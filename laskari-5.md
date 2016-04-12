@@ -179,7 +179,7 @@ Testataan viikolta 2 tutun Verkkokaupan Kauppa-luokkaa
 
 Kaupalle injektoidaan konstruktorissa Pankki, Viitelaskuri ja Varasto.
 
-Tehdään näistä testissä Mockitolla mockatut versiot.
+Tehdään näistä testeissä Mockitolla mockatut versiot.
 
 Seuraavassa esimerkkinä testi, joka testaa, että ostostapahtuman jälkeen pankin metodia __tilisiirto__ on kutsuttu:
 
