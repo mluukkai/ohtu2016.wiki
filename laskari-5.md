@@ -176,6 +176,7 @@ Testataan viikolta 2 tutun Verkkokaupan Kauppa-luokkaa
 
 * Spring-versio löytyy <https://github.com/mluukkai/ohtu2016> hakemistossa viikko2/Verkkokauppa3 (xml:llä konfiguroitu) ja viikko2/Verkkokauppa4 (annotaatioilla konfiguroitu)
 * ota edellisistä jompi kumpi pohjaksi jos et tehnyt tehtävää
+* liitä pom.xml:n mockitoa vastaava dependency
 
 Kaupalle injektoidaan konstruktorissa Pankki, Viitelaskuri ja Varasto.
 
@@ -214,7 +215,7 @@ public void ostoksenPaaytyttyaPankinMetodiaTilisiirtoKutsutaan() {
 
 Tee seuraavat testit:
 
-* aloitetaan asiointi, koriin lisätään tuote ,jota varastossa on ja suoritetaan ostos (eli kutsutaan metodia kaupan __tilimaksu()__). varmistettava että kutsutaan pankin metodia __tilisiirto__ oikealla asiakkaalla, tilinumerolla ja summalla
+* aloitetaan asiointi, koriin lisätään tuote ,jota varastossa on ja suoritetaan ostos, eli kutsutaan metodia kaupan __tilimaksu()__. varmistettava että kutsutaan pankin metodia __tilisiirto__ oikealla asiakkaalla, tilinumerolla ja summalla
   * tämä siis on muuten copypaste esimerkistä, mutta verify:ssä on tarkastettava että parametreilla on oikeat arvot
 * aloitetaan asiointi, koriin lisätään kaksi eri tuotetta, joita varastossa on ja suoritetaan ostos. varmistettava että kutsutaan pankin metodia __tilisiirto__ oikealla asiakkaalla, tilinumerolla ja summalla
 * aloitetaan asiointi, koriin lisätään kaksi samaa tuotetta jota on varastossa tarpeeksi ja suoritetaan ostos. varmistettava että kutsutaan pankin metodia __tilisiirto__ oikealla asiakkaalla, tilinumerolla ja summalla
