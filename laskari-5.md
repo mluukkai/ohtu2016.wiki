@@ -250,7 +250,6 @@ Mock-oliot saattoivat tuntua hieman monimutkaisilta edellisisssä tehtävissä. 
 
 ## 4. IntJoukon testaus ja siistiminen
 
-*HUOM* tässä ja osassa muissakin viikon tehtävissä oli aluksi vahingossa puutteellinen __pom.xml__-tiedosto (build-pluginia ei oltu määritelty). Varmista, että tiedosto on kunnossa ennen kuin teet tehtävää!
 
 * repositorion <https://github.com/mluukkai/ohtu2016> hakemistosta __laskari6/IntJoukkoSovellus__ aloittelevan ohjelmoijan ratkaisu syksyn 2011 Ohjelmoinnin Jatkokurssin viikon 2 tehtävään 3 (ks. [http://www.cs.helsinki.fi/u/wikla/ohjelmointi/jatko/s2011/harjoitukset/2/](http://www.cs.helsinki.fi/u/wikla/ohjelmointi/jatko/s2011/harjoitukset/2/))
   * ratkaisussa joukko-operaatiot on toteutettu suoraan luokkaan IntJoukko staattisina metodeina
