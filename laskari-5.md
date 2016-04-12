@@ -8,7 +8,7 @@ Ohjausta tehtävien tekoon to 21.4. 14-17 B221
 
 ## palautetaan GitHubin kautta
 
-* **tämän viikon palautusta varten tehtävä repositorio tehdään tehtävässä 6**
+* palautusta varten voit käyttää samaa repoa kuin esim. viikon 2 tehtävissä
 * palautusrepositorion nimi ilmoitetaan tehtävien lopussa olevalla palautuslomakkeella
 
 ## 1. Yksikkötestaus ja riippuvuudet: Mockito, osa 1
