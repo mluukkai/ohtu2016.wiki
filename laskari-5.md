@@ -368,63 +368,6 @@ Lisää samantapaisia refaktorointitehtäviä osoitteessa [https://github.com/em
   * varmista että komento toimii oikein
   * vanhan master-haarankaan tavarat eivät katoa mihinkään, jos niihin jostain syystä vielä halutaan palata
 
-<pre>
-seuraavat laskariin 7
-</pre>
-
-## 9. Git: rebase
-
-Lue [http://git-scm.com/book/en/Git-Branching-Rebasing](http://git-scm.com/book/en/Git-Branching-Rebasing)
-
-Aikaansaa seuraavankaltainen tilanne
-
-<pre>
-------- master
-\
- \--- haara
-</pre>
-
-"rebeissaa" haara masteriin, eli aikaansaa seuraava tilanne:
-
-<pre>
-------- master
-       \
-        \--- haara
-</pre>
-
-Varmista komennolla <code>gitk --all</code> että tilanne on haluttu.
-
-"mergeä" master vielä haaraan:
-
-<pre>
--------
-       \     master
-        \--- haara
-</pre>
-
-Lopputuloksena pitäisi siis olla lineaarinen historia ja master sekä haara samassa. Varmista jälleen komennolla <code>gitk --all</code> että kaikki on kunnossa.
-
-Poista branch haara. Etsi googlaamalla komento jolla saat tuhottua branchin.
-
-## 10. git: stash
-
-Lue [http://git-scm.com/book/en/Git-Tools-Stashing](http://git-scm.com/book/en/Git-Tools-Stashing) kohtaan Un-applying a Stash asti.
-
-Oletetaan että olet repositoriossa, jossa on ainakin kaksi branchia: master ja joku toinen (kutsutaan sitä tässä nimellä __toinen__).
-
-* ollessasi master-branchissa tee muutoksia, joita lisäät staging-alueelle ja joitain muutoksia joita et vielä "äddää"
-* pomosi käskee sinua välittömästi tekemään pari muutosta branchiin __toinen__. Et kuitenkaan halua vielä comittoida masterissa olevia muutoksia
-* jos siirryt branchiin __toinen__ tekemättä comittia, tulee hirveä sotku, sillä muutokset pysyvät muutoksina toisessakin branchissa
-* stashays pelastaa tästä tilanteesta, eli stashaa masterissa olevat muutoset
-  * kokeile ennen ja jälkeen stash-komennon komentoa <code>git status</code>
-* siirry branchiin toinen, tee sinne joku muutos jonka committaat
-* palaa jälleen masteriin
-* palauta stashatyt muutokset komennolla <code>git stash apply</code>
-  * varmista että muutokset palasivat
-  * kuten huomaat, staging-alueelle jo lisätty muutos ei palaa staging-alueelle, vaan joudut lisäämään sen uudelleen
-  * jos edellisessä komento olisi annettu muodossa <code>git stash apply --index</code>, olisi tilanne palautunut täysin ennalleen
-
-
 ## tehtävien kirjaaminen palautetuksi
 
 tehtävien kirjaus:
