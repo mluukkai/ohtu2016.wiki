@@ -3,7 +3,7 @@
 <pre>
 Tehtävien palautuksen deadline su 24.4. klo 23.59
 
-Ohjausta tehtävien tekoon to 20.4. 14-17 B221
+Ohjausta tehtävien tekoon to 21.4. 14-17 B221
 </pre>
 
 ## palautetaan GitHubin kautta
