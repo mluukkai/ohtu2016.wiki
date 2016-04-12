@@ -10,3 +10,268 @@ Ohjausta tehtävien tekoon to 28.4. 14-17 B221
 
 * palautusta varten voit käyttää samaa repoa kuin esim. viikon 2 tehtävissä
 * palautusrepositorion nimi ilmoitetaan tehtävien lopussa olevalla palautuslomakkeella
+
+
+## Java 8
+
+Useimmissa viikon tehtävistä voi ja kannattaakin hyödyntää Java 8:ia. Jos haluat tehdä näin, muuta pom.xml:stä source maven-compiler-plugin:in source- ja target-versioiksi 1.8.
+
+## 1. Laskin ja komento-oliot
+
+Repositorion <https://github.com/mluukkai/ohtu2015> hakemistosta __viikko6/Laskin__ löytyy hieman modifioitu versio Ohjelmoinnin jatkokurssin viikon 5 [tehtävästä](https://www.cs.helsinki.fi/group/java/s2013-ohpe/ohja/viikko11/#147laskin).
+
+Sovellusta on laajennettu lisäämällä siihen painike _undo_-toiminnallisuutta varten, undoa ei kuitenkaan ole vielä toteutettu.
+
+Sovelluksen varsinainen toimintalogiikka on luokassa <code>Tapahtumankuuntelija</code>. Koodissa on tällä hetkellä hieman ikävä if-hässäkkä:
+
+``` java
+    @Override
+    public void actionPerformed(ActionEvent ae) {
+        int arvo = 0;
+ 
+        try {
+            arvo = Integer.parseInt(syotekentta.getText());
+        } catch (Exception e) {
+        }
+ 
+        if (ae.getSource() == plus) {
+            sovellus.plus(arvo);
+        } else if (ae.getSource() == miinus) {
+            sovellus.miinus(arvo);
+        } else if (ae.getSource() == nollaa) {
+            sovellus.nollaa();
+        } else {
+            System.out.println("undo pressed");
+        }
+        
+        int laskunTulos = sovellus.tulos();
+         
+        syotekentta.setText("");
+        tuloskentta.setText("" + laskunTulos);
+        if ( laskunTulos==0) {
+            nollaa.setEnabled(false);
+        } else {
+            nollaa.setEnabled(true);
+        }
+        undo.setEnabled(true);
+    }
+```
+
+Refaktoroi koodi iffittömäksi luennolla 8 esiteltyä suunnittelumallia [komento-olio](https://github.com/mluukkai/ohtu2015/blob/master/web/luento8.md#laskin-ja-komento-olio) käyttäen.
+
+Tässä tehtävässä ei tarvitse vielä toteuttaa undo-komennon toiminnallisuutta!
+
+Luokka <code>Tapahtumankuuntelija</code> voi näyttää refaktoroituna esim. seuraavalta:
+
+``` java
+public class Tapahtumankuuntelija implements ActionListener {
+    private JButton nollaa;
+    private JButton undo;
+    private Sovelluslogiikka sovellus;
+    private Map<JButton, Komento> komennot;
+    private Komento edellinen;
+ 
+    public Tapahtumankuuntelija(JButton plus, JButton miinus, JButton nollaa, JButton undo, JTextField tuloskentta, JTextField syotekentta) {
+        this.nollaa = nollaa;
+        this.undo = undo;
+        this.sovellus = new Sovelluslogiikka();
+        komennot = new HashMap<>();
+        komennot.put(plus, new Summa(sovellus, tuloskentta, syotekentta));
+        komennot.put(miinus, new Erotus(sovellus, tuloskentta, syotekentta));
+        komennot.put(nollaa, new Nollaa(sovellus, tuloskentta, syotekentta));
+    }
+    
+    @Override
+    public void actionPerformed(ActionEvent ae) {
+ 
+        Komento komento = komennot.get(ae.getSource());
+        if  (komento!=null) {
+            komento.suorita();
+            edellinen = komento;
+        } else {
+            // toiminto oli undo
+            edellinen.peru();
+            edellinen = null;
+        }
+        
+        nollaa.setEnabled(sovellus.tulos()!=0);
+        undo.setEnabled(edellinen!=null);
+    }
+ 
+}
+```
+
+Komennoilla on nyt siis kaksi julkista metodia <code>void suorita()</code> ja <code>void peru()</code>.
+
+
+
+## 2. Undo
+
+Toteuta nyt laskimeen myös undo-toiminnallisuus. Periaatteena on siis tallettaa jokaiseen komentoon sen verran dataa, että kutsuttaessa metodia <code>peru</code> komento osaa palauttaa tilanteen joka oli voimassa (eli käytännössä laskimen arvon) ennen komennon suoritusta.
+
+Riittää että ohjelma muistaa edelliseksi suoritetun komennon, eli undo-toimintoa ei tarvitse osata suorittaa kahta tai useampaa kertaa peräkkäin. Tosin komento-olio-suunnittelumallin avulla olisi melko helppo toteuttaa myös useamman undo- tai redo-toiminnallisuuden hallitseva sovellus.
+
+## 3. Kyselykieli NHLStatistics-ohjelmaan
+
+Repositorion <https://github.com/mluukkai/ohtu2016> hakemistosta __viikko6/QueryLanguage__ löytyy jälleen yksi versio tutusta NHL-tilastoja lukevasta ohjelmasta.
+
+Tällä kertaa olemme kiinnostuneita tekemään hieman monimutkaisempia "kyselyjä" pelaajatietoihin, esim. __listaa kaikki joukkueen PHI pelaajat joilla on vähintään 5 maalia ja vähintään 10 syöttöä__.
+
+Koodin onkin luotu hieman valmista kalustoa josta pääset liikkeelle. Edelläolevan kyselyn voi suorittaa seuraavasti:
+
+
+``` java
+public static void main(String[] args) {
+    Statistics stats = new Statistics(new PlayerReaderImpl("http://nhlstatistics.herokuapp.com/players.txt"));
+ 
+    Matcher m = new And( new HasAtLeast(5, "goals"),
+                         new HasAtLeast(10, "assists"),
+                         new PlaysIn("PHI")
+    );
+ 
+    for (Player player : stats.matches(m)) {
+        System.out.println( player );
+    }
+}
+```
+
+Luokalle __Statistics__ on tehty metodi __matches__, joka palauttaa listan pelaajista joille parametrina annettu __Matcher__-rajapinnan toteuttava olio palauttaa __true__
+
+Tutustu ohjelman rakenteeseen
+
+* huomioi miten __HasAtLeast__ käyttää Javan ns. reflektio-ominaisuutta kutsuessaan merkkijonoparametria vastaavaa metodia
+* toinen huomioinarvoinen piirre on __And__-luokan konstruktorissa käytetty vaihtuvamittainen parametrilista, eli "vararg", ks. lisää esim: [http://www.javadb.com/using-varargs-in-java](http://www.javadb.com/using-varargs-in-java)
+
+Tee rajapinnan __Matcher__ toteuttavat luokat, joiden avulla voit tehdä operaatiot
+
+* HasFewerThan (HasAtLeast-komennon negaatio eli, esim. on vähemmän kuin 25 maalia)
+* or
+* not
+
+Tee erilaisia kyselyjä, ja varmista että uudetkin operaatiot toimivat
+
+Kyselyt perustuvat rakenteeltaan __decorator__-suunnittelumalliin, vastaavasti kuten luennon 9 dekoroitu pino. __And__- ja __OR__-muotoiset kyseltyt on muodostetty composite-suunnittelumallin hengessä, ne ovat __Matcher__-rajapinnan toteuttavia olioita, jotka sisältävät itse monta __Matcher__-olioa. Niiden käyttäjä ei kuitenkaan tiedä sisäisestä rakenteesta mitään.
+
+## 4. Parannettu kyselykieli
+
+Matcher-olioiden avulla tehtyä kyselykieltä vaivaa se, että kyselyjen rakentaminen on hieman ikävää, sillä jokaista kyselyn osaa kohti on luotava new-komennolla uusi olio. Tee luennon 9 pinorakentajan hengessä kyselyrakentaja, jonka avulla voit luoda Matcher-olioita.
+
+Rakentaja voi toimia esim. seuraavaan tapaan.
+
+Ensin kysely missä tulostetaan pelaajat joiden joukkue on NYR, joilla on vähintään 10 mutta vähemmän kuin 25 maalia:
+
+``` java
+public static void main(String[] args) {
+    Statistics stats = new Statistics(new PlayerReaderImpl("http://nhlstatistics.herokuapp.com/players.txt"));
+ 
+    QueryBuilder query = new QueryBuilder();
+ 
+    Matcher m = query.playsIn("NYR")
+                     .hasAtLeast(10, "goals")
+                     .hasFewerThan(25, "assists").build();
+ 
+    for (Player player : stats.matches(m)) {
+        System.out.println( player );
+    }
+```
+
+Peräkkäin ketjutetut ehdot siis toimivat "and"-periaatteella.
+
+Or-ehdon sisältävä komento voi olla muodostettu esim. seuraavasti:
+
+``` java
+
+Matcher m1 = query.playsIn("PHI")
+                  .hasAtLeast(10, "goals")
+                  .hasFewerThan(15, "assists").build();
+ 
+Matcher m2 = query.playsIn("EDM")
+                  .hasAtLeast(50, "points").build();
+ 
+Matcher m = query.oneOf(m1, m2).build();
+
+```
+
+Tai kaikki sama ilman apumuuttujia:
+
+``` java
+
+Matcher m = query.oneOf(
+                        query.playsIn("PHI")
+                             .hasAtLeast(10, "goals")
+                             .hasFewerThan(15, "assists").build(),
+ 
+                        query.playsIn("EDM")
+                             .hasAtLeast(50, "points").build()
+                       ).build();
+```
+
+Rakentajasi ei ole pakko toimia samalla tavalla.
+
+## 5. pullrequest ja refaktor
+
+## 6. Git: rebase
+
+Lue [http://git-scm.com/book/en/Git-Branching-Rebasing](http://git-scm.com/book/en/Git-Branching-Rebasing)
+
+Aikaansaa seuraavankaltainen tilanne
+
+<pre>
+------- master
+\
+ \--- haara
+</pre>
+
+"rebeissaa" haara masteriin, eli aikaansaa seuraava tilanne:
+
+<pre>
+------- master
+       \
+        \--- haara
+</pre>
+
+Varmista komennolla <code>gitk --all</code> että tilanne on haluttu.
+
+"mergeä" master vielä haaraan:
+
+<pre>
+-------
+       \     master
+        \--- haara
+</pre>
+
+Lopputuloksena pitäisi siis olla lineaarinen historia ja master sekä haara samassa. Varmista jälleen komennolla <code>gitk --all</code> että kaikki on kunnossa.
+
+Poista branch haara. Etsi googlaamalla komento jolla saat tuhottua branchin.
+
+## 7. git: stash
+
+Lue [http://git-scm.com/book/en/Git-Tools-Stashing](http://git-scm.com/book/en/Git-Tools-Stashing) kohtaan Un-applying a Stash asti.
+
+Oletetaan että olet repositoriossa, jossa on ainakin kaksi branchia: master ja joku toinen (kutsutaan sitä tässä nimellä __toinen__).
+
+* ollessasi master-branchissa tee muutoksia, joita lisäät staging-alueelle ja joitain muutoksia joita et vielä "äddää"
+* pomosi käskee sinua välittömästi tekemään pari muutosta branchiin __toinen__. Et kuitenkaan halua vielä comittoida masterissa olevia muutoksia
+* jos siirryt branchiin __toinen__ tekemättä comittia, tulee hirveä sotku, sillä muutokset pysyvät muutoksina toisessakin branchissa
+* stashays pelastaa tästä tilanteesta, eli stashaa masterissa olevat muutoset
+  * kokeile ennen ja jälkeen stash-komennon komentoa <code>git status</code>
+* siirry branchiin toinen, tee sinne joku muutos jonka committaat
+* palaa jälleen masteriin
+* palauta stashatyt muutokset komennolla <code>git stash apply</code>
+  * varmista että muutokset palasivat
+  * kuten huomaat, staging-alueelle jo lisätty muutos ei palaa staging-alueelle, vaan joudut lisäämään sen uudelleen
+  * jos edellisessä komento olisi annettu muodossa <code>git stash apply --index</code>, olisi tilanne palautunut täysin ennalleen
+
+## tehtävien kirjaaminen palautetuksi
+
+tehtävien kirjaus:
+
+* Kirjaa tekemäsi tehtävät [tänne](http://ohtustats2016.herokuapp.com) 
+  * huom: tehtävien palautuksen deadline on su 1.5. klo 23.59
+
+palaute tehtävistä:
+
+* Lisää viikon 1 tehtävässä 11 forkaamasi repositorion omalla nimelläsi olevaan hakemistoon tiedosto nimeltä viikko6
+* tee viime viikon tehtävän tapaan pull-request
+  * anna tehtävistä palautetta avautuvaan lomakkeeseen
+  * huom: jos teeh tehtävät alkuviikosta, voi olla, että edellistä pull-requestiasi ei ole vielä ehditty hyväksyä ja et pääse vielä tekemään uutta requestia
