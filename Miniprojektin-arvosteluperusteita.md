@@ -28,7 +28,8 @@ Linkit projektin backlogeihin ja muihin dokumentteihin, ja travisiin tulee laitt
 
 ## Sprintin 2 arvosteluperusteet:
 
-### 2p
+### Täysiin pisteisiin (2p) vaaditaan:
+
 * kattava testaus yksikkö- ja storytasolla
 * product backlog asiallisessa kunnossa
   * sisältää user storyt priorisoituna
