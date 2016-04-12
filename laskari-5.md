@@ -26,7 +26,7 @@ Tutustumme nyt [Mockito-nimiseen](https://github.com/mockito/mockito) mock-kirja
 * [Easy Mock](http://www.easymock.org/)
 * [jmock](http://www.jmock.org/)
 
-Hae repositorion <https://github.com/mluukkai/ohtu2016> hakemistossa __viikko4/MockitoDemo__ oleva projekti. Kyseessä on yksinkertaistettu versio Verkkokauppaesimerkistä.
+Hae repositorion <https://github.com/mluukkai/ohtu2016> hakemistossa __viikko5/MockitoDemo__ oleva projekti. Kyseessä on yksinkertaistettu versio Verkkokauppaesimerkistä.
 
 Kaupan toimintaperiaate on yksinkertainen:
 
@@ -114,7 +114,7 @@ Mockiton dokumentaatio: <http://site.mockito.org/mockito/docs/current/org/mockit
 
 ## 2. Yksikkötestaus ja riippuvuudet: Mockito, osa 2
 
-Hae repositorion <https://github.com/mluukkai/ohtu2016> hakemistossa __viikko4/LyyrakorttiMockito__ oleva projekti. Kyseessä on yksinkertaistettu versio ohjelmoinnin perusteista tutusta tehtävästä Kassapääte ja tyhmä lyyrakortti.
+Hae repositorion <https://github.com/mluukkai/ohtu2016> hakemistossa __viikko5/LyyrakorttiMockito__ oleva projekti. Kyseessä on yksinkertaistettu versio ohjelmoinnin perusteista tutusta tehtävästä Kassapääte ja tyhmä lyyrakortti.
 
 Tässä tehtävässä on tarkoitus testata ja täydentää luokkaa <code>Kassapaate</code>. Lyyrakortin koodiin ei tehtävässä saa koskea ollenkaan! Testeissä ei myöskään ole tarkoitus luoda konkreettisia instansseja lyyrakortista, testien tarvitsemat kortit tulee luoda mockitolla.
 
@@ -250,8 +250,7 @@ Mock-oliot saattoivat tuntua hieman monimutkaisilta edellisisssä tehtävissä. 
 
 ## 4. IntJoukon testaus ja siistiminen
 
-
-* repositorion <https://github.com/mluukkai/ohtu2016> hakemistosta __laskari6/IntJoukkoSovellus__ aloittelevan ohjelmoijan ratkaisu syksyn 2011 Ohjelmoinnin Jatkokurssin viikon 2 tehtävään 3 (ks. [http://www.cs.helsinki.fi/u/wikla/ohjelmointi/jatko/s2011/harjoitukset/2/](http://www.cs.helsinki.fi/u/wikla/ohjelmointi/jatko/s2011/harjoitukset/2/))
+* repositorion <https://github.com/mluukkai/ohtu2016> hakemistosta __viikko5/IntJoukkoSovellus__ aloittelevan ohjelmoijan ratkaisu syksyn 2011 Ohjelmoinnin Jatkokurssin viikon 2 tehtävään 3 (ks. [http://www.cs.helsinki.fi/u/wikla/ohjelmointi/jatko/s2011/harjoitukset/2/](http://www.cs.helsinki.fi/u/wikla/ohjelmointi/jatko/s2011/harjoitukset/2/))
   * ratkaisussa joukko-operaatiot on toteutettu suoraan luokkaan IntJoukko staattisina metodeina
 * koodi jättää hieman toivomisen varaa ylläpidettävyyden suhteen
 * refaktoroi luokan IntJoukko koodi mahdollisimman siistiksi
@@ -265,7 +264,7 @@ Mock-oliot saattoivat tuntua hieman monimutkaisilta edellisisssä tehtävissä. 
 
 ## 5. Tenniksen pisteenlaskun refaktorointi
 
-Repositorion <https://github.com/mluukkai/ohtu2016> hakemistosta __viikko6/Tennis__ löytyy ohjelma joka on tarkoitettu tenniksen [pisteenlaskentaan](https://github.com/emilybache/Tennis-Refactoring-Kata#tennis-kata).
+Repositorion <https://github.com/mluukkai/ohtu2016> hakemistosta __viikko5/Tennis__ löytyy ohjelma joka on tarkoitettu tenniksen [pisteenlaskentaan](https://github.com/emilybache/Tennis-Refactoring-Kata#tennis-kata).
 
 Pisteenlaskennan rajapinta on yksinkertainen. Metodi <code>void getScore()</code> kertoo voimassa olevan tilanteeen tennispisteenlaskennan määrittelemän tavan mukaan. Sitä mukaa kun jompi kumpi pelaajista voittaa palloja, kutsutaan metodia  <code>void wonPoint(String player)</code> jossa parametrina on pallon voittanut pelaaja.
 
@@ -376,7 +375,7 @@ tehtävien kirjaus:
 
 palaute tehtävistä:
 
-* Lisää viikon 1 tehtävässä 11 forkaamasi repositorion omalla nimelläsi olevaan hakemistoon tiedosto nimeltä viikko4
+* Lisää viikon 1 tehtävässä 11 forkaamasi repositorion omalla nimelläsi olevaan hakemistoon tiedosto nimeltä viikko5
 * tee viime viikon tehtävän tapaan pull-request
   * anna tehtävistä palautetta avautuvaan lomakkeeseen
   * huom: jos teet tehtävät alkuviikosta, voi olla, että edellistä pull-requestiasi ei ole vielä ehditty hyväksyä ja et pääse vielä tekemään uutta requestia
