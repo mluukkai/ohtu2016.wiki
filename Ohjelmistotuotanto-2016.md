@@ -120,7 +120,7 @@ Kurssilla sis채lt채채 luentoja 4 tuntia viikossa, viikottaiset harjoitusteht채v�
   * testaus, osa 2
     * TDD
     * User Storyjen automatisoitu hyv채ksym채testaus
-    * Continuous integration
+    * Continuous integration, continuous delivery, continuous deployment
     * tutkiva testaaminen
 * [kalvot](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento6.pdf?raw=true)
 * taustamateriaalia
