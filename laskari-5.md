@@ -340,6 +340,8 @@ Lisää samantapaisia refaktorointitehtäviä osoitteessa [https://github.com/em
 * xxx on palannut!
 * HUOM: koko id:tä ei komennossa tarvitse antaa, riittää antaa alusta niin monta merkkiä, että niiden perusteella id voidaan päätellä yksikäsitteisesti repositoriosi historiassa
 
+* Täsmälleen samalla tavalla onnistuu olemassaolevan tiedoston vanhan version palauttaminen.
+
 ## 7. git: commitin muutosten kumoaminen, branchin "siirtäminen"
 
 * huomaamme, että juuri tehty commit oli virhe, kumotaan se sanomalla <code>git revert HEAD --no-edit</code>
