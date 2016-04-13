@@ -11,7 +11,7 @@ Linkit projektin backlogeihin ja muihin dokumentteihin, ja travisiin tulee laitt
 * sprintin 1 backlog
   * sprintiin valitut user storyt jaettu teknisen tason taskeiksi
   * päivittäinen jäjellä oleva työmäärä arvioitu taskeittain
-  * burndown-käydä olemassa
+  * burndown-käyrä olemassa
 * sprintiin 1 valittujen storyjen hyväksymisehdot kirjattu
 * testaus
   * kaikki toteutettu koodi melko kattavasti testattua
