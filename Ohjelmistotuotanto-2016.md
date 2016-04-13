@@ -14,7 +14,7 @@ Kurssilla sis채lt채채 luentoja 4 tuntia viikossa, viikottaiset harjoitusteht채v�
 ## Linkkej채
 * luentokalvot [1](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento1.pdf?raw=true) [2](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento2.pdf?raw=true) [3](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento3.pdf?raw=true) [4](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento4.pdf?raw=true) [5](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento5.pdf?raw=true) [6](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento6.pdf?raw=true) [7](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento7.pdf?raw=true) [8](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento8.pdf?raw=true) [9](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento9.pdf?raw=true) [10](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento10.pdf?raw=true)
 * laskarit: [1](https://github.com/mluukkai/ohtu2016/wiki/laskari-1) [2](https://github.com/mluukkai/ohtu2016/wiki/laskari-2) [3](https://github.com/mluukkai/ohtu2016/wiki/laskari-3) [4](https://github.com/mluukkai/ohtu2016/wiki/laskari-4)
-* luentoihin liittyv채 koodi [8](https://github.com/mluukkai/ohtu2016/blob/master/web/luento8.md)
+* luentoihin liittyv채 koodi [8](https://github.com/mluukkai/ohtu2016/blob/master/web/luento8.md) [9](https://github.com/mluukkai/ohtu2016/blob/master/web/luento9.md)
 * teht채vien palautus [http://ohtustats2016.herokuapp.com/](http://ohtustats2016.herokuapp.com/)
 
 
