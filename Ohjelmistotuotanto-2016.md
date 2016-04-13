@@ -224,7 +224,7 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 * taustamateriaalia
   * [http://www.infoq.com/articles/technical-debt-levison](http://www.infoq.com/articles/technical-debt-levison)
   * [http://blogs.construx.com/blogs/stevemcc/archive/2007/11/01/technical-debt-2.aspx](http://blogs.construx.com/blogs/stevemcc/archive/2007/11/01/technical-debt-2.aspx)
-  * [http://msdn.microsoft.com/en-us/magazine/ee819135.aspx](http://msdn.microsoft.com/en-us/magazine/ee819135.aspx)
+  * <http://martinfowler.com/bliki/TechnicalDebtQuadrant.html>
   * [http://sourcemaking.com/refactoring/bad-smells-in-code](http://sourcemaking.com/refactoring/bad-smells-in-code)
   * [http://c2.com/xp/CodeSmell.html](http://c2.com/xp/CodeSmell.html)
   * [http://wiki.java.net/bin/view/People/SmellsToRefactorings](http://wiki.java.net/bin/view/People/SmellsToRefactorings)
