@@ -317,6 +317,8 @@ Lisää samantapaisia refaktorointitehtäviä osoitteessa [https://github.com/em
 
 ## 6. git: vahingossa tuhotun tiedoston palautus
 
+_tehtävien 6, 7 ja 8 ei tarvitse näkyä palautuksessa, riittää kun teet tehtävät_
+
 * viikon 4 [tehtävässä 6](Laskari-4#6-git-t%C3%A4git) palasimme jo menneisyyteen checkouttaamalla tagillä merkittyyn kohtaan
 * katsotaan nyt miten voimme palauttaa jonkun menneisyydessä olevan tilanteen uudelleen voimaan
 * tee tiedosto xxx, lisää ja committaa se
@@ -342,6 +344,8 @@ Lisää samantapaisia refaktorointitehtäviä osoitteessa [https://github.com/em
 
 ## 7. git: commitin muutosten kumoaminen, branchin "siirtäminen"
 
+_tehtävien 6, 7 ja 8 ei tarvitse näkyä palautuksessa, riittää kun teet tehtävät_
+
 * huomaamme, että juuri tehty commit oli virhe, kumotaan se sanomalla <code>git revert HEAD --no-edit</code>
   * HEAD siis viittaa siihen committiin minkä kohdalla nyt ollaan
 * syntyy uusi commit, jossa edellisessä tehdyt muutokset on kumottu
@@ -350,6 +354,8 @@ Lisää samantapaisia refaktorointitehtäviä osoitteessa [https://github.com/em
 * vastaavalla tavalla voidaan revertata mikä tahansa commit eli: <code>git revert kumottavancommitinid</code>
 
 ## 8. git: branchin "siirtäminen"
+
+_tehtävien 6, 7 ja 8 ei tarvitse näkyä palautuksessa, riittää kun teet tehtävät_
 
 * tee repoosi branchi nimeltä haara ja tee masteriin ja haaraan committeja siten että saat aikaan seuraavankaltaisen tilanteen:
 
