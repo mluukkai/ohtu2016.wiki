@@ -24,7 +24,7 @@ Linkit projektin backlogeihin ja muihin dokumentteihin, ja travisiin tulee laitt
   * suurin osa sprintin tavoitteeseen sovituista storyistä toteutettu Definition of donen mukaisella tasolla
 * työtä tehty tasaisesti
   * kaikki ei saa olla yhtenä päivänä tehty
-* toimiva, demossa näytettävä versio on _tagatty_ (tagilla sprintti1) ja siitä on luotu GitHubiin [release](https://help.github.com/articles/creating-releases/). Jos kyseessä on konsolisovellus, releaseen liitetään projektin ajettava jar-tiedosto
+* toimiva, demossa näytettävä versio on _tagatty_ (tagilla sprintti1) ja siitä on luotu GitHubiin [release](https://help.github.com/articles/creating-releases/). Jos kyseessä ei ole websovellus, releaseen liitetään projektin ajettava jar-tiedosto
 
 ## Sprintin 2 arvosteluperusteet:
 
