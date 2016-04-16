@@ -250,9 +250,9 @@ Kontribuutiotasi kaivataan! GitHub on täynnä Open Source -projekteja, jotka ka
 
 Tehtävänäsi on harjoitella contribuuttamista ja vieraan koodin refaktorointia. 
 * Valitse yksi ryhmä [miniprojektien](http://ohtustats2016.herokuapp.com/miniprojects) joukosta.
-* Forkkaa sellaisen ryhmän repositorio, jolla ei ole jo neljää pullrequestia. Jos ryhmällä on jo neljä pullrequestia, valitse jokin toinen ryhmä.
+* Forkkaa sellaisen ryhmän repositorio, jolla ei ole jo neljää pull requestia. Jos ryhmällä on jo neljä pullrequestia, valitse jokin toinen ryhmä.
 * Tee uusi branch nimellä "tyhja_pull".
-* Tee luomaasi branchiin "tyhjä" pullrequest. Eli lisää vaikka yksi tyhjä rivi README.md:hen, jotta GitHub antaa sinun tehdä pullrequestin. Pushaa uusi branch GitHubiin. Tyhjän pullrequestin tarkoituksena on varata sinulle paikka kyseisen repositorion contribuuttajien joukosta. Haluamme, että kaikki ryhmät saavat tasaisesti pullrequesteja ja siksi olemme rajanneet maksimimäärän neljään. Jos kaikki ryhmät ovat saaneet jo neljä pullrequestia niin valitse joukosta mieleisesi.
+* Tee luomaasi branchiin "tyhjä" pull request: Eli lisää vaikka yksi tyhjä rivi README.md:hen, pushaa uusi branch GitHubiin ja tee branchista pull request. Tyhjän pullrequestin tarkoituksena on varata sinulle paikka kyseisen repositorion contribuuttajien joukosta. Haluamme, että kaikki ryhmät saavat tasaisesti pullrequesteja ja siksi olemme rajanneet maksimimäärän neljään. Jos kaikki ryhmät ovat saaneet jo neljä pullrequestia niin valitse joukosta mieleisesi.
 * Etsi ryhmän lähdekoodista jotain refaktoroitavaa
 * Nimeä luomasi branch uudelleen niin, että se kuvaa tekemääsi muutosta. Tee harkitsemasi korjaukset ja committaa. Pushaa käyttäen komentoa: git push -f --mirror, joka uudelleennimeää myös remote branchin.
 * Käy katsomassa tekemääsi tyhjää pullrequestia. Tapahtuiko mitään?
