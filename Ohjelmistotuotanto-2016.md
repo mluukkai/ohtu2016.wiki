@@ -258,7 +258,7 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 
 ### miniprojekti, loppudemot
 
-* miniprojektin kolmannen sprintin demot myöhemmin ilmoitettavana ajankohtana
+* miniprojektin neljännen sprintin demot myöhemmin ilmoitettavana ajankohtana
 
 ## kurssikoe
 
