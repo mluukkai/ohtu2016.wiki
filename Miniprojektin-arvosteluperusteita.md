@@ -42,5 +42,5 @@ Linkit projektin backlogeihin ja muihin dokumentteihin, ja travisiin tulee laitt
 * työtä on tehty tasaisesti
 * saadaan tehtyä bibtex, joka toimii latexin kanssa yhteen projektisivun esimerkillä,
 formaatit article, book, inproceedings tuettuina
-* toimiva, demossa näytettävä versio on _tagatty_ (tagilla sprintti1) ja siitä on luotu GitHubiin [release](https://help.github.com/articles/creating-releases/). Jos kyseessä on konsolisovellus, releaseen liitetään projektin ajettava jar-tiedosto
+* toimiva, demossa näytettävä versio on _tagatty_ (tagilla sprintti2) ja siitä on luotu GitHubiin [release](https://help.github.com/articles/creating-releases/). Jos kyseessä on konsolisovellus, releaseen liitetään projektin ajettava jar-tiedosto
 
