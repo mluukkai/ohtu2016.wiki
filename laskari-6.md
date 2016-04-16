@@ -249,13 +249,14 @@ Isoa projektia on vaikea ylläpitää yksin ja vielä vaikeampaa on löytää oi
 Kontribuutiotasi kaivataan! GitHub on täynnä Open Source -projekteja, jotka kaipaavat panostasi. Mikäs sen kivempaa, kuin käyttää muutama tunti suosikki npm-repositioriosi lähdekoodin parissa ja korvata sieltä huomaamasi tehoton algoritmi mielestäsi paremmalla ratkaisulla. Useilla repositorioilla on valmiit ohjeet contribuuttamiseen Contributing.md:ssä repositorion juuressa. Tässä esimerkiksi bluebird.js:än [CONTRIBUTING.md](https://github.com/petkaantonov/bluebird/blob/master/CONTRIBUTING.md).
 
 Tehtävänäsi on harjoitella contribuuttamista ja vieraan koodin refaktorointia. 
-* Valitse yksi ryhmä [miniprojektien](LINKKI RYHMIEN REPOIHIN) joukosta.
+* Valitse yksi ryhmä [miniprojektien](http://ohtustats2016.herokuapp.com/miniprojects) joukosta.
 * Forkkaa sellaisen ryhmän repositorio, jolla ei ole jo neljää pullrequestia. Jos ryhmällä on jo neljä pullrequestia, valitse jokin toinen ryhmä.
-* Tee ryhmän repositorioon TYHJÄ pullrequest. Tyhjän pullrequestin tarkoituksena on varata sinulle paikka kyseisen repositorion contribuuttajien joukosta. Haluamme, että kaikki ryhmät saavat tasaisesti pullrequesteja ja siksi olemme rajanneet maksimimäärän neljään. Jos kaikki ryhmät ovat saaneet jo neljä pullrequestia niin valitse joukosta mieleisesi.
+* Tee uusi branch nimellä "tyhja_pull".
+* Tee luomaasi branchiin "tyhjä" pullrequest. Eli lisää vaikka yksi tyhjä rivi README.md:hen, jotta GitHub antaa sinun tehdä pullrequestin. Pushaa uusi branch GitHubiin. Tyhjän pullrequestin tarkoituksena on varata sinulle paikka kyseisen repositorion contribuuttajien joukosta. Haluamme, että kaikki ryhmät saavat tasaisesti pullrequesteja ja siksi olemme rajanneet maksimimäärän neljään. Jos kaikki ryhmät ovat saaneet jo neljä pullrequestia niin valitse joukosta mieleisesi.
 * Etsi ryhmän lähdekoodista jotain refaktoroitavaa
-* Tee uusi branch, jonka nimi kuvaa tekemääsi muutosta. Tee harkitsemasi korjaukset ja committaa.
-* Käy katsomassa tekemääsi tyhjää pullrequestia. Mitä tapahtui?
-* [Rebase](https://git-scm.com/book/en/v2/Git-Branching-Rebasing) luomasi branch paikalliseen master branchin päälle. Päivittyikö pullrequest?
+* Nimeä luomasi branch uudelleen niin, että se kuvaa tekemääsi muutosta. Tee harkitsemasi korjaukset ja committaa. Pushaa käyttäen komentoa: git push -f --mirror, joka uudelleennimeää myös remote branchin.
+* Käy katsomassa tekemääsi tyhjää pullrequestia. Tapahtuiko mitään?
+* [Rebase](https://git-scm.com/book/en/v2/Git-Branching-Rebasing) luomasi branch paikalliseen master branchin päälle. Pushaa. Päivittyikö pullrequest?
 * Otsikoi tekemäsi pullrequest niin, että se kuvaa tekemiäsi muutoksia. Tarkenna otsikon alle mitä teit ja miksi.
 * Jos ryhmä pyytää sinua tekemään muutoksia pullrequestiisi, tee tarvittavat muutokset ja committaa. Päivittyikö pullrequest?
 * Kun ryhmä on hyväksynyt muutoksesi, voit poistaa luomasi branchin.
