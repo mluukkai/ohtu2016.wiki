@@ -261,8 +261,6 @@ Tehtävänäsi on harjoitella contribuuttamista ja vieraan koodin refaktorointia
 * Jos ryhmä pyytää sinua tekemään muutoksia pullrequestiisi, tee tarvittavat muutokset ja committaa. Päivittyikö pullrequest?
 * Kun ryhmä on hyväksynyt muutoksesi, voit poistaa luomasi branchin.
 
-KESKEN Linkki puuttuu ja mä testaan nää ohjeet vielä.
-
 ## 7. git: stash
 
 Lue [http://git-scm.com/book/en/Git-Tools-Stashing](http://git-scm.com/book/en/Git-Tools-Stashing) kohtaan Un-applying a Stash asti.
