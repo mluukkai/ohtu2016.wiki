@@ -208,26 +208,7 @@ Matcher m = query.oneOf(
 
 Rakentajasi ei ole pakko toimia samalla tavalla.
 
-## 5. pullrequest ja refaktor
-
-Isoa projektia on vaikea ylläpitää yksin ja vielä vaikeampaa on löytää oikeat ratkaisut jokaiseen ongelmaan, kun osa-alueitakin rupeaa jo kertymään useita. On vaikeaa olla joka paikan höylä ja jotkin osa-alueet eivät välttämättä edes miellytä ja niihin on siksi vaikea paneutua. Saatat löytää itsesi ajattelemasta vaikkapa: "Lukisipa joku tietorakenteiden asiantuntija tämän osuuden läpi ja tsekkaisi, että HashSetti on nyt varmasti se tehokkain ratkaisu...". Ehkäpä et edes ajatellut asiaa, mutta joku silti osoittaa, että puurakenne olisi tässä tehokkaampi ratkaisu. Mokoma tekee vielä korjauksetkin puolestasi lähdekoodiin ja pistää pullrequestin. Onneksi julkaisit projektisi Open Sourcena!
-
-Kontribuutiotasi kaivataan! GitHub on täynnä Open Source -projekteja, jotka kaipaavat panostasi. Mikäs sen kivempaa, kuin käyttää muutama tunti suosikki npm-repositioriosi lähdekoodin parissa ja korvata sieltä huomaamasi tehoton algoritmi mielestäsi paremmalla ratkaisulla. Useilla repositorioilla on valmiit ohjeet contribuuttamiseen Contributing.md:ssä repositorion juuressa. Tässä esimerkiksi bluebird.js:än [CONTRIBUTING.md](https://github.com/petkaantonov/bluebird/blob/master/CONTRIBUTING.md).
-
-Tehtävänäsi on harjoitella contribuuttamista. 
-* Valitse yksi ryhmä [miniprojektien](LINKKIRYHMIEN GITHUB-repoihin) joukosta.
-* Forkkaa ryhmän repositorio, jos ryhmällä ei ole jo neljää pullrequestia. Jos ryhmällä on jo neljä pullrequestia, valitse jokin toinen ryhmä.
-* Tee ryhmän repositorioon TYHJÄ pullrequest. Tyhjän pullrequestin tarkoituksena on varata sinulle paikka kyseisen repositorion contribuuttajien joukosta. Haluamme, että kaikki ryhmät saavat tasaisesti pullrequesteja ja siksi olemme rajanneet maksimimäärän neljään. Jos kaikki ryhmät ovat saaneet jo neljä pullrequestia niin valitse joukosta mieleisesi.
-* Etsi ryhmän lähdekoodista jotain korjattavaa
-* Tee uusi branch, jonka nimi kuvaa tekemääsi muutosta. Tee harkitsemasi korjaukset ja committaa.
-* [Rebase](https://git-scm.com/book/en/v2/Git-Branching-Rebasing) luomasi branch paikalliseen master branchin päälle.
-* Käy katsomassa tekemääsi tyhjää pullrequestia. Mitä tapahtui?
-* Otsikoi tekemäsi pullrequest niin, että se kuvaa tekemiäsi muutoksia. Voit tarkentaa otsikon alle hieman, että mitä teit ja miksi.
-
-
-KESKEN
-
-## 6. Git: rebase
+## 5. Git: rebase
 
 Lue [http://git-scm.com/book/en/Git-Branching-Rebasing](http://git-scm.com/book/en/Git-Branching-Rebasing)
 
@@ -260,6 +241,26 @@ Varmista komennolla <code>gitk --all</code> että tilanne on haluttu.
 Lopputuloksena pitäisi siis olla lineaarinen historia ja master sekä haara samassa. Varmista jälleen komennolla <code>gitk --all</code> että kaikki on kunnossa.
 
 Poista branch haara. Etsi googlaamalla komento jolla saat tuhottua branchin.
+
+## 6. pullrequest ja refaktor
+
+Isoa projektia on vaikea ylläpitää yksin ja vielä vaikeampaa on löytää oikeat ratkaisut jokaiseen ongelmaan, kun osa-alueitakin rupeaa jo kertymään useita. On vaikeaa olla joka paikan höylä ja jotkin osa-alueet eivät välttämättä edes miellytä ja niihin on siksi vaikea paneutua. Saatat löytää itsesi ajattelemasta vaikkapa: "Lukisipa joku tietorakenteiden asiantuntija tämän osuuden läpi ja tsekkaisi, että HashSetti on nyt varmasti se tehokkain ratkaisu...". Ehkäpä et edes ajatellut asiaa, mutta joku silti osoittaa, että puurakenne olisi tässä tehokkaampi ratkaisu. Mokoma tekee vielä korjauksetkin puolestasi lähdekoodiin ja pistää pullrequestin. Onneksi julkaisit projektisi Open Sourcena!
+
+Kontribuutiotasi kaivataan! GitHub on täynnä Open Source -projekteja, jotka kaipaavat panostasi. Mikäs sen kivempaa, kuin käyttää muutama tunti suosikki npm-repositioriosi lähdekoodin parissa ja korvata sieltä huomaamasi tehoton algoritmi mielestäsi paremmalla ratkaisulla. Useilla repositorioilla on valmiit ohjeet contribuuttamiseen Contributing.md:ssä repositorion juuressa. Tässä esimerkiksi bluebird.js:än [CONTRIBUTING.md](https://github.com/petkaantonov/bluebird/blob/master/CONTRIBUTING.md).
+
+Tehtävänäsi on harjoitella contribuuttamista. 
+* Valitse yksi ryhmä [miniprojektien](LINKKI RYHMIEN REPOIHIN) joukosta.
+* Forkkaa sellaisen ryhmän repositorio, jolla ei ole jo neljää pullrequestia. Jos ryhmällä on jo neljä pullrequestia, valitse jokin toinen ryhmä.
+* Tee ryhmän repositorioon TYHJÄ pullrequest. Tyhjän pullrequestin tarkoituksena on varata sinulle paikka kyseisen repositorion contribuuttajien joukosta. Haluamme, että kaikki ryhmät saavat tasaisesti pullrequesteja ja siksi olemme rajanneet maksimimäärän neljään. Jos kaikki ryhmät ovat saaneet jo neljä pullrequestia niin valitse joukosta mieleisesi.
+* Etsi ryhmän lähdekoodista jotain korjattavaa
+* Tee uusi branch, jonka nimi kuvaa tekemääsi muutosta. Tee harkitsemasi korjaukset ja committaa.
+* Käy katsomassa tekemääsi tyhjää pullrequestia. Mitä tapahtui?
+* [Rebase](https://git-scm.com/book/en/v2/Git-Branching-Rebasing) luomasi branch paikalliseen master branchin päälle. Päivittyikö pullrequest?
+* Otsikoi tekemäsi pullrequest niin, että se kuvaa tekemiäsi muutoksia. Tarkenna otsikon alle mitä teit ja miksi.
+* Jos ryhmä pyytää sinua tekemään muutoksia pullrequestiisi, tee tarvittavat muutokset ja committaa. Päivittyikö pullrequest?
+* Kun ryhmä on hyväksynyt muutoksesi, voit poistaa luomasi branchin.
+
+KESKEN Linkki puuttuu ja mä testaan nää ohjeet vielä.
 
 ## 7. git: stash
 
