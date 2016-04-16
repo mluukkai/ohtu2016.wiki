@@ -256,7 +256,7 @@ Tehtävänäsi on harjoitella contribuuttamista ja vieraan koodin refaktorointia
 * Etsi ryhmän lähdekoodista jotain refaktoroitavaa
 * Refaktoroi ja committaa.
 * Käy katsomassa tekemääsi tyhjää pullrequestia. Mitä tapahtui?
-* [Rebase](https://git-scm.com/book/en/v2/Git-Branching-Rebasing) luomasi branch paikalliseen master branchin päälle. Pushaa. Päivittyikö pullrequest?
+* [Rebase](https://git-scm.com/book/en/v2/Git-Branching-Rebasing) luomasi branch paikalliseen master branchin päälle. Pushaa. Tapahtuiko pull requestissa muutoksia?
 * Otsikoi tekemäsi pullrequest niin, että se kuvaa tekemiäsi muutoksia. Tarkenna otsikon alle mitä teit ja miksi.
 * Jos ryhmä pyytää sinua tekemään muutoksia pullrequestiisi, tee tarvittavat muutokset ja committaa. Päivittyikö pullrequest?
 * Kun ryhmä on hyväksynyt muutoksesi, voit poistaa luomasi branchin.
