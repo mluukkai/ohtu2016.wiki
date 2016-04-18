@@ -240,7 +240,7 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 
 ## Viikko 6
 
-**viikolla ei luentoja**, mutta **ti 26.4. CK112 klo 12-14** kevään ohjelmistotuotantoprojektit kertovat työskentelyprosessistaan
+**viikolla ei luentoja**, mutta **ti 26.4. CK112 klo 12-14** kevään ohjelmistotuotantoprojektit kertovat työskentelyprosesseistaan
 
 ### Laskarit 6
 
