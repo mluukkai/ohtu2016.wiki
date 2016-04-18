@@ -398,6 +398,8 @@ Varmista, etä tagit siirtyvät Githubiin:
 
 ## 7. Spring WebMVC
 
+**HUOM:** tarvitset tässä tehtävässä mavenista version 3, ohjelma ei toimi versiolla 2. Kun asennat uuden version poista vanhan version koneellesi lataamat riippuvuudet poistamalla kotihakemistossasi oleva hakemisto _.m2_
+
 Tarkastellaan edelliseltä viikolta tutun toiminnallisuuden tarjoamaa esimerkkiprojektia joka löytyy repositorion <https://github.com/mluukkai/ohtu2016> hakemistossa __viikko4/LoginWeb2__
 
 **Hae projekti ja käynnistä se komennolla**
