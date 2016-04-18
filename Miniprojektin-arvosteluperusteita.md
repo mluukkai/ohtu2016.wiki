@@ -44,3 +44,10 @@ Linkit projektin backlogeihin ja muihin dokumentteihin, ja travisiin tulee laitt
 formaatit article, book, inproceedings tuettuina
 * toimiva, demossa näytettävä versio on _tagatty_ (tagilla sprintti2) ja siitä on luotu GitHubiin [release](https://help.github.com/articles/creating-releases/). Jos kyseessä on konsolisovellus, releaseen liitetään projektin ajettava jar-tiedosto
 
+
+## Sprintin 3 arvosteluperusteet:
+
+Samat vaatimukset kuin edellisessä sprintissä. Jaossa on 3 kurssipistettä. Pisteytys jakautuu seuraavasti:
+* prosessi (backlogit, työ etenee tasaisesti, release) 1p
+* testaus (yksikkö- ja storytasolla) ja jatkuva integraatio 1.5p  
+* asiakkaan toivoma toiminnallisuus 0.5p
