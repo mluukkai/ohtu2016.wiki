@@ -249,17 +249,18 @@ Isoa projektia on vaikea ylläpitää yksin ja vielä vaikeampaa on löytää oi
 Kontribuutiotasi kaivataan! GitHub on täynnä Open Source -projekteja, jotka kaipaavat panostasi. Mikäs sen kivempaa, kuin käyttää muutama tunti suosikki repositioriosi lähdekoodin parissa ja korvata sieltä huomaamasi tehoton algoritmi mielestäsi paremmalla ratkaisulla. Useilla repositorioilla on valmiit ohjeet contribuuttamiseen Contributing.md:ssä repositorion juuressa. Tässä esimerkiksi bluebird.js:än [CONTRIBUTING.md](https://github.com/petkaantonov/bluebird/blob/master/CONTRIBUTING.md).
 
 Tehtävänäsi on harjoitella contribuuttamista ja vieraan koodin refaktorointia. 
-* Valitse yksi ryhmä [miniprojektien](http://ohtustats2016.herokuapp.com/miniprojects) joukosta.
-* Forkkaa sellaisen ryhmän repositorio, jolla ei ole jo viittä pull requestia. Jos ryhmällä on jo viisi pullrequestia, valitse jokin toinen ryhmä. 
-* Tee uusi branch nimellä "muutoksia".
-* Tee luomaasi branchiin "tyhjä" pull request: Eli lisää vaikka yksi tyhjä rivi README.md:hen, pushaa uusi branch GitHubiin ja tee branchista pull request. Tyhjän pullrequestin tarkoituksena on varata sinulle paikka kyseisen repositorion contribuuttajien joukosta. Haluamme, että kaikki ryhmät saavat tasaisesti pullrequesteja ja siksi olemme rajanneet maksimimäärän viiteen. Jos kaikki ryhmät ovat saaneet jo viisi pullrequestia niin valitse joukosta mieleisesi.
+* Valitse yksi ryhmä [miniprojektien](http://ohtustats2016.herokuapp.com/miniprojects) joukosta
+  * **huom:** jos teet tehtävän ennen viikonloppua, valitse sellainen ryhmä jonka viikon asiakastapaaminen on jo mennyt.
+* Forkkaa sellaisen ryhmän repositorio, jolla ei ole jo viittä pull requestia. Jos ryhmällä on jo viisi pullrequestia, valitse jokin toinen ryhmä
+* Tee uusi branch nimellä "muutoksia"
+* Tee luomaasi branchiin "tyhjä" pull request: Eli lisää vaikka yksi tyhjä rivi README.md:hen, pushaa uusi branch GitHubiin ja tee branchista pull request. Tyhjän pullrequestin tarkoituksena on varata sinulle paikka kyseisen repositorion contribuuttajien joukosta. Haluamme, että kaikki ryhmät saavat tasaisesti pullrequesteja ja siksi olemme rajanneet maksimimäärän viiteen. Jos kaikki ryhmät ovat saaneet jo viisi pullrequestia niin valitse joukosta mieleisesi
 * Etsi ryhmän lähdekoodista jotain refaktoroitavaa
-* Refaktoroi ja committaa.
+* Refaktoroi ja committaa
 * Käy katsomassa tekemääsi tyhjää pullrequestia. Mitä tapahtui?
 * [Rebase](https://git-scm.com/book/en/v2/Git-Branching-Rebasing) luomasi branch paikalliseen master branchin päälle. Pushaa. Tapahtuiko pull requestissa muutoksia?
 * Otsikoi tekemäsi pullrequest niin, että se kuvaa tekemiäsi muutoksia. Tarkenna otsikon alle mitä teit ja miksi.
 * Jos ryhmä pyytää sinua tekemään muutoksia pullrequestiisi, tee tarvittavat muutokset ja committaa. Päivittyikö pullrequest?
-* Kun ryhmä on hyväksynyt muutoksesi, voit poistaa luomasi branchin.
+* Kun ryhmä on hyväksynyt muutoksesi, voit poistaa luomasi branchin
 
 ## 7. git: stash
 
