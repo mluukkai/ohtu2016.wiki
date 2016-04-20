@@ -6,6 +6,7 @@ Kurssilla sis채lt채채 luentoja 4 tuntia viikossa, viikottaiset harjoitusteht채v�
 
 ## Ajankohtaista
 
+* tiistain luennolla vierailleen Simo R책manin [kalvto](https://github.com/mluukkai/ohtu2016/tree/master/misc/reaktor.pdf)
 * [Miniprojekti](https://github.com/mluukkai/ohtu2016/wiki/miniprojekti) k채ynniss채
 * ohjausta teht채vien tekoon torstaisin klo 14-17 B221
 * kurssin irc-kanava [#ohtu2016](http://chat.mibbit.com/?server=ircnet.eversible.com&channel=%23ohtu2016)
