@@ -1,5 +1,3 @@
-# tehtävät 5-7 kesken
-
 <pre>
 Tehtävien palautuksen deadline su 1.5. klo 23.59
 
