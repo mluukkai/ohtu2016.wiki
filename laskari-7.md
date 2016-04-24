@@ -55,7 +55,7 @@ On taas aika perinteisen kurssipalautteen: [https://ilmo.cs.helsinki.fi/kurssit/
 
 tee referaatti toisesta tehtävän 4 artikkelista
 
-## 7. toinen artikkelireferaatti
+## 7. kolmas artikkelireferaatti
 
 tee referaatti kolmannestakin tehtävän 4 artikkelista
 
