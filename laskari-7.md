@@ -32,12 +32,12 @@ kertaa koealue ja tee koetta varten käsinkirjoitettu, A4:n kokoinen lunttilappu
 
 lue joku allaolevista artikkeleista ja tee siitä noin 0.25 sivun referaatti
 
-* Lauri Suomalaisen kandidaattityö [Ohjelmistotuotantomenetelmien kehittyminen 1950-luvulta nykypäivään](https://drive.google.com/file/d/0ByiOSYfxYXb2ZmJ3bk0xS290N1VydkVSUkpIemhRaW84TGRj/view?usp=sharing)
-* Tero Huomon kandidaattityö [Ohjelmistoarkkitehtuurin sisällyttäminen ketteriin ohjelmistotuotantomenetelmiin](http://www.cs.helsinki.fi/u/tahuomo/Kandidaatin_tutkielma_Tero_Huomo.pdf) 
-* Kasper Hirvikosken kandidaattityö [Metriikat käytänteiden tukena ohjelmiston laadun arvioimisessa](https://github.com/kasperhirvikoski/kandidaatintutkielma/blob/master/tutkielma/metriikat-kaytanteiden-tukena.pdf?raw=true)
+* Lauri Suomalaisen kandidaattityö [Ohjelmistotuotantomenetelmien kehittyminen 1950-luvulta nykypäivään](https://www.cs.helsinki.fi/u/mluukkai/ohtu/suomalainen-kandi.pdf)
+* Tero Huomon kandidaattityö [Ohjelmistoarkkitehtuurin sisällyttäminen ketteriin ohjelmistotuotantomenetelmiin](https://www.cs.helsinki.fi/u/mluukkai/ohtu/huomo-kandi.pdf) 
+* Kasper Hirvikosken kandidaattityö [Metriikat käytänteiden tukena ohjelmiston laadun arvioimisessa](https://www.cs.helsinki.fi/u/mluukkai/ohtu/hirvikoski-kandi.pdf)
 * Kenny Heinosen kandidaattityö [Ohjelmistoala ja ryhmätyöskentely](https://www.cs.helsinki.fi/u/mluukkai/ohtu/heinononen-kandi.pdf)
-* Eero Laineen kandidaattityö [Johtaminen perinteisissä ja ketterissä ohjelmistotuotantoprojekteissa](http://www.cs.helsinki.fi/u/mluukkai/ohtu/johtaminen.pdf)
-* Esa Kortelaisen kandidaattityö [Jatkuva eksperimentointi ohjelmistokehityksen tukena](xx)
+* Eero Laineen kandidaattityö [Johtaminen perinteisissä ja ketterissä ohjelmistotuotantoprojekteissa](https://www.cs.helsinki.fi/u/mluukkai/ohtu/laine-kandi.pdf)
+* Esa Kortelaisen kandidaattityö [Jatkuva eksperimentointi ohjelmistokehityksen tukena](https://www.cs.helsinki.fi/u/mluukkai/ohtu/kortelainen-kandi.pdf)
 * Kalle Ilveksen kandidaattityö [xxx](xx)
 * [http://martinfowler.com/articles/designDead.html](http://martinfowler.com/articles/designDead.html)
 
