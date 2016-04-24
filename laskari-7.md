@@ -35,7 +35,7 @@ lue joku allaolevista artikkeleista ja tee siitä noin 0.25 sivun referaatti
 * Lauri Suomalaisen kandidaattityö [Ohjelmistotuotantomenetelmien kehittyminen 1950-luvulta nykypäivään](https://drive.google.com/file/d/0ByiOSYfxYXb2ZmJ3bk0xS290N1VydkVSUkpIemhRaW84TGRj/view?usp=sharing)
 * Tero Huomon kandidaattityö [Ohjelmistoarkkitehtuurin sisällyttäminen ketteriin ohjelmistotuotantomenetelmiin](http://www.cs.helsinki.fi/u/tahuomo/Kandidaatin_tutkielma_Tero_Huomo.pdf) 
 * Kasper Hirvikosken kandidaattityö [Metriikat käytänteiden tukena ohjelmiston laadun arvioimisessa](https://github.com/kasperhirvikoski/kandidaatintutkielma/blob/master/tutkielma/metriikat-kaytanteiden-tukena.pdf?raw=true)
-* Kenny Heinosen kandidaattityö [Ohjelmistoala ja ryhmätyöskentely](http://www.cs.helsinki.fi/u/kennyhei/kandi.pdf)
+* Kenny Heinosen kandidaattityö [Ohjelmistoala ja ryhmätyöskentely](https://www.cs.helsinki.fi/u/mluukkai/ohtu/heinononen-kandi.pdf)
 * Eero Laineen kandidaattityö [Johtaminen perinteisissä ja ketterissä ohjelmistotuotantoprojekteissa](http://www.cs.helsinki.fi/u/mluukkai/ohtu/johtaminen.pdf)
 * Esa Kortelaisen kandidaattityö [Jatkuva eksperimentointi ohjelmistokehityksen tukena](xx)
 * Kalle Ilveksen kandidaattityö [xxx](xx)
