@@ -14,11 +14,11 @@ Ohjausta tehtävien tekoon ??
 
 ## 1. ja 2. (kahden rastin tehtävä) KPS yksin- ja kaksinpeli
 
-* repositorion <https://github.com/mluukkai/ohtu2015> hakemistosta __viikko7/KiviPaperiSakset__ löytyy tutun pelin tietokoneversio 
+* repositorion <https://github.com/mluukkai/ohtu2016> hakemistosta __viikko7/KiviPaperiSakset__ löytyy tutun pelin tietokoneversio 
 * ohjelmassa on kolme pelimoodia: ihminen vs. ihminen, ihminen vs. yksinkertainen tekoöly ja ihminen vs. monimutkainen tekoäly
 * koodi sisältää runsaat määrät copy pastea, muutenkaan oliosuunnittelun periaatteet eivät ole vielä alkuperäisellä ohjelmoijalla olleet hallussa
 * poista koodista kaikki toisteisuus ja tee siitä rakenteellisesti luennon 8 hengessä oikeaoppinen
-  * pelaa-metodi tulee toteuttaa template-metodina
+  * pelaa-metodi tulee toteuttaa *template*-metodina
   * sopivan peliolion (kaksinpeli, helppo yksinpeli, vaikea yksinpeli) luominen tulee toteuttaa staattisen tehdasmetodin avulla
   * pääohjelmalla ei saa olla riippuvuuksia konkreettisiin pelin toteuttaviin luokkiin
 
@@ -38,6 +38,7 @@ lue joku allaolevista artikkeleista ja tee siitä noin 0.25 sivun referaatti
 * Kenny Heinosen kandidaattityö [Ohjelmistoala ja ryhmätyöskentely](http://www.cs.helsinki.fi/u/kennyhei/kandi.pdf)
 * Eero Laineen kandidaattityö [Johtaminen perinteisissä ja ketterissä ohjelmistotuotantoprojekteissa](http://www.cs.helsinki.fi/u/mluukkai/ohtu/johtaminen.pdf)
 * Esa Kortelaisen kandidaattityö [xxx](xx)
+* Kalle Ilveksen kandidaattityö [xxx](xx)
 * [http://martinfowler.com/articles/designDead.html](http://martinfowler.com/articles/designDead.html)
 
 
