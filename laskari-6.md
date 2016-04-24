@@ -6,7 +6,7 @@ Ohjausta tehtävien tekoon to 28.4. 14-17 B221
 
 ## palautetaan GitHubin kautta
 
-* palautusta varten voit käyttää samaa repoa kuin esim. viikon 2 tehtävissä
+* palautusta varten voit käyttää samaa repoa kuin jonkin aiemman viikon tehtävissä
 * palautusrepositorion nimi ilmoitetaan tehtävien lopussa olevalla palautuslomakkeella
 
 
