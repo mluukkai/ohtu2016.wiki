@@ -1,15 +1,14 @@
 # kesken
 
 <pre>
-Tehtävien palautuksen deadline maanantaina 3.5. klo 23.59
+Tehtävien palautuksen deadline maanantaina 9.5. klo 23.59
 
 Ohjausta tehtävien tekoon ??
 </pre>
 
 ## palautetaan GitHubin kautta
 
-* palautusta varten tarvitaan yksityinen repositorio, jolla collaboratorina käyttäjä mluukkai
-  * kannattaa käyttää samaa repoa kuin edellisten viikkojen tehtävissä
+* palautusta varten voit käyttää samaa repoa kuin jonkin aiemman viikon tehtävissä
 * palautusrepositorion nimi ilmoitetaan tehtävien lopussa olevalla palautuslomakkeella
 
 ## 1. ja 2. (kahden rastin tehtävä) KPS yksin- ja kaksinpeli
@@ -44,31 +43,35 @@ lue joku allaolevista artikkeleista ja tee siitä noin 0.25 sivun referaatti
 
 Palautus samaan repositorioon mihin palautat viikon muut tehtävät
 
-## 5. kurssipalaute
+## 5. Pullrequestin mergeäminen
+
+Mergeä jokin miniprojektillesi tehty pullrequest. Voit tehdä tehtävän yhdessä muiden miniprojektisi ryhmäläisten kanssa. Laita palautusrepositorioosi tiedosto MERGE.md ja sen sisällöksi linkki mergettyyn pullrequestiin.
+
+## 6. kurssipalaute
 
 On taas aika perinteisen kurssipalautteen: [https://ilmo.cs.helsinki.fi/kurssit/servlet/Valinta](https://ilmo.cs.helsinki.fi/kurssit/servlet/Valinta)
 
 ## bonustehtävät
 
-*Viikon maksimi on 5, mutta tekemällä seuraavia voit paikata edellisten viikkojen tekemättömiä rasteja tai tämän viikon aiempia tehtäviä*
+*Viikon maksimi on 6, mutta tekemällä seuraavia voit paikata edellisten viikkojen tekemättömiä rasteja tai tämän viikon aiempia tehtäviä*
 
-## 6. toinen artikkelireferaatti
+## 7. toinen artikkelireferaatti
 
 tee referaatti toisesta tehtävän 4 artikkelista
 
-## 7. kolmas artikkelireferaatti
+## 8. kolmas artikkelireferaatti
 
 tee referaatti kolmannestakin tehtävän 4 artikkelista
 
-## 8. neljäs artikkelireferaatti
+## 9. neljäs artikkelireferaatti
 
 tee referaatti vielä neljännestä tehtävän 4 artikkelista
 
-## 9. viides artikkelireferaatti
+## 10. viides artikkelireferaatti
 
 tee referaatti viidennestä tehtävän 4 artikkelista
 
-## 10. kuudes artikkelireferaatti
+## 11. kuudes artikkelireferaatti
 
 tee referaatti vielä kuudennesta tehtävän 4 artikkelista
 
