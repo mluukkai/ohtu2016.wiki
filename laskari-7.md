@@ -37,7 +37,7 @@ lue joku allaolevista artikkeleista ja tee siitä noin 0.25 sivun referaatti
 * Kasper Hirvikosken kandidaattityö [Metriikat käytänteiden tukena ohjelmiston laadun arvioimisessa](https://github.com/kasperhirvikoski/kandidaatintutkielma/blob/master/tutkielma/metriikat-kaytanteiden-tukena.pdf?raw=true)
 * Kenny Heinosen kandidaattityö [Ohjelmistoala ja ryhmätyöskentely](http://www.cs.helsinki.fi/u/kennyhei/kandi.pdf)
 * Eero Laineen kandidaattityö [Johtaminen perinteisissä ja ketterissä ohjelmistotuotantoprojekteissa](http://www.cs.helsinki.fi/u/mluukkai/ohtu/johtaminen.pdf)
-* Esa Kortelaisen kandidaattityö [xxx](xx)
+* Esa Kortelaisen kandidaattityö [Jatkuva eksperimentointi ohjelmistokehityksen tukena](xx)
 * Kalle Ilveksen kandidaattityö [xxx](xx)
 * [http://martinfowler.com/articles/designDead.html](http://martinfowler.com/articles/designDead.html)
 
