@@ -6,7 +6,7 @@ Kurssilla sis채lt채채 luentoja 4 tuntia viikossa, viikottaiset harjoitusteht채v�
 
 ## Ajankohtaista
 
-* miniprojektien loppudemot ma 2.5. klo 14-17 B123, ti 3.5. klo 14-16 ja ke 4.5. klo 12-14
+* miniprojektien loppudemot ma 2.5. klo 14-17 B123, ti 3.5. klo 14-16 B222 ja ke 4.5. klo 12-14 DK116
   * [ajanvaraus](https://docs.google.com/document/d/1YfrhtcZt9n19NWn44HIjgnbkudxjDk_jeq9JR2YxshQ/edit)
 * tiistain luennolla vierailleen Simo R책manin [kalvot](https://github.com/mluukkai/ohtu2016/tree/master/misc/reaktor.pdf)
 * [Miniprojekti](https://github.com/mluukkai/ohtu2016/wiki/miniprojekti) k채ynniss채
