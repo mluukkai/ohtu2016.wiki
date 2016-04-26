@@ -2,6 +2,7 @@
 
 * [toisen sprintin arvosteluperusteet](https://github.com/mluukkai/ohtu2016/wiki/Miniprojektin-arvosteluperusteita#sprintin-2-arvosteluperusteet)
 * [kolmannen sprintin arvosteluperusteet](https://github.com/mluukkai/ohtu2016/wiki/Miniprojektin-arvosteluperusteita#sprintin-3-arvosteluperusteet)
+* [neljännen sprintin arvosteluperusteet](https://github.com/mluukkai/ohtu2016/wiki/Miniprojektin-arvosteluperusteita#sprintin-4-arvosteluperusteet)
 * [sprinttien 2-4 asiakastapaamiset](https://docs.google.com/document/d/1YfrhtcZt9n19NWn44HIjgnbkudxjDk_jeq9JR2YxshQ/edit)
 * [projektien rekisteröinti](http://ohtustats2016.herokuapp.com/miniprojects)
 
