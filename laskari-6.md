@@ -181,7 +181,7 @@ Or-ehdon sisältävä komento voi olla muodostettu esim. seuraavasti:
 
 Matcher m1 = query.playsIn("PHI")
                   .hasAtLeast(10, "goals")
-                  .hasFewerThan(15, "assists").build();
+                  .hasFewerThan(20, "assists").build();
  
 Matcher m2 = query.playsIn("EDM")
                   .hasAtLeast(50, "points").build();
