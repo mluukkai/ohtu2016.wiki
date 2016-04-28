@@ -1,9 +1,7 @@
-# kesken
-
 <pre>
 Tehtävien palautuksen deadline maanantaina 9.5. klo 23.59
 
-Ohjausta tehtävien tekoon tiistaina klo 14-16
+Ohjausta tehtävien tekoon ei viimeisellä viikolla ole sillä laitos on torstaina kiinni 
 </pre>
 
 ## palautetaan GitHubin kautta
