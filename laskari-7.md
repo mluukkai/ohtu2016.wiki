@@ -43,7 +43,7 @@ lue joku allaolevista artikkeleista ja tee siitä noin 0.25 sivun referaatti
 
 Palautus samaan repositorioon mihin palautat viikon muut tehtävät
 
-## 5. Pullrequestin mergeäminen
+## 5. pullrequestin mergeäminen
 
 Mergeä jokin miniprojektillesi tehty pullrequest. Voit tehdä tehtävän yhdessä muiden miniprojektisi ryhmäläisten kanssa. Laita palautusrepositorioosi tiedosto MERGE.md ja sen sisällöksi linkki mergettyyn pullrequestiin.
 
