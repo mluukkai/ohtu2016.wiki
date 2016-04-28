@@ -6,7 +6,7 @@ Kurssilla sis채lt채채 luentoja 4 tuntia viikossa, viikottaiset harjoitusteht채v�
 
 ## Ajankohtaista
 
-* Luennon 10 kalvojen lukulistalla mainitaan ett채 kirjasta "Scrum and XP from the trenches" tulisi koetta varten lukea sivut 1-86 
+* Luennon 10 [kalvojen](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento10.pdf?raw=true) lukulistalla mainitaan ett채 kirjasta "Scrum and XP from the trenches" tulisi koetta varten lukea sivut 1-86 
   * sivut viittaavat kirjan [ensimm채iseen painoksee](http://wwwis.win.tue.nl/2R690/doc/ScrumAndXpFromTheTrenchesonline07-31.pdf)
   * [toisessa painoksessa] 
 (http://www.infoq.com/resource/minibooks/scrum-xp-from-the-trenches-2/en/pdf/Scrum-and-XP-from-the-Trenches-2nd-edition.pdf)
