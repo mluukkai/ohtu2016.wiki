@@ -3,7 +3,7 @@
 <pre>
 Tehtävien palautuksen deadline maanantaina 9.5. klo 23.59
 
-Ohjausta tehtävien tekoon ??
+Ohjausta tehtävien tekoon tiistaina klo 14-16
 </pre>
 
 ## palautetaan GitHubin kautta
@@ -43,7 +43,7 @@ lue joku allaolevista artikkeleista ja tee siitä noin 0.25 sivun referaatti
 
 Palautus samaan repositorioon mihin palautat viikon muut tehtävät
 
-## 5. pullrequestin mergeäminen
+## 5. pullrequestin mergeäminen (tätä tehtävää ei lasketa versionhallintatehtäväksi)
 
 Mergeä jokin miniprojektillesi tehty pullrequest. Voit tehdä tehtävän yhdessä muiden miniprojektisi ryhmäläisten kanssa. Laita palautusrepositorioosi tiedosto MERGE.md ja sen sisällöksi linkki mergettyyn pullrequestiin.
 
