@@ -1,5 +1,5 @@
 <pre>
-Tehtävien palautuksen deadline su 1.5. klo 23.59
+Tehtävien palautuksen deadline maanantaina 2.5. klo 23.59
 
 Ohjausta tehtävien tekoon to 28.4. 14-17 B221
 </pre>
@@ -285,7 +285,7 @@ Oletetaan että olet repositoriossa, jossa on ainakin kaksi branchia: master ja 
 tehtävien kirjaus:
 
 * Kirjaa tekemäsi tehtävät [tänne](http://ohtustats2016.herokuapp.com) 
-  * huom: tehtävien palautuksen deadline on su 1.5. klo 23.59
+  * huom: tehtävien palautuksen deadline on maanantaina 2.5. klo 23.59
 
 palaute tehtävistä:
 
