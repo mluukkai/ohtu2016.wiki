@@ -253,7 +253,7 @@ saman alueen kattavat sivut 1-92
 
 ### Laskarit 6
 
-* [tehtävät](Laskari-6) deadline su 1.5. klo 23.59
+* [tehtävät](Laskari-6) deadline maanantaina 2.5. klo 23.59
 
 ### miniprojekti: sprintin 3 demo ja sprintin 4 suunnittelu
 
@@ -264,11 +264,11 @@ saman alueen kattavat sivut 1-92
 
 ### Laskarit 7
 
-* [tehtävät](Laskari-7) deadline su 8.5. klo 23.59
+* [tehtävät](Laskari-7) deadline **maanantaina** 9.5. klo 23.59
 
 ### miniprojekti, loppudemot
 
-* miniprojektin neljännen sprintin demot myöhemmin ilmoitettavana ajankohtana
+* miniprojektin neljännen sprintin demot ma, ti ja ke, ks <https://github.com/mluukkai/ohtu2016/wiki/Ohjelmistotuotanto-2016#ajankohtaista>
 
 ## kurssikoe
 
