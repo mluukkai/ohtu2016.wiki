@@ -6,14 +6,12 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 
 ## Ajankohtaista
 
-* vapun kunniaksi viikon 6 tehtävien deadlinea on siirretty vuorokaudella. deadline siis maanantaina 2.5. klo 23:59
+* miniprojektien viimeinen loppudemo keskiviikkona 4.5. klo 12-14 ** salissa CK112**
 * Luennon 10 [kalvojen](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento10.pdf?raw=true) lukulistalla mainitaan että kirjasta "Scrum and XP from the trenches" tulisi koetta varten lukea sivut 1-86 
   * sivut viittaavat kirjan [ensimmäiseen painokseen](http://wwwis.win.tue.nl/2R690/doc/ScrumAndXpFromTheTrenchesonline07-31.pdf)
   * [toisessa painoksessa] 
 (http://www.infoq.com/resource/minibooks/scrum-xp-from-the-trenches-2/en/pdf/Scrum-and-XP-from-the-Trenches-2nd-edition.pdf)
 saman alueen kattavat sivut 1-92
-* miniprojektien loppudemot ma 2.5. klo 14-16 B123, ti 3.5. klo 14-16 B222 ja ke 4.5. klo 12-15 DK116
-  * [ajanvaraus](https://docs.google.com/document/d/1YfrhtcZt9n19NWn44HIjgnbkudxjDk_jeq9JR2YxshQ/edit)
 * tiistain luennolla vierailleen Simo Råmanin [kalvot](https://github.com/mluukkai/ohtu2016/tree/master/misc/reaktor.pdf)
 * [Miniprojekti](https://github.com/mluukkai/ohtu2016/wiki/miniprojekti) käynnissä
 * ohjausta tehtävien tekoon torstaisin klo 14-17 B221
