@@ -6,7 +6,7 @@ Kurssilla sis채lt채채 luentoja 4 tuntia viikossa, viikottaiset harjoitusteht채v�
 
 ## Ajankohtaista
 
-* miniprojektien viimeinen loppudemo keskiviikkona 4.5. klo 12-14 ** salissa CK112**
+* miniprojektien viimeinen [loppudemo](https://docs.google.com/document/d/1YfrhtcZt9n19NWn44HIjgnbkudxjDk_jeq9JR2YxshQ/edit) keskiviikkona 4.5. klo 12-14 **salissa CK112**
 * Luennon 10 [kalvojen](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento10.pdf?raw=true) lukulistalla mainitaan ett채 kirjasta "Scrum and XP from the trenches" tulisi koetta varten lukea sivut 1-86 
   * sivut viittaavat kirjan [ensimm채iseen painokseen](http://wwwis.win.tue.nl/2R690/doc/ScrumAndXpFromTheTrenchesonline07-31.pdf)
   * [toisessa painoksessa] 
