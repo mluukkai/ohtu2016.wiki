@@ -45,6 +45,8 @@ Palautus samaan repositorioon mihin palautat viikon muut tehtävät
 
 Mergeä jokin miniprojektillesi tehty pullrequest. Voit tehdä tehtävän yhdessä muiden miniprojektisi ryhmäläisten kanssa. Laita palautusrepositorioosi tiedosto MERGE.md ja sen sisällöksi linkki mergettyyn pullrequestiin.
 
+Jos miniprojektillesi ei ole tehty pullrequestia, voit korvata tehtävän artikkelireferaatilla. 
+
 ## 6. kurssipalaute
 
 On taas aika perinteisen kurssipalautteen: [https://ilmo.cs.helsinki.fi/kurssit/servlet/Valinta](https://ilmo.cs.helsinki.fi/kurssit/servlet/Valinta)
