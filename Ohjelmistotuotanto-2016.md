@@ -6,15 +6,15 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 
 ## Ajankohtaista
 
-* miniprojektien viimeinen [loppudemo](https://docs.google.com/document/d/1YfrhtcZt9n19NWn44HIjgnbkudxjDk_jeq9JR2YxshQ/edit) keskiviikkona 4.5. klo 12-14 **salissa CK112**
+* [Miniprojektin](https://github.com/mluukkai/ohtu2016/wiki/miniprojekti) lopputoimenpiteet
+  * [loppuraportti](https://github.com/mluukkai/ohtu2016/wiki/Miniprojektin-arvosteluperusteita#edellisten-lis%C3%A4ksi-ryhm%C3%A4-laatii-projektin-kulusta-pienen-raportin-noin-2-sivua), deadline 9.5. klo 23.59
+  * [vertaisarvio](http://ohtustats2016.herokuapp.com/peer_reviews/new)
 * Luennon 10 [kalvojen](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento10.pdf?raw=true) lukulistalla mainitaan että kirjasta "Scrum and XP from the trenches" tulisi koetta varten lukea sivut 1-86 
   * sivut viittaavat kirjan [ensimmäiseen painokseen](http://wwwis.win.tue.nl/2R690/doc/ScrumAndXpFromTheTrenchesonline07-31.pdf)
   * [toisessa painoksessa] 
 (http://www.infoq.com/resource/minibooks/scrum-xp-from-the-trenches-2/en/pdf/Scrum-and-XP-from-the-Trenches-2nd-edition.pdf)
 saman alueen kattavat sivut 1-92
-* tiistain luennolla vierailleen Simo Råmanin [kalvot](https://github.com/mluukkai/ohtu2016/tree/master/misc/reaktor.pdf)
-* [Miniprojekti](https://github.com/mluukkai/ohtu2016/wiki/miniprojekti) käynnissä
-* ohjausta tehtävien tekoon torstaisin klo 14-17 B221
+* viimeisellä luennolla vierailleen Simo Råmanin [kalvot](https://github.com/mluukkai/ohtu2016/tree/master/misc/reaktor.pdf)
 * kurssin irc-kanava [#ohtu2016](http://chat.mibbit.com/?server=ircnet.eversible.com&channel=%23ohtu2016)
   *  **Huom:** kaikki epäasialliset, halventavat ja jotain ihmisryhmää syrjivät kommentit kanavalla ovat kiellettyjä ja tälläisten kommenttien esittäjät poistetaan kanavalta
 
