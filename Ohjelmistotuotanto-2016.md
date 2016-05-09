@@ -6,6 +6,7 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 
 ## Ajankohtaista
 
+* GithHubissa on tällä hetkellä ongelmia jotka hankaloittavat luentokalvojen lukemista. Kalvot löytyvät nyt myös osoitteesta <https://www.cs.helsinki.fi/u/mluukkai/ohtu2016/>
 * [Miniprojektin](https://github.com/mluukkai/ohtu2016/wiki/miniprojekti) lopputoimenpiteet
   * [loppuraportti](https://github.com/mluukkai/ohtu2016/wiki/Miniprojektin-arvosteluperusteita#edellisten-lis%C3%A4ksi-ryhm%C3%A4-laatii-projektin-kulusta-pienen-raportin-noin-2-sivua), deadline 9.5. klo 23.59
   * [vertaisarvio](http://ohtustats2016.herokuapp.com/peer_reviews/new)
