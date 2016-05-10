@@ -5,7 +5,7 @@ Ohjausta tehtävien tekoon to 21.4. 14-17 B221
 </pre>
 
 ## palautetaan GitHubin kautta
-
+o
 * palautusta varten voit käyttää samaa repoa kuin esim. viikon 2 tehtävissä
 * palautusrepositorion nimi ilmoitetaan tehtävien lopussa olevalla palautuslomakkeella
 
@@ -313,7 +313,7 @@ Jos haluat käyttää jotain muuta kieltä kuin Javaa, löytyy koodista ja teste
 
 Tehtävä on kenties hauskinta tehdä pariohjelmoiden. Itse tutustuin tehtävään kesällä 2013 Extreme Programming -konferenssissa järjestetyssä Coding Dojossa, jossa tehtävä tehtiin satunnaisesti valitun parin kanssa pariohjelmoiden.
 
-Lisää samantapaisia refaktorointitehtäviä osoitteessa [https://github.com/emilybache/Refactoring-Katas](https://github.com/emilybache/Refactoring-Katas)
+Lisää samantapaisia refaktorointitehtäviä osoitteessa Emily Bachen [GitHub-sivulta](https://github.com/emilybache)
 
 ## 6. git: vahingossa tuhotun tiedoston palautus
 
