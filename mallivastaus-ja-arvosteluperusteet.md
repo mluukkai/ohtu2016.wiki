@@ -16,18 +16,19 @@ Ohjelmiston suunnittelu tehdään yhden erillisen vaiheen sijaan vähitellen, it
 
 <code>Backlog</code>
 
-luokalla on liikaa vastuita: storyjen arkistointi JA erilaisten listausformaattien tuottaminen
+luokalla on _liikaa vastuita_: storyjen arkistointi JA erilaisten listausformaattien tuottaminen
 
-formaatin tuottamisen "kovakoodaamisen" takia laajennettavuus esim. uusien listausformaattien lisääminen vaikeutuu
+formaatin tuottamisen "kovakoodaamisen" (_if-helvetti_) takia laajennettavuus esim. uusien listausformaattien lisääminen vaikeutuu. metodi on myös turhan monella abstraktiotasolla liikkuva
 
-luokalla turha riippuvuus <code>BacklogReader</code>-luokkaan, testaus vaikeutuu
+luokalla _turha riippuvuus_ <code>BacklogReader</code>-luokkaan, testaus vaikeutuu
 
-koodissa toisteisuutta eri kriteerein tapahtuvan storyjen listaamisen koodissa
-
+koodissa _toisteisuutta_ eri kriteerein tapahtuvan storyjen listaamisen koodissa
 
 <code>UserStory</code>
 
 _primitive obsession:_ taskit ja status on "koodattu" stringeinä, se ei ole järkevää. Taskeille tulee todennäköisesti jossain vaiheessa uusia ominaisuuksia (esim taskin estimaatti). Statuksen koodaaminen stringinä altistaa esim kirjoitusvirheille, jos olisi oma tyyppi statusten, esim. enum, tyyppitarkastus hoitaisi virheet. Ratkaisu olisi myös luettavuudeltaan parempi.
+
+**pisteytys:** 0.5p per identifioitu rike. 4 bongausta riitti täysiin pisteisiin
 
 (c)
 
@@ -89,7 +90,7 @@ Backlogiin geneerinen metodi, joka palauttaa _ehdon_ toteuttavat storyt. Muut me
 
 BacklogReader anntetaan konstruktoriparametrina, eli hyödynnetään _riippuvuuksien injektointia_.
 
-Formatointi eriytetty omaksi luokaksi joka annetaan metodille export parametrina, tässäkin sovellus _strategy-suunnittelumallin_ käytöstä.
+Metodi _export_ eriytetty omaksi luokaksi joka annetaan metodille export parametrina, tässäkin sovellus _strategy-suunnittelumallin_ käytöstä. Metodi on myös nyt _composed method_ -mallin mukainen, eli ei liiku monella eri abstraktiotasolla. 
 
 ``` java
 public class Backlog {
