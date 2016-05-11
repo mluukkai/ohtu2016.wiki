@@ -1,8 +1,8 @@
-## 1 (mluukkai)
+## 1 (santeri.horttanaien@helsinki.fi)
 
-## 2 (mluukkai)
+## 2 (verna.koskinen@helsinki.fi)
 
-## 3 (mluukkai)
+## 3 (mluukkai@cs.helsinki.fi)
 
 ### a
 
