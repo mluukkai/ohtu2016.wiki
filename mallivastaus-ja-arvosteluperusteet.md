@@ -156,7 +156,7 @@ public class TextStoryFormater extends StoryFormater {
 
     @Override
     public String format(UserStory story) {
-        return story.name()+ " " + story.estimate()+ " " + story.status() + "\n";
+        return story.name() + " " + story.estimate() + " " + story.status() + "\n";
     }
     
 }
