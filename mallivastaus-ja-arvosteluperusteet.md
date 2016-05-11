@@ -2,6 +2,28 @@
 
 ## 2 (verna.koskinen@helsinki.fi)
 
+### a
+
+Verifioinnissa varmistetaan että tuote on kehitetty *vaatimustenmäärittelyn* aikana sille asetettujen vaatimusten mukaisesti; “are we building the product right”. (1p, -0.5 jos vaatimuksia ei mainittu lainkaan)
+
+Validoinnilla varmistetaan että tuote täyttää *käyttäjän* odotukset, mitä tuotteelta *oikeasti* halutaan; “are we building the right product”. (1p, -0.5 jos käyttäjää ei mainittu missään muodossa)
+
+Verifioinnin ja validoinnin tavoitteena on varmistaa että tuote on riittävän hyvä käyttötarkoitukseensa.
+
+### b
+
+Validoinnin tarkoituksena on varmistaa onko vaatimustenmäärittelyn mukainen tuote sellainen jonka asiakas haluaa ja tarvitsee. Ketterissä validointia tehdään *koko tuotekehityksen ajan* jokaisen sprintin päätteeksi järjestetyssä katselmoinnissa (sprint review).
+
+Katselmoinnin tarkoituksena on lisätä läpinäkyvyyttä tuotteen kehitykseen ja kuka tahansa katselmointiin osallistuva saa antaa kehitysehdotuksia tuotteesta. Asiakkaan tulee kertoa vastaako lopputulos sitä mitä asiakas oikeasti halusi, vai tuleeko vaatimustenmäärittelyä muokata. Kehitysehdotuksien pohjalta tuotteelle voidaan myös lisätä uusia vaatimuksia product backlogiin. 
+
+**pisteytys:** 1p jatkuvasta validoinnista ja katselmoinnista ja 1p vaatimusten muokkaamisesta tarpeen vaatiessa.
+
+### c
+
+Continuous integraatiolla tarkoitetaan kunkin kehittäjän tekemän työn integrointia, eli sisällyttämistä, muuhun koodiin *mahdollisimman usein* (vähintään päivittäin), tarkoituksena välttää “integrointihelvetti”. Työkaluna käytetään *integrointipalvelinta*, jossa suoritetaan kaikki ohjelmakoodin testit *automaattisesti* kun koodia siirretään versionhallintaan ja näin varmistetaan, että integroitava osa on tuotantokelpoinen. (1p, -0.5 jos testejä ei mainittu)
+
+Continuous deployment on tästä askel eteenpäin, jossa onnistuneen integroinnin jälkeen tuote siirretään ns. *staging palvelimelle*, jossa ohjelma ajetaan mahdollisimman paljon tuotantopalvelinta vastaavissa olosuhteissa ja jossa ohjelmalle suoritetaan hyväksymätestit. Testit läpäistyään ohjelma siirretään (deployataan) tuotantopalvelimelle ja näin tuotannossa on aina uusin versio tuotteesta. *Koko prosessi on automatisoitu.* (1p, -0.5 jos staging palvelinta tai hyväksymätestejä ei mainittu)
+
 ## 3 (mluukkai@cs.helsinki.fi)
 
 ### a
