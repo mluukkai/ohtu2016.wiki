@@ -6,15 +6,10 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 
 ## Ajankohtaista
 
-* **GithHubissa on tällä hetkellä ongelmia**, jotka hankaloittavat luentokalvojen lukemista. Kalvot löytyvät nyt myös osoitteesta <https://www.cs.helsinki.fi/u/mluukkai/ohtu2016/>
+* [koe](https://github.com/mluukkai/ohtu2016/tree/master/misc/koe100516.pdf) ohi, arvosteluperusteet ja mallivastaukset ilmestyvät vähitellen [tänne](https://github.com/mluukkai/ohtu2016/wiki/mallivastaus-ja-arvosteluperusteet)
 * [Miniprojektin](https://github.com/mluukkai/ohtu2016/wiki/miniprojekti) lopputoimenpiteet
   * [loppuraportti](https://github.com/mluukkai/ohtu2016/wiki/Miniprojektin-arvosteluperusteita#edellisten-lis%C3%A4ksi-ryhm%C3%A4-laatii-projektin-kulusta-pienen-raportin-noin-2-sivua), deadline 9.5. klo 23.59
   * [vertaisarvio](http://ohtustats2016.herokuapp.com/peer_reviews/new)
-* Luennon 10 [kalvojen](https://github.com/mluukkai/ohtu2016/blob/master/kalvot/luento10.pdf?raw=true) lukulistalla mainitaan että kirjasta "Scrum and XP from the trenches" tulisi koetta varten lukea sivut 1-86 
-  * sivut viittaavat kirjan [ensimmäiseen painokseen](http://wwwis.win.tue.nl/2R690/doc/ScrumAndXpFromTheTrenchesonline07-31.pdf)
-  * [toisessa painoksessa] 
-(http://www.infoq.com/resource/minibooks/scrum-xp-from-the-trenches-2/en/pdf/Scrum-and-XP-from-the-Trenches-2nd-edition.pdf)
-saman alueen kattavat sivut 1-92
 * viimeisellä luennolla vierailleen Simo Råmanin [kalvot](https://github.com/mluukkai/ohtu2016/tree/master/misc/reaktor.pdf)
 * kurssin irc-kanava [#ohtu2016](http://chat.mibbit.com/?server=ircnet.eversible.com&channel=%23ohtu2016)
   *  **Huom:** kaikki epäasialliset, halventavat ja jotain ihmisryhmää syrjivät kommentit kanavalla ovat kiellettyjä ja tälläisten kommenttien esittäjät poistetaan kanavalta
