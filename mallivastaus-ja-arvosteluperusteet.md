@@ -1,4 +1,4 @@
-## 1 (santeri.horttanaien@helsinki.fi)
+## 1 (santeri.horttanainen@helsinki.fi)
 
 ## 2 (verna.koskinen@helsinki.fi)
 
