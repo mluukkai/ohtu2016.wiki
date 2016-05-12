@@ -34,6 +34,8 @@ Ohjelmiston suunnittelu tehdään yhden erillisen vaiheen sijaan vähitellen, it
 
 **Huonoa:** vaatii suurta kurinalaisuutta että ohjelman sisäinen laatu ei pääse rapistumaan. Tämä taas saattaa heijastua velositeetin alenemisena.
 
+**Pisteytys:** 1p termin määrittelystä, 1p hyvistä ja huonoista puolista.
+
 ### b
 
 <code>Backlog</code>
