@@ -206,3 +206,5 @@ public class XmlStoryFormater extends StoryFormater {
     }
 }
 ```
+
+**Pisteytys:** täysiin pisteisiin riitti järkevällä tavalla tehty refaktorointi Backlog-luokan copy-pastelle ja metodille export. Jos jompi kumpi puuttui, oli maksimi 2 pistettä. Kummankin päävian korjaamattomuus johti siihen että tehtävän maksimi oli 1 piste.
