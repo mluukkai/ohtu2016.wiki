@@ -6,8 +6,8 @@ Kurssilla sis채lt채채 luentoja 4 tuntia viikossa, viikottaiset harjoitusteht채v�
 
 ## Ajankohtaista
 
-* [kokeen](https://github.com/mluukkai/ohtu2016/tree/master/misc/koe100516.pdf) teht채v채t 2 ja 3 korjattu, [pisteet](https://github.com/mluukkai/ohtu2016/tree/master/misc/ohtu_23.pdf) 
-  * [teht채vien 2 ja 3 arvosteluperusteet ja mallivastaukset](https://github.com/mluukkai/ohtu2016/wiki/mallivastaus-ja-arvosteluperusteet)
+* [koe](https://github.com/mluukkai/ohtu2016/tree/master/misc/koe100516.pdf) korjattu, kurssin alustavat [tulokset](https://github.com/mluukkai/ohtu2016/tree/master/misc/tulos.pdf) 
+  * [arvosteluperusteet ja mallivastaukset](https://github.com/mluukkai/ohtu2016/wiki/mallivastaus-ja-arvosteluperusteet)
   *  teht채v채n 1 korjataan viikonlopun aikana
 * [Miniprojektin](https://github.com/mluukkai/ohtu2016/wiki/miniprojekti) lopputoimenpiteet
   * [loppuraportti](https://github.com/mluukkai/ohtu2016/wiki/Miniprojektin-arvosteluperusteita#edellisten-lis%C3%A4ksi-ryhm%C3%A4-laatii-projektin-kulusta-pienen-raportin-noin-2-sivua), deadline 9.5. klo 23.59
