@@ -46,7 +46,7 @@ Konkreettinen esimerkki oikeaoppisesta User Storystä (1p):
 
 Selitä Product Backlog (1p):
 
-Product Backlog on priorisoitu lista asiakkaan tuotteelle asettamista vaatimuksista eli toivotuista ominaisuuksista ja toiminnoista. Nykyään Product Backlog koostuu yleensä User Storyistä. 
+Product Backlog on priorisoitu lista asiakkaan tuotteelle asettamista vaatimuksista eli toivotuista ominaisuuksista ja toiminnoista. Nykyään Product Backlog koostuu yleensä User Storyistä. Product Backlog on DEEP.
 
 Konkreettinen esimerkki oikeaoppisesta Product Backlogista (1p):
 
@@ -58,7 +58,7 @@ Konkreettisesta esimerkistä on tultava esille, että Product Backlog on:
 
 (0.33) User Storyt on estimoitu. 
 
-(0.33) jos mainitsi, että backlog on emergent, mutta jokin muu puuttui.
+(0.33) jos mainitsi, että backlog on emergent, mutta jokin muu puuttui. Tämä siksi kun emergenttiyttä oli vaikea tuoda esiin staattisen esimerkin muodossa.
 
 ### c) (1p) Mikä on sprint backlog? Anna pieni esimerkki hyvästä sprint backlogista
 
