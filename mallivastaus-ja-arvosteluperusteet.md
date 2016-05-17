@@ -3,10 +3,15 @@
 ### 1 a) (2p) Mitä sisältyy ohjelmiston vaatimusmäärittelyyn? (0.4 / kohta) eli 5 alla olevista antoi täydet pisteet.
 
 Vaatimusmäärittelyn vaiheet mainittu:
+
 (0.4) kartoitus
+
 (0.4) analysointi
+
 (0.4) dokumentointi
+
 (0.4) validointi
+
 (0.4) hallinnointi
 
 Mitä vaatimusmäärittelyssä määritellään:
