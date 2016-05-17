@@ -24,7 +24,7 @@ Mitä vaatimusmäärittelyssä määritellään:
 
 ### b) (4p) Kerro mitä ketterään vaatimusmäärittelyyn liittyvillä termeillä User story ja Product backlog tarkoitetaan. Anna konkreettinen esimerkki oikeaoppisesta user storystä ja product backlogista.
 
-Selitä User Story (1p):
+#### Selitä User Story (1p):
 
 (0.25) Kuvaa käyttäjän kannalta ohjelman arvokasta toiminnallisuutta.
 
@@ -34,7 +34,7 @@ Selitä User Story (1p):
 
 (0.25) User Storyyn liittyy Storyn testaaminen.
 
-Konkreettinen esimerkki oikeaoppisesta User Storystä (1p):
+#### Konkreettinen esimerkki oikeaoppisesta User Storystä (1p):
 
 (0.25) Esimerkistä ilmenee estimointi.
 
@@ -44,11 +44,11 @@ Konkreettinen esimerkki oikeaoppisesta User Storystä (1p):
 
 (0.25) Storyn on oltava kyllin pieni.
 
-Selitä Product Backlog (1p):
+#### Selitä Product Backlog (1p):
 
 Product Backlog on priorisoitu lista asiakkaan tuotteelle asettamista vaatimuksista eli toivotuista ominaisuuksista ja toiminnoista. Nykyään Product Backlog koostuu yleensä User Storyistä. Product Backlog on DEEP.
 
-Konkreettinen esimerkki oikeaoppisesta Product Backlogista (1p):
+#### Konkreettinen esimerkki oikeaoppisesta Product Backlogista (1p):
 
 Konkreettisesta esimerkistä on tultava esille, että Product Backlog on: 
 
