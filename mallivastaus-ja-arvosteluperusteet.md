@@ -15,7 +15,9 @@ Vaatimusmäärittelyn vaiheet mainittu:
 (0.4) hallinnointi
 
 Mitä vaatimusmäärittelyssä määritellään:
+
 (0.4) toiminnalliset vaatimukset
+
 (0.4) ja ei-toiminnalliset vaatimukset 
 
 
@@ -25,15 +27,21 @@ Mitä vaatimusmäärittelyssä määritellään:
 Selitä User Story (1p):
 
 (0.25) Kuvaa käyttäjän kannalta ohjelman arvokasta toiminnallisuutta.
+
 (0.25) Asiakkaan kielellä määritetty. 
-(0.25) User Story toimii muistutuksena, että asiasta on vielä puhuttava asiakkaan kanssa ennen sen toteuttamista. 
+
+(0.25) User Story toimii muistutuksena, että asiasta on vielä puhuttava asiakkaan kanssa ennen sen toteuttamista.
+
 (0.25) User Storyyn liittyy Storyn testaaminen.
 
 Konkreettinen esimerkki oikeaoppisesta User Storystä (1p):
 
-(0.25) Esimerkistä ilmenee estimointi. 
+(0.25) Esimerkistä ilmenee estimointi.
+
 (0.25) Story kuvaa toimminnallista vaatimusta. 
+
 (0.25) Storya on tarkennettu. 
+
 (0.25) Storyn on oltava kyllin pieni.
 
 Selitä Product Backlog (1p):
@@ -43,8 +51,11 @@ Product Backlog on priorisoitu lista asiakkaan tuotteelle asettamista vaatimuksi
 Konkreettinen esimerkki oikeaoppisesta Product Backlogista (1p):
 
 Konkreettisesta esimerkistä on tultava esille, että Product Backlog on: 
+
 (0.33) Priorisoitu
+
 (0.33) User Storyjä on tarkennettu
+
 (0.33) User Storyt on estimoitu. 
 
 (0.33) jos mainitsi, että backlog on emergent, mutta jokin muu puuttui.
@@ -52,10 +63,15 @@ Konkreettisesta esimerkistä on tultava esille, että Product Backlog on:
 ### c) (1p) Mikä on sprint backlog? Anna pieni esimerkki hyvästä sprint backlogista
 
   Vastauksesta tuli ilmetä seuraavat asiat (1p):
+
     (0.2) story on pilkottu taskeiksi
+
     (0.2) sisältää product backlogista asiakkaan kanssa valitut storyt kyseiseen sprinttiin.
+
     (0.2) Sprint backlogista näkyy missä vaiheessa mikäkin taski on.
+
     (0.2) Estimaattit
+
     (0.2) jäljelle jäänyt aika
 
 ## 2 (verna.koskinen@helsinki.fi)
