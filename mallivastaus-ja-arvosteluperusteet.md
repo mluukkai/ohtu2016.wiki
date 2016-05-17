@@ -1,6 +1,8 @@
 ## 1 (santeri.horttanainen@helsinki.fi)
 
-### 1 a) (2p) Mitä sisältyy ohjelmiston vaatimusmäärittelyyn? (0.4 / kohta) eli 5 alla olevista antoi täydet pisteet.
+### 1 a) (2p) Mitä sisältyy ohjelmiston vaatimusmäärittelyyn? 
+
+(0.4 / kohta) eli 5 alla olevista antoi täydet pisteet.
 
 Vaatimusmäärittelyn vaiheet mainittu:
 
@@ -19,8 +21,6 @@ Mitä vaatimusmäärittelyssä määritellään:
 (0.4) toiminnalliset vaatimukset
 
 (0.4) ja ei-toiminnalliset vaatimukset 
-
-
 
 ### b) (4p) Kerro mitä ketterään vaatimusmäärittelyyn liittyvillä termeillä User story ja Product backlog tarkoitetaan. Anna konkreettinen esimerkki oikeaoppisesta user storystä ja product backlogista.
 
