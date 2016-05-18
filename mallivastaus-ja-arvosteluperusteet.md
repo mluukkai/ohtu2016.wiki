@@ -74,7 +74,7 @@ Konkreettisesta esimerkistä on tultava esille, että Product Backlog on:
 
     (0.2) jäljelle jäänyt aika
 
-## 2 (verna.koskinen@helsinki.fi)
+## 2 (Verna Koskinen korjasi tehtävän, mutta kyselyt arvostelusta mluukkai@cs.helsinki.fi)
 
 ### a
 
